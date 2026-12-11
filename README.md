@@ -266,7 +266,7 @@ were removed.
 ## Citation
 
 If you use this code, please cite the paper (full reference to be added on publication):
-I. Dorohyi, "[title to be added]", manuscript in preparation, 2026.
+I. Dorohyi, "Polling-Conformance and Topological-Tensor Features for Two-Tier Detection of Multi-Stage Attacks in Industrial Control Networks: A Hash-Committed Evaluation" (working title), manuscript in preparation, 2026.
 
 ## License
 
