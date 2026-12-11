@@ -1,0 +1,14 @@
+cpu_percent_before: 1.300
+t1_encoder_ms_per_step: 4.797
+t1_policy_ms_per_call: 0.326
+t1_ms_per_step: 4.838
+t1_ms_per_window: 29.029
+t2_ms_per_window_meta: 40.268
+t2_ms_per_window_fixed100: 46.684
+t2_ms_per_window_fixed200: 54.108
+frac_windows_tier2: 0.392
+e2e_ms_per_window_two_tier: 44.829
+e2e_ms_per_window_single_tier_meta: 69.297
+e2e_ms_per_window_o5_fixed100_single: 46.684
+mean_w_meta_test: 24.998
+cpu_percent_after: 1.500

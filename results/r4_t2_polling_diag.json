@@ -1,0 +1,329 @@
+{
+  "per_seed": {
+    "3": {
+      "standard": {
+        "plc1": {
+          "requests_per_min": 107.56357873848616,
+          "share_periodic": 0.9992651095252431,
+          "share_offgrid": 0.0016734252979405358,
+          "mean_irregularity_z_periodic": 0.8818405278895264
+        },
+        "plc2": {
+          "requests_per_min": 107.56167398066819,
+          "share_periodic": 0.999265096511422,
+          "share_offgrid": 0.0009208429254471401,
+          "mean_irregularity_z_periodic": 0.8773747025772437
+        },
+        "plc3": {
+          "requests_per_min": 107.5550073283053,
+          "share_periodic": 0.9993358894211612,
+          "share_offgrid": 0.0006021269248138277,
+          "mean_irregularity_z_periodic": 0.8764060017052879
+        }
+      },
+      "r4": {
+        "plc1": {
+          "requests_per_min": 119.76191199047172,
+          "share_periodic": 0.27678408105808155,
+          "share_offgrid": 0.00045332718292944796,
+          "mean_irregularity_z_periodic": 1.0788045282400844
+        },
+        "plc2": {
+          "requests_per_min": 107.76448049908905,
+          "share_periodic": 0.5549181994148894,
+          "share_offgrid": 0.00037121821444038855,
+          "mean_irregularity_z_periodic": 1.0033934198872434
+        },
+        "plc3": {
+          "requests_per_min": 119.75524463413322,
+          "share_periodic": 0.2785174580450171,
+          "share_offgrid": 0.0004772130756382725,
+          "mean_irregularity_z_periodic": 1.0791124418133047
+        }
+      }
+    },
+    "4": {
+      "standard": {
+        "plc1": {
+          "requests_per_min": 105.90205835108897,
+          "share_periodic": 0.9989386389393585,
+          "share_offgrid": 0.0019068520750508194,
+          "mean_irregularity_z_periodic": 0.8911112561191289
+        },
+        "plc2": {
+          "requests_per_min": 105.91158380201911,
+          "share_periodic": 0.9988667841853437,
+          "share_offgrid": 0.0015829046299960427,
+          "mean_irregularity_z_periodic": 0.8900687572909689
+        },
+        "plc3": {
+          "requests_per_min": 105.91825161767021,
+          "share_periodic": 0.9990467197266064,
+          "share_offgrid": 0.001223076577184226,
+          "mean_irregularity_z_periodic": 0.8882555756904774
+        }
+      },
+      "r4": {
+        "plc1": {
+          "requests_per_min": 117.90795533494027,
+          "share_periodic": 0.2683474566002375,
+          "share_offgrid": 0.0004362191112439515,
+          "mean_irregularity_z_periodic": 1.067925774406813
+        },
+        "plc2": {
+          "requests_per_min": 105.92390242298207,
+          "share_periodic": 0.545027830481346,
+          "share_offgrid": 0.0004136355870478109,
+          "mean_irregularity_z_periodic": 1.0053478195606174
+        },
+        "plc3": {
+          "requests_per_min": 117.92700485474946,
+          "share_periodic": 0.2701617788403292,
+          "share_offgrid": 0.0005411473940118406,
+          "mean_irregularity_z_periodic": 1.0695723851502894
+        }
+      }
+    },
+    "5": {
+      "standard": {
+        "plc1": {
+          "requests_per_min": 104.02123614307503,
+          "share_periodic": 0.9983511349687632,
+          "share_offgrid": 0.002509938991993844,
+          "mean_irregularity_z_periodic": 0.896702298848843
+        },
+        "plc2": {
+          "requests_per_min": 104.02504763149241,
+          "share_periodic": 0.9985893560501969,
+          "share_offgrid": 0.0017495648987817167,
+          "mean_irregularity_z_periodic": 0.8933283363785007
+        },
+        "plc3": {
+          "requests_per_min": 104.01170742203156,
+          "share_periodic": 0.9987082707317967,
+          "share_offgrid": 0.0017223056909377405,
+          "mean_irregularity_z_periodic": 0.8932290190205078
+        }
+      },
+      "r4": {
+        "plc1": {
+          "requests_per_min": 115.84149463646482,
+          "share_periodic": 0.27576993274906686,
+          "share_offgrid": 0.0005015045135406219,
+          "mean_irregularity_z_periodic": 1.0563627016077195
+        },
+        "plc2": {
+          "requests_per_min": 103.84820376420046,
+          "share_periodic": 0.5586889335204189,
+          "share_offgrid": 0.00033015104410267696,
+          "mean_irregularity_z_periodic": 0.9932464265123225
+        },
+        "plc3": {
+          "requests_per_min": 115.831970860659,
+          "share_periodic": 0.28032296257317635,
+          "share_offgrid": 0.00036999276458593697,
+          "mean_irregularity_z_periodic": 1.0550222707310564
+        }
+      }
+    },
+    "6": {
+      "standard": {
+        "plc1": {
+          "requests_per_min": 107.73907655074625,
+          "share_periodic": 0.9992486121424278,
+          "share_offgrid": 0.002492839715710194,
+          "mean_irregularity_z_periodic": 0.8943982950284635
+        },
+        "plc2": {
+          "requests_per_min": 107.7400289487922,
+          "share_periodic": 0.9992397790055249,
+          "share_offgrid": 0.002422099447513812,
+          "mean_irregularity_z_periodic": 0.8932064930858024
+        },
+        "plc3": {
+          "requests_per_min": 107.72764777419478,
+          "share_periodic": 0.9993546219676074,
+          "share_offgrid": 0.0026345568993563903,
+          "mean_irregularity_z_periodic": 0.8943282591383446
+        }
+      },
+      "r4": {
+        "plc1": {
+          "requests_per_min": 119.53988264095139,
+          "share_periodic": 0.26441836563971416,
+          "share_offgrid": 0.0002310444003601106,
+          "mean_irregularity_z_periodic": 1.074411558907527
+        },
+        "plc2": {
+          "requests_per_min": 107.54370394208651,
+          "share_periodic": 0.5304770591829686,
+          "share_offgrid": 0.00026567246127823875,
+          "mean_irregularity_z_periodic": 1.0075722825267166
+        },
+        "plc3": {
+          "requests_per_min": 119.52845408074288,
+          "share_periodic": 0.2678379347436357,
+          "share_offgrid": 0.00024700211146966257,
+          "mean_irregularity_z_periodic": 1.075484923888897
+        }
+      }
+    },
+    "7": {
+      "standard": {
+        "plc1": {
+          "requests_per_min": 106.2508134978363,
+          "share_periodic": 0.9994620233302549,
+          "share_offgrid": 0.0021608729568094397,
+          "mean_irregularity_z_periodic": 0.886861869503165
+        },
+        "plc2": {
+          "requests_per_min": 106.24319210332919,
+          "share_periodic": 0.9995157862644704,
+          "share_offgrid": 0.0011029312864841599,
+          "mean_irregularity_z_periodic": 0.881415938569163
+        },
+        "plc3": {
+          "requests_per_min": 106.26319826391034,
+          "share_periodic": 0.9993365727707949,
+          "share_offgrid": 0.0014434024851625396,
+          "mean_irregularity_z_periodic": 0.883590768519943
+        }
+      },
+      "r4": {
+        "plc1": {
+          "requests_per_min": 118.00260649276028,
+          "share_periodic": 0.2676932761918598,
+          "share_offgrid": 0.00041968313922988144,
+          "mean_irregularity_z_periodic": 1.0735877126174997
+        },
+        "plc2": {
+          "requests_per_min": 105.99596532947749,
+          "share_periodic": 0.5414660005750431,
+          "share_offgrid": 0.0003054916618746406,
+          "mean_irregularity_z_periodic": 1.0068536853751509
+        },
+        "plc3": {
+          "requests_per_min": 118.01498741884284,
+          "share_periodic": 0.26451789922205365,
+          "share_offgrid": 0.0004519190419316311,
+          "mean_irregularity_z_periodic": 1.0682181943738254
+        }
+      }
+    }
+  },
+  "summary": {
+    "standard": {
+      "plc1": {
+        "requests_per_min": {
+          "mean": 106.29535265624654,
+          "std": 1.501749491576647
+        },
+        "share_periodic": {
+          "mean": 0.9990531037812094,
+          "std": 0.00043481247856641623
+        },
+        "share_offgrid": {
+          "mean": 0.0021487858075009665,
+          "std": 0.0003651884303166678
+        },
+        "mean_irregularity_z_periodic": {
+          "mean": 0.8901828494778254,
+          "std": 0.005953116361578353
+        }
+      },
+      "plc2": {
+        "requests_per_min": {
+          "mean": 106.29630529326023,
+          "std": 1.499578183317028
+        },
+        "share_periodic": {
+          "mean": 0.9990953604033915,
+          "std": 0.000365620184270604
+        },
+        "share_offgrid": {
+          "mean": 0.0015556686376445744,
+          "std": 0.0005909768823007638
+        },
+        "mean_irregularity_z_periodic": {
+          "mean": 0.8870788455803359,
+          "std": 0.007276377506469667
+        }
+      },
+      "plc3": {
+        "requests_per_min": {
+          "mean": 106.29516248122245,
+          "std": 1.4997061104512897
+        },
+        "share_periodic": {
+          "mean": 0.9991564149235934,
+          "std": 0.0002814339311301215
+        },
+        "share_offgrid": {
+          "mean": 0.0015250937154909446,
+          "std": 0.0007449088241605218
+        },
+        "mean_irregularity_z_periodic": {
+          "mean": 0.887161924814912,
+          "std": 0.00737911056963589
+        }
+      }
+    },
+    "r4": {
+      "plc1": {
+        "requests_per_min": {
+          "mean": 118.21077021911769,
+          "std": 1.5748870120041512
+        },
+        "share_periodic": {
+          "mean": 0.27060262244779193,
+          "std": 0.005401542076239068
+        },
+        "share_offgrid": {
+          "mean": 0.00040835566946080266,
+          "std": 0.00010373417142694273
+        },
+        "mean_irregularity_z_periodic": {
+          "mean": 1.0702184551559288,
+          "std": 0.00865870887209174
+        }
+      },
+      "plc2": {
+        "requests_per_min": {
+          "mean": 106.2152511915671,
+          "std": 1.5732754109912646
+        },
+        "share_periodic": {
+          "mean": 0.5461156046349332,
+          "std": 0.011213166908804388
+        },
+        "share_offgrid": {
+          "mean": 0.0003372337937487511,
+          "std": 5.738233058284589e-05
+        },
+        "mean_irregularity_z_periodic": {
+          "mean": 1.0032827267724103,
+          "std": 0.005834299829713997
+        }
+      },
+      "plc3": {
+        "requests_per_min": {
+          "mean": 118.21153236982548,
+          "std": 1.5731520228635327
+        },
+        "share_periodic": {
+          "mean": 0.2722716066848424,
+          "std": 0.006856817605278676
+        },
+        "share_offgrid": {
+          "mean": 0.00041745487752746876,
+          "std": 0.00011331974356372736
+        },
+        "mean_irregularity_z_periodic": {
+          "mean": 1.0694820431914747,
+          "std": 0.009212351076045941
+        }
+      }
+    }
+  },
+  "note": "POST HOC descriptive diagnostic; benign requests after t4"
+}

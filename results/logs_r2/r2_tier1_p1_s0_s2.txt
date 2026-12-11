@@ -1,0 +1,107 @@
+17:40:53 seed 0: FA constants c1=0.05259 c2=0.05298 tau=3.508
+17:40:53 seed 0 variant fixed5
+17:40:56   [fixed] pass 0 it 0/203 loss=0.0079 w=5.0
+17:41:01   [fixed] pass 0 it 100/203 loss=0.0199 w=5.0
+17:41:07   [fixed] pass 0 it 200/203 loss=0.0606 w=5.0
+17:41:07   [fixed] pass 1 it 0/203 loss=0.0040 w=5.0
+17:41:15   [fixed] pass 1 it 100/203 loss=0.0199 w=5.0
+17:41:24   [fixed] pass 1 it 200/203 loss=0.0603 w=5.0
+17:41:24   [fixed] pass 2 it 0/203 loss=0.0041 w=5.0
+17:41:34   [fixed] pass 2 it 100/203 loss=0.0199 w=5.0
+17:41:44   [fixed] pass 2 it 200/203 loss=0.0598 w=5.0
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+17:42:00   fixed5: VAL(atk) AUROC=0.849 AUPRC=0.660 F1=0.515 FPR=0.024 FPRdrift=0.045 w=5.0+-0.0 | dev-test AUROC=0.712 AUPRC=0.550 FPR=0.021  [51+16 s]
+17:42:00 seed 0 variant fixed15
+17:42:00   [fixed] pass 0 it 0/203 loss=0.0103 w=15.0
+17:42:10   [fixed] pass 0 it 100/203 loss=0.0184 w=15.0
+17:42:19   [fixed] pass 0 it 200/203 loss=0.0569 w=15.0
+17:42:19   [fixed] pass 1 it 0/203 loss=0.0061 w=15.0
+17:42:27   [fixed] pass 1 it 100/203 loss=0.0185 w=15.0
+17:42:33   [fixed] pass 1 it 200/203 loss=0.0561 w=15.0
+17:42:34   [fixed] pass 2 it 0/203 loss=0.0063 w=15.0
+17:42:39   [fixed] pass 2 it 100/203 loss=0.0187 w=15.0
+17:42:46   [fixed] pass 2 it 200/203 loss=0.0558 w=15.0
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+17:43:04   fixed15: VAL(atk) AUROC=0.854 AUPRC=0.618 F1=0.522 FPR=0.040 FPRdrift=0.045 w=15.0+-0.0 | dev-test AUROC=0.712 AUPRC=0.525 FPR=0.029  [46+18 s]
+17:43:04 seed 0 variant d10
+17:43:05   [s0 d10] pass 0 it 0/203 l_in=0.0117 w=98.4 (sd 0.0)
+17:43:31   [s0 d10] pass 0 it 100/203 l_in=0.0188 w=27.5 (sd 0.6)
+17:44:01   [s0 d10] pass 0 it 200/203 l_in=0.0576 w=20.9 (sd 0.3)
+17:44:02   [s0 d10] pass 1 it 0/203 l_in=0.0083 w=21.1 (sd 0.0)
+17:44:31   [s0 d10] pass 1 it 100/203 l_in=0.0186 w=20.3 (sd 0.8)
+17:45:00   [s0 d10] pass 1 it 200/203 l_in=0.0561 w=15.8 (sd 0.5)
+17:45:01   [s0 d10] pass 2 it 0/203 l_in=0.0069 w=16.6 (sd 0.0)
+17:45:32   [s0 d10] pass 2 it 100/203 l_in=0.0187 w=18.9 (sd 0.8)
+17:46:01   [s0 d10] pass 2 it 200/203 l_in=0.0563 w=17.9 (sd 0.3)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+17:46:18   d10: VAL(atk) AUROC=0.853 AUPRC=0.595 F1=0.522 FPR=0.045 FPRdrift=0.045 w=18.5+-1.5 | dev-test AUROC=0.714 AUPRC=0.518 FPR=0.030  [177+16 s]
+17:46:18 seed 0 variant d30
+17:46:18   [s0 d30] pass 0 it 0/203 l_in=0.0117 w=98.4 (sd 0.0)
+17:46:46   [s0 d30] pass 0 it 100/203 l_in=0.0188 w=27.1 (sd 0.7)
+17:47:14   [s0 d30] pass 0 it 200/203 l_in=0.0576 w=20.7 (sd 0.2)
+17:47:14   [s0 d30] pass 1 it 0/203 l_in=0.0078 w=20.7 (sd 0.0)
+17:47:42   [s0 d30] pass 1 it 100/203 l_in=0.0186 w=19.9 (sd 0.9)
+17:48:12   [s0 d30] pass 1 it 200/203 l_in=0.0560 w=16.1 (sd 0.4)
+17:48:13   [s0 d30] pass 2 it 0/203 l_in=0.0067 w=16.9 (sd 0.0)
+17:48:38   [s0 d30] pass 2 it 100/203 l_in=0.0187 w=18.4 (sd 0.8)
+17:49:05   [s0 d30] pass 2 it 200/203 l_in=0.0565 w=17.0 (sd 0.1)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+17:49:18   d30: VAL(atk) AUROC=0.853 AUPRC=0.596 F1=0.523 FPR=0.045 FPRdrift=0.045 w=17.5+-1.5 | dev-test AUROC=0.713 AUPRC=0.517 FPR=0.032  [167+13 s]
+17:49:25 seed 2: FA constants c1=0.05394 c2=0.03621 tau=4.127
+17:49:25 seed 2 variant fixed5
+17:49:25   [fixed] pass 0 it 0/203 loss=0.0261 w=5.0
+17:49:31   [fixed] pass 0 it 100/203 loss=0.0431 w=5.0
+17:49:38   [fixed] pass 0 it 200/203 loss=0.0498 w=5.0
+17:49:38   [fixed] pass 1 it 0/203 loss=0.0249 w=5.0
+17:49:44   [fixed] pass 1 it 100/203 loss=0.0432 w=5.0
+17:49:51   [fixed] pass 1 it 200/203 loss=0.0497 w=5.0
+17:49:51   [fixed] pass 2 it 0/203 loss=0.0248 w=5.0
+17:49:57   [fixed] pass 2 it 100/203 loss=0.0425 w=5.0
+17:50:02   [fixed] pass 2 it 200/203 loss=0.0496 w=5.0
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+17:50:16   fixed5: VAL(atk) AUROC=0.805 AUPRC=0.643 F1=0.291 FPR=0.020 FPRdrift=0.043 w=5.0+-0.0 | dev-test AUROC=0.703 AUPRC=0.469 FPR=0.016  [37+13 s]
+17:50:16 seed 2 variant fixed15
+17:50:16   [fixed] pass 0 it 0/203 loss=0.0257 w=15.0
+17:50:24   [fixed] pass 0 it 100/203 loss=0.0403 w=15.0
+17:50:31   [fixed] pass 0 it 200/203 loss=0.0500 w=15.0
+17:50:31   [fixed] pass 1 it 0/203 loss=0.0237 w=15.0
+17:50:37   [fixed] pass 1 it 100/203 loss=0.0402 w=15.0
+17:50:43   [fixed] pass 1 it 200/203 loss=0.0507 w=15.0
+17:50:44   [fixed] pass 2 it 0/203 loss=0.0239 w=15.0
+17:50:49   [fixed] pass 2 it 100/203 loss=0.0401 w=15.0
+17:50:55   [fixed] pass 2 it 200/203 loss=0.0515 w=15.0
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+17:51:06   fixed15: VAL(atk) AUROC=0.803 AUPRC=0.611 F1=0.327 FPR=0.042 FPRdrift=0.052 w=15.0+-0.0 | dev-test AUROC=0.704 AUPRC=0.457 FPR=0.025  [39+10 s]
+17:51:06 seed 2 variant d10
+17:51:06   [s2 d10] pass 0 it 0/203 l_in=0.0264 w=99.0 (sd 0.0)
+17:51:34   [s2 d10] pass 0 it 100/203 l_in=0.0394 w=19.1 (sd 0.3)
+17:52:02   [s2 d10] pass 0 it 200/203 l_in=0.0505 w=19.5 (sd 1.2)
+17:52:02   [s2 d10] pass 1 it 0/203 l_in=0.0233 w=20.3 (sd 0.0)
+17:52:30   [s2 d10] pass 1 it 100/203 l_in=0.0391 w=18.2 (sd 0.8)
+17:52:53   [s2 d10] pass 1 it 200/203 l_in=0.0510 w=18.5 (sd 1.6)
+17:52:54   [s2 d10] pass 2 it 0/203 l_in=0.0236 w=18.8 (sd 0.0)
+17:53:18   [s2 d10] pass 2 it 100/203 l_in=0.0391 w=16.5 (sd 0.7)
+17:53:52   [s2 d10] pass 2 it 200/203 l_in=0.0513 w=15.9 (sd 1.5)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+17:54:03   d10: VAL(atk) AUROC=0.800 AUPRC=0.595 F1=0.348 FPR=0.052 FPRdrift=0.046 w=17.3+-2.0 | dev-test AUROC=0.703 AUPRC=0.448 FPR=0.030  [167+10 s]
+17:54:03 seed 2 variant d30
+17:54:03   [s2 d30] pass 0 it 0/203 l_in=0.0264 w=99.0 (sd 0.0)
+17:54:28   [s2 d30] pass 0 it 100/203 l_in=0.0401 w=17.6 (sd 0.3)
+17:54:52   [s2 d30] pass 0 it 200/203 l_in=0.0506 w=21.3 (sd 1.6)
+17:54:52   [s2 d30] pass 1 it 0/203 l_in=0.0233 w=22.0 (sd 0.0)
+17:55:15   [s2 d30] pass 1 it 100/203 l_in=0.0397 w=16.2 (sd 1.0)
+17:55:43   [s2 d30] pass 1 it 200/203 l_in=0.0510 w=19.0 (sd 1.8)
+17:55:44   [s2 d30] pass 2 it 0/203 l_in=0.0236 w=19.5 (sd 0.0)
+17:56:10   [s2 d30] pass 2 it 100/203 l_in=0.0394 w=17.4 (sd 1.0)
+17:56:37   [s2 d30] pass 2 it 200/203 l_in=0.0517 w=17.4 (sd 2.0)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+17:56:58   d30: VAL(atk) AUROC=0.798 AUPRC=0.590 F1=0.359 FPR=0.057 FPRdrift=0.043 w=19.3+-2.9 | dev-test AUROC=0.703 AUPRC=0.445 FPR=0.033  [155+20 s]
+17:56:58 r2_tier1_variants done

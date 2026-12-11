@@ -1,0 +1,22 @@
+{
+  "seed": 7,
+  "n_refits": 0,
+  "refits": [],
+  "n_refits_per_graph_variant": {},
+  "variants_using_graph_variant": {
+    "meta": [
+      "original",
+      "original_single",
+      "refined_t2",
+      "refined_t2_single",
+      "abl_cascade_only",
+      "abl_features_only",
+      "abl_original_rank"
+    ],
+    "t1ref": [
+      "refined_all",
+      "refined_all_single"
+    ]
+  },
+  "original_pipeline_refit": false
+}

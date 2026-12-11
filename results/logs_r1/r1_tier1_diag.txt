@@ -1,0 +1,321 @@
+15:54:27   pretrain 0/1200 loss=0.1365
+15:54:48   pretrain 300/1200 loss=0.1455
+15:55:13   pretrain 600/1200 loss=0.0472
+15:55:44   pretrain 900/1200 loss=0.0617
+15:56:11   pretrain 1199/1200 loss=0.1220
+experiments\r1_tier1_diag.py:65: RuntimeWarning: Mean of empty slice
+  loss = {w: np.nanmean(e, 1) for w, e in bank.items()}
+15:57:49 seed 0: bank + curves done (92 s); stationary loss by w: 5:0.0542, 10:0.0525, 25:0.0511, 50:0.0507, 100:0.0509, 200:0.0526
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+15:58:13 seed 0: oracles done (24 s)
+15:58:13    fixed10                atk AUROC=0.855 AUPRC=0.638 FPR=0.032 | dev-test AUROC=0.714 AUPRC=0.536 FPR=0.026
+15:58:13    fixed25                atk AUROC=0.853 AUPRC=0.587 FPR=0.054 | dev-test AUROC=0.707 AUPRC=0.507 FPR=0.037
+15:58:13    fixed50                atk AUROC=0.847 AUPRC=0.540 FPR=0.085 | dev-test AUROC=0.699 AUPRC=0.477 FPR=0.054
+15:58:13    fixed100               atk AUROC=0.846 AUPRC=0.517 FPR=0.135 | dev-test AUROC=0.698 AUPRC=0.461 FPR=0.090
+15:58:13    fixed200               atk AUROC=0.873 AUPRC=0.589 FPR=0.183 | dev-test AUROC=0.726 AUPRC=0.501 FPR=0.124
+15:58:13    heuristic              atk AUROC=0.847 AUPRC=0.626 FPR=0.037 | dev-test AUROC=0.714 AUPRC=0.535 FPR=0.028
+15:58:13    oracle_loss            atk AUROC=0.860 AUPRC=0.646 FPR=0.032 | dev-test AUROC=0.712 AUPRC=0.533 FPR=0.023
+15:58:13    oracle_label           atk AUROC=0.969 AUPRC=0.864 FPR=0.041 | dev-test AUROC=0.860 AUPRC=0.767 FPR=0.026
+15:58:13    oracle_benign_onset    atk AUROC=0.871 AUPRC=0.584 FPR=0.208 | dev-test AUROC=0.726 AUPRC=0.498 FPR=0.147
+15:58:13    oracle_any_onset       atk AUROC=0.830 AUPRC=0.520 FPR=0.082 | dev-test AUROC=0.691 AUPRC=0.465 FPR=0.056
+src\tier1_meta.py:426: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:821.)
+  rec.append((int(idx2[li, 0]), float(gd[li]) * n_l * w0, float(gi[li]) * n_l * w0,
+15:59:11 seed 0: hypergrad train w0=25: shift n=37 med|g|=2.58e-03 mean g=6.37e-03 neg=0.49 share=0.485; stationary n=1466 med|g|=1.72e-04 mean g=-8.83e-04 neg=0.69 share=0.375; inner/direct=0.00749
+16:00:07 seed 0: hypergrad train w0=100: shift n=37 med|g|=5.62e-03 mean g=4.19e-02 neg=0.08 share=0.608; stationary n=1466 med|g|=5.11e-04 mean g=2.14e-04 neg=0.35 share=0.040; inner/direct=0.00417
+16:00:50 seed 0: hypergrad atk w0=25: shift n=7 med|g|=3.91e-03 mean g=5.78e-03 neg=0.14 share=0.000; stationary n=765 med|g|=2.23e-04 mean g=3.80e-01 neg=0.61 share=0.541; attack n=241 med|g|=2.51e-02 mean g=1.43e+00 neg=0.44 share=0.459; inner/direct=0.0121
+16:01:34 seed 0: hypergrad atk w0=100: shift n=7 med|g|=4.32e-02 mean g=7.07e-02 neg=0.00 share=0.000; stationary n=765 med|g|=1.13e-03 mean g=9.08e-01 neg=0.26 share=0.538; attack n=241 med|g|=4.67e-01 mean g=3.98e+00 neg=0.15 share=0.456; inner/direct=0.0222
+experiments\r1_tier1_diag.py:65: RuntimeWarning: Mean of empty slice
+  loss = {w: np.nanmean(e, 1) for w, e in bank.items()}
+16:03:46 seed 1: bank + curves done (131 s); stationary loss by w: 5:0.0493, 10:0.0474, 25:0.0466, 50:0.0468, 100:0.0475, 200:0.0488
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+16:04:12 seed 1: oracles done (26 s)
+16:04:12    fixed10                atk AUROC=0.841 AUPRC=0.629 FPR=0.038 | dev-test AUROC=0.665 AUPRC=0.508 FPR=0.035
+16:04:12    fixed25                atk AUROC=0.832 AUPRC=0.572 FPR=0.061 | dev-test AUROC=0.665 AUPRC=0.492 FPR=0.048
+16:04:12    fixed50                atk AUROC=0.822 AUPRC=0.532 FPR=0.090 | dev-test AUROC=0.663 AUPRC=0.475 FPR=0.065
+16:04:12    fixed100               atk AUROC=0.829 AUPRC=0.540 FPR=0.125 | dev-test AUROC=0.663 AUPRC=0.462 FPR=0.103
+16:04:12    fixed200               atk AUROC=0.858 AUPRC=0.609 FPR=0.177 | dev-test AUROC=0.685 AUPRC=0.483 FPR=0.150
+16:04:12    heuristic              atk AUROC=0.820 AUPRC=0.602 FPR=0.044 | dev-test AUROC=0.675 AUPRC=0.514 FPR=0.036
+16:04:12    oracle_loss            atk AUROC=0.842 AUPRC=0.640 FPR=0.038 | dev-test AUROC=0.665 AUPRC=0.512 FPR=0.035
+16:04:12    oracle_label           atk AUROC=0.962 AUPRC=0.860 FPR=0.046 | dev-test AUROC=0.829 AUPRC=0.735 FPR=0.034
+16:04:12    oracle_benign_onset    atk AUROC=0.863 AUPRC=0.615 FPR=0.194 | dev-test AUROC=0.682 AUPRC=0.468 FPR=0.190
+16:04:12    oracle_any_onset       atk AUROC=0.817 AUPRC=0.558 FPR=0.064 | dev-test AUROC=0.649 AUPRC=0.458 FPR=0.065
+16:05:20 seed 1: hypergrad train w0=25: shift n=38 med|g|=6.38e-03 mean g=1.04e-02 neg=0.34 share=0.579; stationary n=1467 med|g|=4.14e-04 mean g=-4.26e-04 neg=0.74 share=0.221; inner/direct=0.0069
+16:06:25 seed 1: hypergrad train w0=100: shift n=38 med|g|=1.71e-02 mean g=4.55e-02 neg=0.24 share=0.854; stationary n=1467 med|g|=8.54e-04 mean g=8.27e-04 neg=0.43 share=0.049; inner/direct=0.00563
+16:07:10 seed 1: hypergrad atk w0=25: shift n=22 med|g|=5.65e-03 mean g=1.23e-02 neg=0.32 share=0.000; stationary n=707 med|g|=4.22e-04 mean g=3.88e-01 neg=0.65 share=0.531; attack n=275 med|g|=2.35e-02 mean g=1.25e+00 neg=0.44 share=0.469; inner/direct=0.0136
+16:08:01 seed 1: hypergrad atk w0=100: shift n=22 med|g|=4.23e-02 mean g=8.78e-02 neg=0.05 share=0.000; stationary n=707 med|g|=2.42e-03 mean g=4.87e-01 neg=0.35 share=0.344; attack n=275 med|g|=2.84e-01 mean g=3.54e+00 neg=0.13 share=0.656; inner/direct=0.0406
+experiments\r1_tier1_diag.py:65: RuntimeWarning: Mean of empty slice
+  loss = {w: np.nanmean(e, 1) for w, e in bank.items()}
+16:10:40 seed 2: bank + curves done (157 s); stationary loss by w: 5:0.0508, 10:0.0496, 25:0.0484, 50:0.0486, 100:0.0491, 200:0.0501
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+16:11:07 seed 2: oracles done (28 s)
+16:11:07    fixed10                atk AUROC=0.818 AUPRC=0.643 FPR=0.032 | dev-test AUROC=0.715 AUPRC=0.474 FPR=0.021
+16:11:07    fixed25                atk AUROC=0.803 AUPRC=0.596 FPR=0.059 | dev-test AUROC=0.708 AUPRC=0.449 FPR=0.034
+16:11:07    fixed50                atk AUROC=0.783 AUPRC=0.564 FPR=0.097 | dev-test AUROC=0.697 AUPRC=0.423 FPR=0.055
+16:11:07    fixed100               atk AUROC=0.782 AUPRC=0.569 FPR=0.155 | dev-test AUROC=0.688 AUPRC=0.408 FPR=0.088
+16:11:07    fixed200               atk AUROC=0.819 AUPRC=0.651 FPR=0.223 | dev-test AUROC=0.701 AUPRC=0.431 FPR=0.137
+16:11:07    heuristic              atk AUROC=0.799 AUPRC=0.616 FPR=0.032 | dev-test AUROC=0.713 AUPRC=0.472 FPR=0.019
+16:11:07    oracle_loss            atk AUROC=0.816 AUPRC=0.644 FPR=0.030 | dev-test AUROC=0.710 AUPRC=0.473 FPR=0.020
+16:11:07    oracle_label           atk AUROC=0.947 AUPRC=0.857 FPR=0.041 | dev-test AUROC=0.844 AUPRC=0.692 FPR=0.025
+16:11:07    oracle_benign_onset    atk AUROC=0.819 AUPRC=0.652 FPR=0.241 | dev-test AUROC=0.708 AUPRC=0.436 FPR=0.152
+16:11:07    oracle_any_onset       atk AUROC=0.784 AUPRC=0.579 FPR=0.241 | dev-test AUROC=0.679 AUPRC=0.388 FPR=0.155
+16:12:10 seed 2: hypergrad train w0=25: shift n=37 med|g|=1.06e-02 mean g=-1.20e-03 neg=0.41 share=0.469; stationary n=1466 med|g|=1.56e-04 mean g=-4.73e-04 neg=0.64 share=0.285; inner/direct=0.00886
+16:13:04 seed 2: hypergrad train w0=100: shift n=37 med|g|=1.43e-02 mean g=5.13e-02 neg=0.16 share=0.462; stationary n=1466 med|g|=6.99e-04 mean g=2.82e-04 neg=0.35 share=0.057; inner/direct=0.00595
+16:13:28 seed 2: hypergrad atk w0=25: shift n=16 med|g|=6.03e-03 mean g=7.26e-02 neg=0.19 share=0.000; stationary n=636 med|g|=3.25e-04 mean g=6.86e-01 neg=0.53 share=0.481; attack n=367 med|g|=1.11e-02 mean g=1.51e+00 neg=0.50 share=0.519; inner/direct=0.0148
+16:13:56 seed 2: hypergrad atk w0=100: shift n=16 med|g|=3.64e-02 mean g=1.72e-01 neg=0.06 share=0.000; stationary n=636 med|g|=2.81e-03 mean g=9.23e-01 neg=0.28 share=0.395; attack n=367 med|g|=3.78e-01 mean g=4.10e+00 neg=0.18 share=0.605; inner/direct=0.0273
+16:13:57 r1_tier1_diag done

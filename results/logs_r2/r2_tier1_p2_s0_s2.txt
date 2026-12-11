@@ -1,0 +1,55 @@
+17:57:50 seed 0: FA constants c1=0.05259 c2=0.05298 tau=3.508
+17:57:50 seed 0 variant acd
+17:57:58   [s0 acd ep] episode 0/40 mean w=67.4 {'k': 0.4039858877658844, 'h': 4.4003143310546875, 'w_r': 8.568706512451172, 'g': 0.875988781452179}
+17:58:51   [s0 acd ep] episode 10/40 mean w=22.5 {'k': -0.1709178239107132, 'h': 2.360361337661743, 'w_r': 4.625226974487305, 'g': 0.41222476959228516}
+17:59:45   [s0 acd ep] episode 20/40 mean w=9.7 {'k': -0.21817225217819214, 'h': 1.7553919553756714, 'w_r': 4.3441243171691895, 'g': 0.2713901400566101}
+18:00:45   [s0 acd ep] episode 30/40 mean w=6.9 {'k': -0.2005203813314438, 'h': 1.4889057874679565, 'w_r': 5.2301177978515625, 'g': 0.23182108998298645}
+18:01:40   [s0 acd ep] episode 39/40 mean w=6.3 {'k': -0.16722624003887177, 'h': 1.2754226922988892, 'w_r': 4.951120376586914, 'g': 0.20568197965621948}
+18:01:40   [s0 acd] pass 0 it 0/203 l_in=0.0130 w=197.0 (sd 0.0)
+18:02:03   [s0 acd] pass 0 it 100/203 l_in=0.0191 w=11.6 (sd 2.1)
+18:02:24   [s0 acd] pass 0 it 200/203 l_in=0.0571 w=12.6 (sd 2.0)
+18:02:25   [s0 acd] pass 1 it 0/203 l_in=0.0207 w=199.9 (sd 0.0)
+18:02:46   [s0 acd] pass 1 it 100/203 l_in=0.0186 w=13.9 (sd 1.6)
+18:03:07   [s0 acd] pass 1 it 200/203 l_in=0.0564 w=13.9 (sd 1.6)
+18:03:07   [s0 acd] pass 2 it 0/203 l_in=0.0149 w=199.9 (sd 0.0)
+18:03:29   [s0 acd] pass 2 it 100/203 l_in=0.0187 w=14.9 (sd 1.1)
+18:03:51   [s0 acd] pass 2 it 200/203 l_in=0.0563 w=15.2 (sd 1.2)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+18:04:03   acd: VAL(atk) AUROC=0.852 AUPRC=0.622 F1=0.521 FPR=0.038 FPRdrift=0.045 w=14.5+-1.2 | dev-test AUROC=0.713 AUPRC=0.529 FPR=0.028  [362+11 s]
+18:04:03 seed 0 variant ad
+18:04:09   [s0 ad ep] episode 0/40 mean w=93.4 
+18:05:12   [s0 ad ep] episode 10/40 mean w=3.8 
+18:06:26   [s0 ad ep] episode 20/40 mean w=4.4 
+18:07:33   [s0 ad ep] episode 30/40 mean w=5.6 
+18:08:31   [s0 ad ep] episode 39/40 mean w=5.4 
+18:08:31   [s0 ad] pass 0 it 0/203 l_in=0.0066 w=5.5 (sd 0.0)
+18:08:51   [s0 ad] pass 0 it 100/203 l_in=0.0184 w=17.6 (sd 0.3)
+18:09:10   [s0 ad] pass 0 it 200/203 l_in=0.0563 w=18.8 (sd 0.7)
+18:09:11   [s0 ad] pass 1 it 0/203 l_in=0.0082 w=19.0 (sd 0.0)
+18:09:30   [s0 ad] pass 1 it 100/203 l_in=0.0186 w=18.5 (sd 0.2)
+18:09:49   [s0 ad] pass 1 it 200/203 l_in=0.0558 w=17.1 (sd 0.3)
+18:09:50   [s0 ad] pass 2 it 0/203 l_in=0.0072 w=17.7 (sd 0.0)
+18:10:09   [s0 ad] pass 2 it 100/203 l_in=0.0187 w=17.4 (sd 0.2)
+18:10:29   [s0 ad] pass 2 it 200/203 l_in=0.0560 w=15.1 (sd 0.1)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+18:10:39   ad: VAL(atk) AUROC=0.854 AUPRC=0.615 F1=0.521 FPR=0.041 FPRdrift=0.045 w=15.4+-0.4 | dev-test AUROC=0.712 AUPRC=0.524 FPR=0.030  [386+10 s]
+18:10:39 seed 0 variant cd
+18:10:39   [s0 cd] pass 0 it 0/203 l_in=0.0130 w=200.0 (sd 0.0)
+18:10:59   [s0 cd] pass 0 it 100/203 l_in=0.0186 w=87.1 (sd 61.5)
+18:11:18   [s0 cd] pass 0 it 200/203 l_in=0.0561 w=54.7 (sd 36.8)
+18:11:18   [s0 cd] pass 1 it 0/203 l_in=0.0137 w=200.0 (sd 0.0)
+18:11:36   [s0 cd] pass 1 it 100/203 l_in=0.0186 w=45.7 (sd 25.6)
+18:11:54   [s0 cd] pass 1 it 200/203 l_in=0.0560 w=35.8 (sd 19.1)
+18:11:55   [s0 cd] pass 2 it 0/203 l_in=0.0119 w=198.5 (sd 0.0)
+18:12:13   [s0 cd] pass 2 it 100/203 l_in=0.0186 w=31.3 (sd 13.9)
+18:12:30   [s0 cd] pass 2 it 200/203 l_in=0.0558 w=28.2 (sd 11.3)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+18:12:39   cd: VAL(atk) AUROC=0.852 AUPRC=0.615 F1=0.522 FPR=0.041 FPRdrift=0.045 w=25.1+-19.5 | dev-test AUROC=0.711 AUPRC=0.523 FPR=0.030  [111+9 s]
+18:12:45 seed 2: FA constants c1=0.05394 c2=0.03621 tau=4.127
+18:12:45 seed 2 variant acd
+18:12:50   [s2 acd ep] episode 0/40 mean w=79.2 {'k': 0.4145481288433075, 'h': 4.618228435516357, 'w_r': 8.943378448486328, 'g': 0.8843172788619995}
+18:13:41   [s2 acd ep] episode 10/40 mean w=17.4 {'k': -0.2383374571800232, 'h': 2.2417545318603516, 'w_r': 3.820826768875122, 'g': 0.3650667667388916}
+18:14:37   [s2 acd ep] episode 20/40 mean w=7.1 {'k': -0.3649740517139435, 'h': 1.5845961570739746, 'w_r': 3.9663660526275635, 'g': 0.23738031089305878}

@@ -1,0 +1,39 @@
+{
+  "seed": 0,
+  "cpu_percent_before": 0.3,
+  "n_windows": 300,
+  "requests": 2038545,
+  "stream_minutes": 7199.997176296975,
+  "poll_template_s_total": 3.090646900000138,
+  "poll_update_ms_per_window": 0.4292566822352125,
+  "t2_ms_per_window_original": 40.14527199999975,
+  "t2_ms_per_window_refined": 40.179955333333055,
+  "cascade_ms_per_window_original": 2.4722222254543642e-05,
+  "cascade_ms_per_window_refined": 0.0019233680556377901,
+  "t1_ms_per_window": 29.028892749993247,
+  "frac_tier2": {
+    "original": 0.3511805555555555,
+    "refined": 0.6859722222222222
+  },
+  "frac_source": "final run (r3_t2.json, seeds 3-7)",
+  "e2e_ms_per_window_original": 43.127156396104304,
+  "e2e_ms_per_window_refined": 57.022406049080196,
+  "e2e_ms_per_window_refined_single_tier": 69.63810476556151,
+  "note": "window = 1 min; batch 1; 2 threads; Tier-1 cost from e3_latency.json (original Tier 1); polling templates are updated for every request, whether or not the window reaches Tier 2",
+  "env": {
+    "python": "3.14.6",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "processor": "Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",
+    "numpy": "2.4.6",
+    "torch": "2.14.0+cpu",
+    "scipy": "1.18.1",
+    "sklearn": "1.9.1",
+    "tensorly": "0.10.0",
+    "ripser": "0.6.15",
+    "pandas": "2.3.3",
+    "matplotlib": "3.11.2",
+    "torch_threads": 2,
+    "OMP_NUM_THREADS": "2"
+  },
+  "cpu_percent_after": 0.0
+}

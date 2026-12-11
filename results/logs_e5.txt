@@ -1,0 +1,1 @@
+14:56:28 E5 done: {'n_D_stages': 16, 'frac_corr_increases': 1.0, 'frac_orig_increases': 0.125, 'frac_orig_decreases': 0.875, 'mean_d_rs_corr': 0.17061393851737233, 'mean_d_rs_orig': -0.039291963794249714, 'mean_corr_protection_part_D': 0.14635508443955453, 'mean_orig_protection_part_D': -0.14635508443955453, 'frac_orig_protection_part_negative': 1.0}

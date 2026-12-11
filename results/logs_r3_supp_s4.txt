@@ -1,0 +1,19 @@
+21:33:01   seed 4 original               F1=0.423 FPR=0.0074 FPRout=0.0027 postR3=0.0036 T2=0.27  (|diff| vs r3_t2_final 0.0e+00)
+21:33:01   seed 4 original_single        F1=0.479 FPR=0.0099 FPRout=0.0060 postR3=0.0082 T2=1.00  (|diff| vs r3_t2_final 0.0e+00)
+21:33:36   seed 4 refined_t2             F1=0.663 FPR=0.0183 FPRout=0.0000 postR3=0.0000 T2=0.62  (|diff| vs r3_t2_final 0.0e+00)
+21:33:36   seed 4 refined_t2_single      F1=0.673 FPR=0.0173 FPRout=0.0027 postR3=0.0036 T2=1.00  (|diff| vs r3_t2_final 0.0e+00)
+21:33:36   seed 4 abl_cascade_only       F1=0.486 FPR=0.0124 FPRout=0.0060 postR3=0.0082 T2=0.54  (|diff| vs r3_t2_final 0.0e+00)
+21:33:36   seed 4 abl_features_only      F1=0.500 FPR=0.0079 FPRout=0.0000 postR3=0.0000 T2=0.27  (|diff| vs r3_t2_final 0.0e+00)
+21:34:13   seed 4 abl_original_rank      F1=0.501 FPR=0.0119 FPRout=0.0034 postR3=0.0045 T2=0.55  (|diff| vs r3_t2_final 0.0e+00)
+21:34:39   [cpl_fix2] calibration: R*=12 R_cc=1 thr=(0.2531645596027374, 0.005852800607681274) (26s)
+21:34:48   [cpl_fix2] features done in 35s
+21:35:34   [cpl_fix2] extended features (all ranks + polling) in 46s
+21:36:02   seed 4 refined_all            F1=0.745 FPR=0.0134 FPRout=0.0074 postR3=0.0100 T2=0.80  (|diff| vs r3_t2_final 0.0e+00)
+21:36:02   seed 4 refined_all_single     F1=0.733 FPR=0.0124 FPRout=0.0074 postR3=0.0100 T2=1.00  (|diff| vs r3_t2_final 0.0e+00)
+21:36:22   [cpl_o4r] calibration: R*=11 R_cc=1 thr=(0.2531645596027374, 0.00471194088459015) (19s)
+21:36:35   [cpl_o4r] features done in 33s
+21:37:32   [cpl_o4r] extended features (all ranks + polling) in 57s
+21:38:02   seed 4 all_o4r                F1=0.672 FPR=0.0129 FPRout=0.0040 postR3=0.0055 T2=0.65
+21:38:02   seed 4 all_o4r_single         F1=0.652 FPR=0.0223 FPRout=0.0174 postR3=0.0236 T2=1.00
+21:38:02   seed 4 all_mix                F1=0.687 FPR=0.0183 FPRout=0.0000 postR3=0.0000 T2=0.69
+21:38:02   seed 4 all_mix_single         F1=0.673 FPR=0.0173 FPRout=0.0027 postR3=0.0036 T2=1.00

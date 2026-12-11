@@ -1,0 +1,122 @@
+18:23:34 T1-e bases: ['fixed2', 'ac']
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+18:23:36 seed 0 fixed2 th=0.25 w_hi=100: VAL AUROC=0.838 AUPRC=0.503 FPR=0.209 on(normal)=0.539 on(attack)=0.992 | dev-test AUPRC=0.418 FPR=0.239
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+18:23:36 seed 0 fixed2 th=0.5 w_hi=100: VAL AUROC=0.849 AUPRC=0.511 FPR=0.204 on(normal)=0.429 on(attack)=0.992 | dev-test AUPRC=0.449 FPR=0.204
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+18:23:36 seed 0 fixed2 th=0.75 w_hi=100: VAL AUROC=0.856 AUPRC=0.517 FPR=0.197 on(normal)=0.364 on(attack)=0.992 | dev-test AUPRC=0.484 FPR=0.166
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+18:23:36 seed 0 fixed2 th=0.25 w_hi=200: VAL AUROC=0.873 AUPRC=0.583 FPR=0.288 on(normal)=0.539 on(attack)=0.992 | dev-test AUPRC=0.466 FPR=0.375
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+18:23:37 seed 0 fixed2 th=0.5 w_hi=200: VAL AUROC=0.876 AUPRC=0.585 FPR=0.269 on(normal)=0.429 on(attack)=0.992 | dev-test AUPRC=0.490 FPR=0.323
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+18:23:37 seed 0 fixed2 th=0.75 w_hi=200: VAL AUROC=0.879 AUPRC=0.587 FPR=0.255 on(normal)=0.364 on(attack)=0.992 | dev-test AUPRC=0.516 FPR=0.270
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+18:23:37 seed 0 ac th=0.25 w_hi=100: VAL AUROC=0.859 AUPRC=0.530 FPR=0.154 on(normal)=0.539 on(attack)=0.992 | dev-test AUPRC=0.460 FPR=0.129
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+18:23:37 seed 0 ac th=0.5 w_hi=100: VAL AUROC=0.864 AUPRC=0.533 FPR=0.153 on(normal)=0.429 on(attack)=0.992 | dev-test AUPRC=0.474 FPR=0.123
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+18:23:37 seed 0 ac th=0.75 w_hi=100: VAL AUROC=0.867 AUPRC=0.536 FPR=0.153 on(normal)=0.364 on(attack)=0.992 | dev-test AUPRC=0.482 FPR=0.119
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+18:23:37 seed 0 ac th=0.25 w_hi=200: VAL AUROC=0.882 AUPRC=0.597 FPR=0.213 on(normal)=0.539 on(attack)=0.992 | dev-test AUPRC=0.501 FPR=0.208
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+18:23:37 seed 0 ac th=0.5 w_hi=200: VAL AUROC=0.883 AUPRC=0.598 FPR=0.213 on(normal)=0.429 on(attack)=0.992 | dev-test AUPRC=0.515 FPR=0.195
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+18:23:37 seed 0 ac th=0.75 w_hi=200: VAL AUROC=0.884 AUPRC=0.599 FPR=0.213 on(normal)=0.364 on(attack)=0.992 | dev-test AUPRC=0.523 FPR=0.186
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+18:23:39 seed 1 fixed2 th=0.25 w_hi=100: VAL AUROC=0.787 AUPRC=0.498 FPR=0.284 on(normal)=0.666 on(attack)=0.989 | dev-test AUPRC=0.486 FPR=0.288
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+18:23:39 seed 1 fixed2 th=0.5 w_hi=100: VAL AUROC=0.806 AUPRC=0.510 FPR=0.249 on(normal)=0.512 on(attack)=0.959 | dev-test AUPRC=0.493 FPR=0.247
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+18:23:39 seed 1 fixed2 th=0.75 w_hi=100: VAL AUROC=0.830 AUPRC=0.530 FPR=0.184 on(normal)=0.351 on(attack)=0.836 | dev-test AUPRC=0.489 FPR=0.229
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+18:23:39 seed 1 fixed2 th=0.25 w_hi=200: VAL AUROC=0.843 AUPRC=0.589 FPR=0.379 on(normal)=0.666 on(attack)=0.989 | dev-test AUPRC=0.506 FPR=0.410
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+18:23:39 seed 1 fixed2 th=0.5 w_hi=200: VAL AUROC=0.848 AUPRC=0.592 FPR=0.333 on(normal)=0.512 on(attack)=0.959 | dev-test AUPRC=0.509 FPR=0.354
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+18:23:39 seed 1 fixed2 th=0.75 w_hi=200: VAL AUROC=0.856 AUPRC=0.599 FPR=0.257 on(normal)=0.351 on(attack)=0.836 | dev-test AUPRC=0.503 FPR=0.331
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+18:23:39 seed 1 ac th=0.25 w_hi=100: VAL AUROC=0.826 AUPRC=0.530 FPR=0.157 on(normal)=0.666 on(attack)=0.989 | dev-test AUPRC=0.463 FPR=0.146
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+18:23:40 seed 1 ac th=0.5 w_hi=100: VAL AUROC=0.829 AUPRC=0.531 FPR=0.157 on(normal)=0.512 on(attack)=0.959 | dev-test AUPRC=0.463 FPR=0.144
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+18:23:40 seed 1 ac th=0.75 w_hi=100: VAL AUROC=0.836 AUPRC=0.541 FPR=0.137 on(normal)=0.351 on(attack)=0.836 | dev-test AUPRC=0.461 FPR=0.143
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+18:23:40 seed 1 ac th=0.25 w_hi=200: VAL AUROC=0.859 AUPRC=0.604 FPR=0.228 on(normal)=0.666 on(attack)=0.989 | dev-test AUPRC=0.481 FPR=0.249
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+18:23:40 seed 1 ac th=0.5 w_hi=200: VAL AUROC=0.856 AUPRC=0.601 FPR=0.228 on(normal)=0.512 on(attack)=0.959 | dev-test AUPRC=0.479 FPR=0.243
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+18:23:40 seed 1 ac th=0.75 w_hi=200: VAL AUROC=0.860 AUPRC=0.606 FPR=0.197 on(normal)=0.351 on(attack)=0.836 | dev-test AUPRC=0.477 FPR=0.241
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+18:23:44 seed 2 fixed2 th=0.25 w_hi=100: VAL AUROC=0.711 AUPRC=0.525 FPR=0.372 on(normal)=0.729 on(attack)=0.994 | dev-test AUPRC=0.399 FPR=0.254
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+18:23:44 seed 2 fixed2 th=0.5 w_hi=100: VAL AUROC=0.740 AUPRC=0.536 FPR=0.332 on(normal)=0.618 on(attack)=0.990 | dev-test AUPRC=0.419 FPR=0.218
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+18:23:44 seed 2 fixed2 th=0.75 w_hi=100: VAL AUROC=0.766 AUPRC=0.551 FPR=0.302 on(normal)=0.506 on(attack)=0.990 | dev-test AUPRC=0.438 FPR=0.190
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+18:23:44 seed 2 fixed2 th=0.25 w_hi=200: VAL AUROC=0.791 AUPRC=0.640 FPR=0.484 on(normal)=0.729 on(attack)=0.994 | dev-test AUPRC=0.418 FPR=0.354
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+18:23:44 seed 2 fixed2 th=0.5 w_hi=200: VAL AUROC=0.803 AUPRC=0.643 FPR=0.443 on(normal)=0.618 on(attack)=0.990 | dev-test AUPRC=0.434 FPR=0.308
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+18:23:44 seed 2 fixed2 th=0.75 w_hi=200: VAL AUROC=0.819 AUPRC=0.652 FPR=0.395 on(normal)=0.506 on(attack)=0.990 | dev-test AUPRC=0.448 FPR=0.271
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+18:23:45 seed 2 ac th=0.25 w_hi=100: VAL AUROC=0.754 AUPRC=0.554 FPR=0.181 on(normal)=0.729 on(attack)=0.994 | dev-test AUPRC=0.421 FPR=0.114
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+18:23:45 seed 2 ac th=0.5 w_hi=100: VAL AUROC=0.766 AUPRC=0.557 FPR=0.181 on(normal)=0.618 on(attack)=0.990 | dev-test AUPRC=0.427 FPR=0.113
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+18:23:45 seed 2 ac th=0.75 w_hi=100: VAL AUROC=0.777 AUPRC=0.563 FPR=0.181 on(normal)=0.506 on(attack)=0.990 | dev-test AUPRC=0.432 FPR=0.110
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+18:23:45 seed 2 ac th=0.25 w_hi=200: VAL AUROC=0.815 AUPRC=0.653 FPR=0.275 on(normal)=0.729 on(attack)=0.994 | dev-test AUPRC=0.437 FPR=0.194
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+18:23:45 seed 2 ac th=0.5 w_hi=200: VAL AUROC=0.819 AUPRC=0.653 FPR=0.275 on(normal)=0.618 on(attack)=0.990 | dev-test AUPRC=0.442 FPR=0.192
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+18:23:45 seed 2 ac th=0.75 w_hi=200: VAL AUROC=0.825 AUPRC=0.657 FPR=0.273 on(normal)=0.506 on(attack)=0.990 | dev-test AUPRC=0.447 FPR=0.189
+18:23:45 r2_tier1_threat done

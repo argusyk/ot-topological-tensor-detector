@@ -1,0 +1,16 @@
+21:52:33   [meta] calibration: R*=11 R_cc=1 thr=(0.2531645596027374, 1.0402500629425053e-05) (20s)
+21:53:09   [meta] features done in 56s
+21:54:31   [meta] extended features (all ranks + polling) in 81s
+21:55:01   seed 7 original               F1=0.586 FPR=0.0076 FPRout=0.0000 recB=0.018 T2=0.34
+21:55:01   seed 7 original_single        F1=0.678 FPR=0.0087 FPRout=0.0000 recB=0.100 T2=1.00
+21:55:34   seed 7 refined_t2             F1=0.682 FPR=0.0336 FPRout=0.0043 recB=0.336 T2=0.67
+21:55:34   seed 7 refined_t2_single      F1=0.645 FPR=0.0316 FPRout=0.0043 recB=0.290 T2=1.00
+21:55:34   seed 7 abl_cascade_only       F1=0.688 FPR=0.0097 FPRout=0.0000 recB=0.097 T2=0.67
+21:55:34   seed 7 abl_features_only      F1=0.571 FPR=0.0168 FPRout=0.0035 recB=0.110 T2=0.34
+21:56:07   seed 7 abl_original_rank      F1=0.706 FPR=0.0137 FPRout=0.0000 recB=0.149 T2=0.69
+21:56:27   [t1ref] calibration: R*=11 R_cc=2 thr=(0.2531645596027374, 0.002593208849430084) (20s)
+21:56:37   [t1ref] features done in 30s
+21:57:14   [t1ref] extended features (all ranks + polling) in 37s
+21:57:42   seed 7 refined_all            F1=0.791 FPR=0.0219 FPRout=0.0092 recB=0.454 T2=0.85
+21:57:42   seed 7 refined_all_single     F1=0.804 FPR=0.0193 FPRout=0.0092 recB=0.515 T2=1.00
+21:57:42 guard: 0 refits {}

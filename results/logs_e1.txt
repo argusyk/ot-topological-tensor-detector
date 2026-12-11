@@ -1,0 +1,4 @@
+14:46:27 seed 0: 4067915 tx, test attack frac 0.261
+14:46:39 seed 1: 4071124 tx, test attack frac 0.266
+14:46:44 seed 2: 4147708 tx, test attack frac 0.223
+14:46:44 E1 done

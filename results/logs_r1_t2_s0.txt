@@ -1,0 +1,30 @@
+15:54:10   [meta] extended features (all ranks + polling) in 69s
+15:54:10 seed 0: R*(orig)=12 R_cc=2 ranks to evaluate [1, 2, 4, 8, 12]
+15:58:43   seed 0 R1               LOCO single-tier F1=0.836 two-tier F1=0.646 (273s)
+16:06:49   seed 0 R2               LOCO single-tier F1=0.743 two-tier F1=0.573 (486s)
+Traceback (most recent call last):
+  File "experiments\r1_t2_fit.py", line 117, in <module>
+    main()
+    ~~~~^^
+  File "experiments\r1_t2_fit.py", line 93, in main
+    clf = P.fit_hgb(np.concatenate([Xs["train"], Xs["atk"][tr]]), np.concatenate([ytr_n, yatk[tr]]), seed)
+  File "src\pipeline.py", line 197, in fit_hgb
+    clf.fit(Xtr, ytr)
+    ~~~~~~~^^^^^^^^^^
+  File "<local path>\site-packages\sklearn\base.py", line 1403, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File "<local path>\site-packages\sklearn\ensemble\_hist_gradient_boosting\gradient_boosting.py", line 841, in fit
+    grower.grow()
+    ~~~~~~~~~~~^^
+  File "<local path>\site-packages\sklearn\ensemble\_hist_gradient_boosting\grower.py", line 386, in grow
+    self.split_next()
+    ~~~~~~~~~~~~~~~^^
+  File "<local path>\site-packages\sklearn\ensemble\_hist_gradient_boosting\grower.py", line 618, in split_next
+    smallest_child.histograms = self.histogram_builder.compute_histograms_brute(
+                                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        smallest_child.sample_indices, smallest_child.allowed_features
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "sklearn/ensemble/_hist_gradient_boosting/histogram.pyx", line 142, in sklearn.ensemble._hist_gradient_boosting.histogram.HistogramBuilder.compute_histograms_brute
+numpy._core._exceptions._ArrayMemoryError: Unable to allocate 2.53 MiB for an array with shape (519, 256) and data type [('sum_gradients', '<f8'), ('sum_hessians', '<f8'), ('count', '<u4')]

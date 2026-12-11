@@ -1,0 +1,145 @@
+21:20:34 seed 3: R4 data checks passed (t4 = 102.5 h = step 36900; first changed feature step 36900)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+21:20:53 seed 3 meta: FPR in R4 window std 0.0587 -> R4 0.1111 | test FPR 0.0503 -> 0.0703 AUPRC 0.474 -> 0.432 | check z<t4 0.0e+00 (18 s)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+21:21:12 seed 3 nometa: FPR in R4 window std 0.0546 -> R4 0.1109 | test FPR 0.0468 -> 0.0683 AUPRC 0.479 -> 0.435 | check z<t4 0.0e+00 (20 s)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+21:21:30 seed 3 heuristic: FPR in R4 window std 0.0216 -> R4 0.0852 | test FPR 0.0181 -> 0.0424 AUPRC 0.534 -> 0.461 | check z<t4 0.0e+00 (18 s)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+21:21:47 seed 3 fixed25: FPR in R4 window std 0.0338 -> R4 0.0962 | test FPR 0.0283 -> 0.0521 AUPRC 0.512 -> 0.448 | check z<t4 0.0e+00 (17 s)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+21:22:05 seed 3 fixed100: FPR in R4 window std 0.0876 -> R4 0.1266 | test FPR 0.0760 -> 0.0909 AUPRC 0.445 -> 0.413 | check z<t4 0.0e+00 (18 s)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+21:22:20 seed 3 fixed200: FPR in R4 window std 0.1406 -> R4 0.1661 | test FPR 0.1161 -> 0.1258 AUPRC 0.436 -> 0.417 | check z<t4 0.0e+00 (15 s)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+21:22:36 seed 3 fixed2: FPR in R4 window std 0.0126 -> R4 0.0713 | test FPR 0.0114 -> 0.0338 AUPRC 0.559 -> 0.486 | check z<t4 0.0e+00 (16 s)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+21:23:12 seed 3 fixed10: FPR in R4 window std 0.0216 -> R4 0.0919 | test FPR 0.0173 -> 0.0442 AUPRC 0.538 -> 0.461 | check z<t4 0.0e+00 (36 s)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+21:23:49 seed 3 ac: FPR in R4 window std 0.0218 -> R4 0.0936 | test FPR 0.0176 -> 0.0450 AUPRC 0.534 -> 0.460 | check z<t4 0.0e+00 (37 s)
+21:23:49 r4_tier1 seed 3 done
+21:23:51 seed 4: R4 data checks passed (t4 = 102.5 h = step 36900; first changed feature step 36900)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+21:24:04 seed 4 meta: FPR in R4 window std 0.0406 -> R4 0.1169 | test FPR 0.0459 -> 0.0743 AUPRC 0.530 -> 0.482 | check z<t4 0.0e+00 (12 s)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+21:24:15 seed 4 nometa: FPR in R4 window std 0.0665 -> R4 0.1220 | test FPR 0.0722 -> 0.0929 AUPRC 0.502 -> 0.470 | check z<t4 0.0e+00 (12 s)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+21:24:24 seed 4 heuristic: FPR in R4 window std 0.0149 -> R4 0.0676 | test FPR 0.0181 -> 0.0378 AUPRC 0.578 -> 0.511 | check z<t4 0.0e+00 (9 s)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+21:24:36 seed 4 fixed25: FPR in R4 window std 0.0235 -> R4 0.1071 | test FPR 0.0295 -> 0.0607 AUPRC 0.564 -> 0.502 | check z<t4 0.0e+00 (12 s)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+21:24:47 seed 4 fixed100: FPR in R4 window std 0.0734 -> R4 0.1386 | test FPR 0.0808 -> 0.1051 AUPRC 0.495 -> 0.465 | check z<t4 0.0e+00 (11 s)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+21:24:55 seed 4 fixed200: FPR in R4 window std 0.1080 -> R4 0.1304 | test FPR 0.1228 -> 0.1312 AUPRC 0.469 -> 0.453 | check z<t4 0.0e+00 (8 s)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+21:25:10 seed 4 fixed2: FPR in R4 window std 0.0084 -> R4 0.0721 | test FPR 0.0091 -> 0.0328 AUPRC 0.570 -> 0.511 | check z<t4 0.0e+00 (15 s)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+21:25:35 seed 4 fixed10: FPR in R4 window std 0.0137 -> R4 0.0931 | test FPR 0.0178 -> 0.0474 AUPRC 0.583 -> 0.512 | check z<t4 0.0e+00 (25 s)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+21:25:49 seed 4 ac: FPR in R4 window std 0.0135 -> R4 0.0942 | test FPR 0.0170 -> 0.0471 AUPRC 0.584 -> 0.512 | check z<t4 0.0e+00 (14 s)
+21:25:49 r4_tier1 seed 4 done
+21:25:55 seed 5: R4 data checks passed (t4 = 102.5 h = step 36900; first changed feature step 36900)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+21:26:13 seed 5 meta: FPR in R4 window std 0.0401 -> R4 0.0920 | test FPR 0.0317 -> 0.0492 AUPRC 0.511 -> 0.480 | check z<t4 0.0e+00 (17 s)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+21:26:29 seed 5 nometa: FPR in R4 window std 0.0845 -> R4 0.1176 | test FPR 0.0609 -> 0.0721 AUPRC 0.496 -> 0.483 | check z<t4 0.0e+00 (15 s)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+21:26:42 seed 5 heuristic: FPR in R4 window std 0.0212 -> R4 0.0786 | test FPR 0.0176 -> 0.0370 AUPRC 0.559 -> 0.522 | check z<t4 0.0e+00 (13 s)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+21:26:56 seed 5 fixed25: FPR in R4 window std 0.0357 -> R4 0.0956 | test FPR 0.0282 -> 0.0484 AUPRC 0.516 -> 0.486 | check z<t4 0.0e+00 (15 s)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+21:27:14 seed 5 fixed100: FPR in R4 window std 0.0926 -> R4 0.1140 | test FPR 0.0648 -> 0.0721 AUPRC 0.499 -> 0.487 | check z<t4 0.0e+00 (17 s)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+21:27:32 seed 5 fixed200: FPR in R4 window std 0.1771 -> R4 0.2026 | test FPR 0.1037 -> 0.1123 AUPRC 0.536 -> 0.533 | check z<t4 0.0e+00 (18 s)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+21:27:45 seed 5 fixed2: FPR in R4 window std 0.0115 -> R4 0.0512 | test FPR 0.0106 -> 0.0240 AUPRC 0.565 -> 0.539 | check z<t4 0.0e+00 (13 s)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+21:28:20 seed 5 fixed10: FPR in R4 window std 0.0221 -> R4 0.0824 | test FPR 0.0177 -> 0.0381 AUPRC 0.553 -> 0.520 | check z<t4 0.0e+00 (34 s)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+21:28:40 seed 5 ac: FPR in R4 window std 0.0263 -> R4 0.0894 | test FPR 0.0206 -> 0.0419 AUPRC 0.543 -> 0.511 | check z<t4 0.0e+00 (20 s)
+21:28:40 r4_tier1 seed 5 done
+21:28:46 seed 6: R4 data checks passed (t4 = 102.5 h = step 36900; first changed feature step 36900)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+21:29:04 seed 6 meta: FPR in R4 window std 0.0522 -> R4 0.3940 | test FPR 0.0468 -> 0.1734 AUPRC 0.493 -> 0.420 | check z<t4 0.0e+00 (18 s)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+21:29:22 seed 6 nometa: FPR in R4 window std 0.0541 -> R4 0.4074 | test FPR 0.0490 -> 0.1799 AUPRC 0.492 -> 0.420 | check z<t4 0.0e+00 (18 s)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+21:29:38 seed 6 heuristic: FPR in R4 window std 0.0417 -> R4 0.3835 | test FPR 0.0387 -> 0.1654 AUPRC 0.509 -> 0.430 | check z<t4 0.0e+00 (15 s)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+21:29:55 seed 6 fixed25: FPR in R4 window std 0.0582 -> R4 0.3927 | test FPR 0.0522 -> 0.1761 AUPRC 0.481 -> 0.414 | check z<t4 0.0e+00 (17 s)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+21:30:06 seed 6 fixed100: FPR in R4 window std 0.0913 -> R4 0.2482 | test FPR 0.0984 -> 0.1565 AUPRC 0.430 -> 0.398 | check z<t4 0.0e+00 (12 s)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+21:30:17 seed 6 fixed200: FPR in R4 window std 0.1256 -> R4 0.2595 | test FPR 0.1425 -> 0.1921 AUPRC 0.454 -> 0.430 | check z<t4 0.0e+00 (11 s)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+21:30:33 seed 6 fixed2: FPR in R4 window std 0.0285 -> R4 0.3490 | test FPR 0.0273 -> 0.1460 AUPRC 0.506 -> 0.448 | check z<t4 0.0e+00 (16 s)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+21:31:09 seed 6 fixed10: FPR in R4 window std 0.0443 -> R4 0.3955 | test FPR 0.0395 -> 0.1696 AUPRC 0.511 -> 0.431 | check z<t4 0.0e+00 (36 s)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+21:31:27 seed 6 ac: FPR in R4 window std 0.0432 -> R4 0.3972 | test FPR 0.0390 -> 0.1701 AUPRC 0.513 -> 0.432 | check z<t4 0.0e+00 (19 s)
+21:31:27 r4_tier1 seed 6 done
+21:31:32 seed 7: R4 data checks passed (t4 = 102.5 h = step 36900; first changed feature step 36900)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+21:31:43 seed 7 meta: FPR in R4 window std 0.0872 -> R4 0.1869 | test FPR 0.0732 -> 0.1086 AUPRC 0.509 -> 0.476 | check z<t4 0.0e+00 (11 s)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+21:31:56 seed 7 nometa: FPR in R4 window std 0.0689 -> R4 0.1890 | test FPR 0.0570 -> 0.0997 AUPRC 0.529 -> 0.487 | check z<t4 0.0e+00 (13 s)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+21:32:09 seed 7 heuristic: FPR in R4 window std 0.0210 -> R4 0.1130 | test FPR 0.0169 -> 0.0496 AUPRC 0.605 -> 0.532 | check z<t4 0.0e+00 (12 s)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+21:32:18 seed 7 fixed25: FPR in R4 window std 0.0358 -> R4 0.1185 | test FPR 0.0299 -> 0.0593 AUPRC 0.573 -> 0.510 | check z<t4 0.0e+00 (9 s)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+21:32:27 seed 7 fixed100: FPR in R4 window std 0.1054 -> R4 0.1833 | test FPR 0.0879 -> 0.1156 AUPRC 0.510 -> 0.481 | check z<t4 0.0e+00 (8 s)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+21:32:34 seed 7 fixed200: FPR in R4 window std 0.1681 -> R4 0.2398 | test FPR 0.1353 -> 0.1608 AUPRC 0.511 -> 0.496 | check z<t4 0.0e+00 (8 s)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+21:32:44 seed 7 fixed2: FPR in R4 window std 0.0117 -> R4 0.1230 | test FPR 0.0087 -> 0.0483 AUPRC 0.613 -> 0.548 | check z<t4 0.0e+00 (10 s)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+21:33:08 seed 7 fixed10: FPR in R4 window std 0.0191 -> R4 0.1058 | test FPR 0.0156 -> 0.0464 AUPRC 0.605 -> 0.531 | check z<t4 0.0e+00 (24 s)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+21:33:21 seed 7 ac: FPR in R4 window std 0.0184 -> R4 0.1085 | test FPR 0.0147 -> 0.0468 AUPRC 0.608 -> 0.533 | check z<t4 0.0e+00 (12 s)
+21:33:21 r4_tier1 seed 7 done

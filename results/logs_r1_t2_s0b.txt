@@ -1,0 +1,9 @@
+16:15:12 seed 0: R*(orig)=12 R_cc=2 ranks to evaluate [1, 2, 4, 8, 12]
+16:22:23   seed 0 R12              LOCO single-tier F1=0.824 two-tier F1=0.662 (431s)
+16:29:02   seed 0 poll             LOCO single-tier F1=0.872 two-tier F1=0.661 (399s)
+16:34:36   seed 0 R1               LOCO single-tier F1=0.836 two-tier F1=0.646 (334s)
+16:38:32   seed 0 R2               LOCO single-tier F1=0.743 two-tier F1=0.573 (237s)
+16:42:13   seed 0 R4               LOCO single-tier F1=0.808 two-tier F1=0.628 (220s)
+16:45:48   seed 0 R8               LOCO single-tier F1=0.840 two-tier F1=0.637 (216s)
+16:46:17   seed 0 poll_only_extra  LOCO single-tier F1=0.650 two-tier F1=0.408 (29s)
+16:46:18 seed 0 done in 0s

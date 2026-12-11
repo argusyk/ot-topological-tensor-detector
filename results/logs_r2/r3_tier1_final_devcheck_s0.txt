@@ -1,0 +1,41 @@
+18:35:43   [fixed] pass 0 it 0/203 loss=0.1190 w=2.0
+18:35:48   [fixed] pass 0 it 100/203 loss=0.0212 w=2.0
+18:35:53   [fixed] pass 0 it 200/203 loss=0.1237 w=2.0
+18:35:54   [fixed] pass 1 it 0/203 loss=0.0513 w=2.0
+18:35:59   [fixed] pass 1 it 100/203 loss=0.0205 w=2.0
+18:36:04   [fixed] pass 1 it 200/203 loss=0.0832 w=2.0
+18:36:04   [fixed] pass 2 it 0/203 loss=0.0162 w=2.0
+18:36:09   [fixed] pass 2 it 100/203 loss=0.0205 w=2.0
+18:36:14   [fixed] pass 2 it 200/203 loss=0.0715 w=2.0
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+18:36:23 seed 0 fixed2: FINAL test AUROC=0.702 AUPRC=0.559 FPR=0.018 campaigns 1.00
+18:36:27   [s0 ac ep] episode 0/40 mean w=68.3 {'k': 0.4210636019706726, 'h': 4.650627136230469, 'w_r': 8.958011627197266, 'g': 0.8758735656738281}
+18:37:13   [s0 ac ep] episode 10/40 mean w=44.9 {'k': 0.17383496463298798, 'h': 3.896247625350952, 'w_r': 4.870028972625732, 'g': 0.381611168384552}
+18:38:02   [s0 ac ep] episode 20/40 mean w=42.0 {'k': -0.019454849883913994, 'h': 3.54427433013916, 'w_r': 5.724264144897461, 'g': 0.20472072064876556}
+18:38:56   [s0 ac ep] episode 30/40 mean w=16.5 {'k': -0.07047559320926666, 'h': 3.2975919246673584, 'w_r': 5.562002182006836, 'g': 0.12683644890785217}
+18:39:46   [s0 ac ep] episode 39/40 mean w=12.7 {'k': -0.14289307594299316, 'h': 2.865176200866699, 'w_r': 5.333616256713867, 'g': 0.07397396862506866}
+18:39:46   [s0 ac] pass 0 it 0/203 l_in=0.0113 w=79.3 (sd 0.0)
+18:40:09   [s0 ac] pass 0 it 100/203 l_in=0.0195 w=9.7 (sd 3.3)
+18:40:32   [s0 ac] pass 0 it 200/203 l_in=0.0580 w=9.9 (sd 2.1)
+18:40:32   [s0 ac] pass 1 it 0/203 l_in=0.0236 w=82.6 (sd 0.0)
+18:40:54   [s0 ac] pass 1 it 100/203 l_in=0.0191 w=11.2 (sd 3.4)
+18:41:16   [s0 ac] pass 1 it 200/203 l_in=0.0573 w=11.4 (sd 2.2)
+18:41:17   [s0 ac] pass 2 it 0/203 l_in=0.0142 w=86.2 (sd 0.0)
+18:41:38   [s0 ac] pass 2 it 100/203 l_in=0.0189 w=12.7 (sd 3.6)
+18:41:58   [s0 ac] pass 2 it 200/203 l_in=0.0568 w=12.7 (sd 2.2)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+18:42:09 seed 0 ac: FINAL test AUROC=0.713 AUPRC=0.537 FPR=0.025 campaigns 1.00
+18:42:09   [fixed] pass 0 it 0/203 loss=0.0094 w=10.0
+18:42:16   [fixed] pass 0 it 100/203 loss=0.0188 w=10.0
+18:42:22   [fixed] pass 0 it 200/203 loss=0.0570 w=10.0
+18:42:22   [fixed] pass 1 it 0/203 loss=0.0049 w=10.0
+18:42:29   [fixed] pass 1 it 100/203 loss=0.0188 w=10.0
+18:42:35   [fixed] pass 1 it 200/203 loss=0.0567 w=10.0
+18:42:35   [fixed] pass 2 it 0/203 loss=0.0052 w=10.0
+18:42:41   [fixed] pass 2 it 100/203 loss=0.0189 w=10.0
+18:42:47   [fixed] pass 2 it 200/203 loss=0.0564 w=10.0
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+18:42:56 seed 0 fixed10: FINAL test AUROC=0.713 AUPRC=0.536 FPR=0.025 campaigns 1.00

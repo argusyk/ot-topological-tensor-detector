@@ -1,0 +1,5 @@
+23:05:55 seed 3: PLC1 periodic 0.999->0.277 req/min 107.6->119.8  PLC2 periodic 0.999->0.555 req/min 107.6->107.8  PLC3 periodic 0.999->0.279 req/min 107.6->119.8
+23:06:02 seed 4: PLC1 periodic 0.999->0.268 req/min 105.9->117.9  PLC2 periodic 0.999->0.545 req/min 105.9->105.9  PLC3 periodic 0.999->0.270 req/min 105.9->117.9
+23:06:09 seed 5: PLC1 periodic 0.998->0.276 req/min 104.0->115.8  PLC2 periodic 0.999->0.559 req/min 104.0->103.8  PLC3 periodic 0.999->0.280 req/min 104.0->115.8
+23:06:17 seed 6: PLC1 periodic 0.999->0.264 req/min 107.7->119.5  PLC2 periodic 0.999->0.530 req/min 107.7->107.5  PLC3 periodic 0.999->0.268 req/min 107.7->119.5
+23:06:24 seed 7: PLC1 periodic 0.999->0.268 req/min 106.3->118.0  PLC2 periodic 1.000->0.541 req/min 106.2->106.0  PLC3 periodic 0.999->0.265 req/min 106.3->118.0

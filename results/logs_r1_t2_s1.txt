@@ -1,0 +1,10 @@
+15:54:40   [meta] extended features (all ranks + polling) in 99s
+15:54:40 seed 1: R*(orig)=12 R_cc=1 ranks to evaluate [1, 2, 4, 8, 12]
+15:59:57   seed 1 R1               LOCO single-tier F1=0.720 two-tier F1=0.577 (317s)
+16:09:02   seed 1 R2               LOCO single-tier F1=0.756 two-tier F1=0.613 (545s)
+16:16:20   seed 1 R4               LOCO single-tier F1=0.799 two-tier F1=0.632 (438s)
+16:23:18   seed 1 R8               LOCO single-tier F1=0.763 two-tier F1=0.627 (418s)
+16:30:21   seed 1 R12              LOCO single-tier F1=0.671 two-tier F1=0.574 (423s)
+16:36:06   seed 1 poll             LOCO single-tier F1=0.694 two-tier F1=0.593 (346s)
+16:37:07   seed 1 poll_only_extra  LOCO single-tier F1=0.672 two-tier F1=0.504 (61s)
+16:37:07 seed 1 done in 1s

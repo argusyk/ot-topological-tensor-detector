@@ -1,0 +1,55 @@
+14:10:28   seed 0 tier1_only_meta        P=0.735 R=0.214 F1=0.331 FPR=0.027 drift=0.062 camp=1.00 early=1.00 mF1=nan
+14:10:28   seed 0 two_tier_meta          P=0.982 R=0.508 F1=0.670 FPR=0.003 drift=0.007 camp=1.00 early=1.00 mF1=0.660
+14:10:28   seed 0 two_tier_meta_unsup    P=0.785 R=0.184 F1=0.299 FPR=0.018 drift=0.007 camp=0.88 early=0.80 mF1=nan
+14:10:28   seed 0 single_tier_meta       P=0.967 R=0.619 F1=0.755 FPR=0.008 drift=0.007 camp=1.00 early=1.00 mF1=0.739
+14:10:28   seed 0 o5_fixed_single        P=0.788 R=0.326 F1=0.462 FPR=0.031 drift=0.014 camp=1.00 early=1.00 mF1=0.503
+14:10:28   seed 0 iforest                P=0.596 R=0.041 F1=0.077 FPR=0.010 drift=0.083 camp=0.25 early=0.20 mF1=nan
+14:10:28   seed 0 lstm_ae                P=0.827 R=0.615 F1=0.706 FPR=0.046 drift=0.117 camp=1.00 early=1.00 mF1=nan
+14:10:35   rank chunk train 0: R*=12 R_cc=1 R*(lam=1)=1 R*(lam=10)=1
+14:10:43   rank chunk train 1: R*=11 R_cc=1 R*(lam=1)=11 R*(lam=10)=1
+14:10:50   rank chunk train 2: R*=12 R_cc=1 R*(lam=1)=12 R*(lam=10)=1
+14:10:56   rank chunk train 3: R*=3 R_cc=1 R*(lam=1)=1 R*(lam=10)=1
+14:11:01   rank chunk train 4: R*=11 R_cc=1 R*(lam=1)=1 R*(lam=10)=1
+14:11:09   rank chunk test 0: R*=3 R_cc=3 R*(lam=1)=1 R*(lam=10)=1
+14:11:19   rank chunk test 1: R*=12 R_cc=3 R*(lam=1)=12 R*(lam=10)=1
+14:11:30   rank chunk test 2: R*=11 R_cc=2 R*(lam=1)=11 R*(lam=10)=1
+14:11:37   rank chunk test 3: R*=12 R_cc=2 R*(lam=1)=1 R*(lam=10)=1
+14:11:46   rank chunk test 4: R*=1 R_cc=2 R*(lam=1)=1 R*(lam=10)=1
+14:11:55   rank chunk test 5: R*=12 R_cc=1 R*(lam=1)=12 R*(lam=10)=1
+14:12:05   rank chunk test 6: R*=12 R_cc=1 R*(lam=1)=12 R*(lam=10)=1
+14:12:12   rank chunk test 7: R*=12 R_cc=2 R*(lam=1)=1 R*(lam=10)=1
+14:12:46   [meta] calibration: R*=12 R_cc=1 thr=(0.2531645596027374, 3.4758448600769055e-05) (32s)
+14:13:28   [meta] features done in 74s
+14:14:02   [fixed100] calibration: R*=12 R_cc=1 thr=(0.2531645596027374, 1.1058151721954348e-05) (34s)
+14:15:18   [fixed100] features done in 110s
+14:15:51   [heuristic] calibration: R*=12 R_cc=1 thr=(0.2531645596027374, 1.2993812561035156e-05) (33s)
+14:16:30   [heuristic] features done in 72s
+14:16:46   [meta_notemp] calibration: R*=12 R_cc=1 thr=(0.2531645596027374, 3.4679472446441646e-05) (16s)
+14:17:25   [meta_notemp] features done in 55s
+14:17:38   [meta_nosrc] calibration: R*=12 R_cc=1 thr=(0.2531645596027374, 3.2261013984680176e-05) (14s)
+14:18:15   [meta_nosrc] features done in 50s
+14:20:29   seed 1 tier1_only_meta        P=0.718 R=0.232 F1=0.351 FPR=0.033 drift=0.054 camp=1.00 early=1.00 mF1=nan
+14:20:29   seed 1 two_tier_meta          P=0.961 R=0.416 F1=0.581 FPR=0.006 drift=0.000 camp=1.00 early=1.00 mF1=0.624
+14:20:29   seed 1 two_tier_meta_unsup    P=0.560 R=0.103 F1=0.174 FPR=0.029 drift=0.006 camp=1.00 early=0.75 mF1=nan
+14:20:29   seed 1 single_tier_meta       P=0.953 R=0.480 F1=0.638 FPR=0.009 drift=0.006 camp=1.00 early=1.00 mF1=0.692
+14:20:29   seed 1 o5_fixed_single        P=0.859 R=0.420 F1=0.564 FPR=0.025 drift=0.006 camp=1.00 early=0.88 mF1=0.547
+14:20:29   seed 1 iforest                P=0.000 R=0.000 F1=0.000 FPR=0.003 drift=0.042 camp=0.00 early=0.00 mF1=nan
+14:20:29   seed 1 lstm_ae                P=0.822 R=0.566 F1=0.670 FPR=0.044 drift=0.065 camp=1.00 early=1.00 mF1=nan
+14:21:05   [meta] calibration: R*=12 R_cc=1 thr=(0.2531645596027374, 7.897615432739261e-06) (34s)
+14:22:11   [meta] features done in 101s
+14:22:47   [fixed100] calibration: R*=12 R_cc=1 thr=(0.2531645596027374, 5.942583084106446e-06) (36s)
+14:24:16   [fixed100] features done in 124s
+14:25:00   [heuristic] calibration: R*=11 R_cc=1 thr=(0.2531645596027374, 7.975101470947266e-06) (44s)
+14:25:40   [heuristic] features done in 85s
+14:25:53   [meta_notemp] calibration: R*=12 R_cc=1 thr=(0.2531645596027374, 7.897615432739261e-06) (12s)
+14:26:30   [meta_notemp] features done in 49s
+14:26:38   [meta_nosrc] calibration: R*=12 R_cc=1 thr=(0.2531645596027374, 7.599592208862305e-06) (8s)
+14:27:17   [meta_nosrc] features done in 47s
+14:28:55   seed 2 tier1_only_meta        P=0.504 R=0.198 F1=0.284 FPR=0.056 drift=0.159 camp=0.75 early=1.00 mF1=nan
+14:28:55   seed 2 two_tier_meta          P=0.803 R=0.380 F1=0.516 FPR=0.027 drift=0.006 camp=0.88 early=1.00 mF1=0.532
+14:28:55   seed 2 two_tier_meta_unsup    P=0.457 R=0.142 F1=0.216 FPR=0.048 drift=0.170 camp=0.62 early=0.80 mF1=nan
+14:28:55   seed 2 single_tier_meta       P=0.727 R=0.511 F1=0.600 FPR=0.055 drift=0.011 camp=0.88 early=1.00 mF1=0.597
+14:28:55   seed 2 o5_fixed_single        P=0.361 R=0.667 F1=0.468 FPR=0.339 drift=0.131 camp=0.88 early=1.00 mF1=0.542
+14:28:55   seed 2 iforest                P=0.000 R=0.000 F1=0.000 FPR=0.007 drift=0.091 camp=0.12 early=0.00 mF1=nan
+14:28:55   seed 2 lstm_ae                P=0.708 R=0.424 F1=0.530 FPR=0.050 drift=0.080 camp=1.00 early=1.00 mF1=nan
+14:28:58 E3 done

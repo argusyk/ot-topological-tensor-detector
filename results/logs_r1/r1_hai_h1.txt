@@ -1,0 +1,50 @@
+16:00:01 HAI loaded: train (280800, 66), test1 (54000, 66)
+16:00:07   pretrain 0/1200 loss=0.1514
+16:01:14   pretrain 300/1200 loss=0.0846
+16:02:27   pretrain 600/1200 loss=0.0842
+16:03:38   pretrain 900/1200 loss=0.0887
+16:04:41   pretrain 1199/1200 loss=0.0629
+16:05:14   [meta] pass 0 it 0/625 loss=0.0528 w=98.4
+16:06:12   [meta] pass 0 it 100/625 loss=0.0921 w=35.4
+16:07:11   [meta] pass 0 it 200/625 loss=0.0987 w=37.0
+16:08:21   [meta] pass 0 it 300/625 loss=0.0670 w=28.9
+16:09:42   [meta] pass 0 it 400/625 loss=0.0531 w=49.4
+16:10:56   [meta] pass 0 it 500/625 loss=0.1021 w=47.2
+16:12:00   [meta] pass 0 it 600/625 loss=0.0433 w=46.1
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+16:13:22   H1 seed 0 mean_agg: AUROC=0.772 AUPRC=0.310 F1=0.292 FPR=0.0075 evRec=1.00 segP=0.28 evF1=0.44 FA/h=3.46
+16:13:22   H1 seed 0 topk: AUROC=0.771 AUPRC=0.305 F1=0.282 FPR=0.0071 evRec=1.00 segP=0.24 evF1=0.38 FA/h=4.09
+16:13:22   pretrain 0/1200 loss=0.1619
+16:14:01   pretrain 300/1200 loss=0.0886
+16:14:42   pretrain 600/1200 loss=0.0738
+16:15:36   pretrain 900/1200 loss=0.0799
+16:16:42   pretrain 1199/1200 loss=0.1036
+16:17:16   [meta] pass 0 it 0/625 loss=0.0542 w=100.5
+16:18:14   [meta] pass 0 it 100/625 loss=0.0926 w=45.1
+16:19:12   [meta] pass 0 it 200/625 loss=0.0983 w=37.1
+16:20:10   [meta] pass 0 it 300/625 loss=0.0682 w=30.4
+16:21:08   [meta] pass 0 it 400/625 loss=0.0546 w=51.1
+16:22:02   [meta] pass 0 it 500/625 loss=0.1034 w=47.8
+16:22:52   [meta] pass 0 it 600/625 loss=0.0463 w=42.9
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+16:24:06   H1 seed 1 mean_agg: AUROC=0.767 AUPRC=0.306 F1=0.300 FPR=0.0066 evRec=1.00 segP=0.27 evF1=0.43 FA/h=3.81
+16:24:06   H1 seed 1 topk: AUROC=0.765 AUPRC=0.298 F1=0.295 FPR=0.0072 evRec=1.00 segP=0.19 evF1=0.32 FA/h=5.93
+16:24:06   pretrain 0/1200 loss=0.1558
+16:25:07   pretrain 300/1200 loss=0.0816
+16:26:08   pretrain 600/1200 loss=0.0884
+16:27:06   pretrain 900/1200 loss=0.0932
+16:28:02   pretrain 1199/1200 loss=0.0786
+16:28:26   [meta] pass 0 it 0/625 loss=0.0536 w=99.0
+16:29:19   [meta] pass 0 it 100/625 loss=0.0909 w=41.1
+16:30:16   [meta] pass 0 it 200/625 loss=0.0989 w=38.1
+16:31:11   [meta] pass 0 it 300/625 loss=0.0671 w=31.6
+16:32:05   [meta] pass 0 it 400/625 loss=0.0539 w=46.6
+16:32:56   [meta] pass 0 it 500/625 loss=0.1029 w=47.0
+16:33:47   [meta] pass 0 it 600/625 loss=0.0446 w=39.0
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+16:34:57   H1 seed 2 mean_agg: AUROC=0.769 AUPRC=0.308 F1=0.297 FPR=0.0075 evRec=1.00 segP=0.27 evF1=0.43 FA/h=3.74
+16:34:57   H1 seed 2 topk: AUROC=0.771 AUPRC=0.303 F1=0.286 FPR=0.0074 evRec=1.00 segP=0.19 evF1=0.32 FA/h=5.79
+16:34:57 r1_hai_variants done

@@ -1,0 +1,18 @@
+18:20:47 T1-e bases: ['fixed2', 'ac']
+18:20:50 seed 0 base fixed2: cached error streams found, skipped
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+18:21:12 seed 0 base ac: atk AUPRC 0.6364 (cached 0.6364)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+18:21:42 seed 1 base fixed2: atk AUPRC 0.6834 (cached 0.6834)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+18:22:12 seed 1 base ac: atk AUPRC 0.6245 (cached 0.6245)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+18:22:41 seed 2 base fixed2: atk AUPRC 0.6670 (cached 0.6670)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+18:23:08 seed 2 base ac: atk AUPRC 0.6265 (cached 0.6265)
+18:23:25 r2_tier1_threat done

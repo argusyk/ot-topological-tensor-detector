@@ -1,0 +1,88 @@
+15:57:11   pretrain 0/1200 loss=0.1959
+15:57:52   pretrain 300/1200 loss=0.0683
+15:58:37   pretrain 600/1200 loss=0.0697
+15:59:20   pretrain 900/1200 loss=0.0841
+16:00:08   pretrain 1199/1200 loss=0.0254
+16:00:30 seed 2: FA constants c1=0.05394 c2=0.03621 tau=4.127
+16:00:30 seed 2 variant fixed25
+16:00:30   [fixed] pass 0 it 0/203 loss=0.0264 w=25.0
+16:00:42   [fixed] pass 0 it 100/203 loss=0.0374 w=25.0
+16:00:55   [fixed] pass 0 it 200/203 loss=0.0500 w=25.0
+16:00:55   [fixed] pass 1 it 0/203 loss=0.0237 w=25.0
+16:01:08   [fixed] pass 1 it 100/203 loss=0.0376 w=25.0
+16:01:20   [fixed] pass 1 it 200/203 loss=0.0508 w=25.0
+16:01:20   [fixed] pass 2 it 0/203 loss=0.0240 w=25.0
+16:01:35   [fixed] pass 2 it 100/203 loss=0.0367 w=25.0
+16:01:49   [fixed] pass 2 it 200/203 loss=0.0513 w=25.0
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+16:02:13   fixed25: VAL(atk) AUROC=0.796 AUPRC=0.590 F1=0.359 FPR=0.060 FPRdrift=0.055 w=25.0+-0.0 | dev-test AUROC=0.701 AUPRC=0.444 FPR=0.034  [79+24 s]
+16:02:13 seed 2 variant fixed100
+16:02:14   [fixed] pass 0 it 0/203 loss=0.0264 w=100.0
+16:02:26   [fixed] pass 0 it 100/203 loss=0.0459 w=100.0
+16:02:39   [fixed] pass 0 it 200/203 loss=0.0515 w=100.0
+16:02:40   [fixed] pass 1 it 0/203 loss=0.0240 w=100.0
+16:02:52   [fixed] pass 1 it 100/203 loss=0.0392 w=100.0
+16:03:06   [fixed] pass 1 it 200/203 loss=0.0508 w=100.0
+16:03:06   [fixed] pass 2 it 0/203 loss=0.0254 w=100.0
+16:03:19   [fixed] pass 2 it 100/203 loss=0.0392 w=100.0
+16:03:32   [fixed] pass 2 it 200/203 loss=0.0520 w=100.0
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+16:03:56   fixed100: VAL(atk) AUROC=0.778 AUPRC=0.567 F1=0.503 FPR=0.153 FPRdrift=0.061 w=100.0+-0.0 | dev-test AUROC=0.683 AUPRC=0.406 FPR=0.083  [79+24 s]
+16:03:56 seed 2 variant fixed200
+16:03:56   [fixed] pass 0 it 0/203 loss=0.0266 w=200.0
+16:04:07   [fixed] pass 0 it 100/203 loss=0.0434 w=200.0
+16:04:17   [fixed] pass 0 it 200/203 loss=0.0510 w=200.0
+16:04:18   [fixed] pass 1 it 0/203 loss=0.0245 w=200.0
+16:04:30   [fixed] pass 1 it 100/203 loss=0.0405 w=200.0
+16:04:42   [fixed] pass 1 it 200/203 loss=0.0498 w=200.0
+16:04:43   [fixed] pass 2 it 0/203 loss=0.0255 w=200.0
+16:04:55   [fixed] pass 2 it 100/203 loss=0.0507 w=200.0
+16:05:07   [fixed] pass 2 it 200/203 loss=0.0514 w=200.0
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+16:05:30   fixed200: VAL(atk) AUROC=0.809 AUPRC=0.639 F1=0.623 FPR=0.232 FPRdrift=0.064 w=200.0+-0.0 | dev-test AUROC=0.687 AUPRC=0.422 FPR=0.139  [71+23 s]
+16:05:30 seed 2 variant heuristic
+16:05:31   [heuristic] pass 0 it 0/203 loss=0.0266 w=200.0
+16:05:44   [heuristic] pass 0 it 100/203 loss=0.0367 w=68.8
+16:05:56   [heuristic] pass 0 it 200/203 loss=0.0493 w=121.6
+16:05:56   [heuristic] pass 1 it 0/203 loss=0.0234 w=200.0
+16:06:10   [heuristic] pass 1 it 100/203 loss=0.0371 w=68.2
+16:06:23   [heuristic] pass 1 it 200/203 loss=0.0502 w=103.1
+16:06:23   [heuristic] pass 2 it 0/203 loss=0.0239 w=200.0
+16:06:35   [heuristic] pass 2 it 100/203 loss=0.0365 w=49.8
+16:06:48   [heuristic] pass 2 it 200/203 loss=0.0507 w=102.1
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+16:07:12   heuristic: VAL(atk) AUROC=0.785 AUPRC=0.606 F1=0.308 FPR=0.031 FPRdrift=0.043 w=45.4+-49.8 | dev-test AUROC=0.705 AUPRC=0.466 FPR=0.019  [78+24 s]
+16:07:12 seed 2 variant meta
+16:07:13   [meta] pass 0 it 0/203 loss=0.0264 w=99.0
+16:08:12   [meta] pass 0 it 100/203 loss=0.0415 w=92.2
+16:09:17   [meta] pass 0 it 200/203 loss=0.0515 w=94.2
+16:09:19   [meta] pass 1 it 0/203 loss=0.0241 w=94.3
+16:10:27   [meta] pass 1 it 100/203 loss=0.0422 w=100.1
+Traceback (most recent call last):
+  File "experiments\r1_tier1_variants.py", line 242, in <module>
+    a = ap.parse_args()
+    ^^^^^^
+  File "experiments\r1_tier1_variants.py", line 237, in main
+    def main():
+    
+  File "experiments\r1_tier1_variants.py", line 104, in run_seed
+    cal0 = TM.fit_zfn(enc0, S, sb["val"], cfg, w=50.0)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    c1, c2, tau = TM.fa_constants(enc0, S, sb["train"], cfg, cal0, w=50.0)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "src\tier1.py", line 378, in train_variant
+    run_online(enc, stream, train_range, rule, P=P, train=True, passes=passes, opt_enc=opt_enc, opt_pol=opt_pol,
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+               u_stats=u_stats, log=log, record=False)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "src\tier1.py", line 251, in run_online
+    xh, xt = stream.batch(idx_c.ravel())
+             ~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "src\tier1.py", line 157, in batch
+    xh = torch.from_numpy(np.ascontiguousarray(self.sw[idx].transpose(0, 2, 1)))
+                                               ~~~~~~~^^^^^
+numpy._core._exceptions._ArrayMemoryError: Unable to allocate 1.76 MiB for an array with shape (64, 24, 300) and data type float32

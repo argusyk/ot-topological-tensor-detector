@@ -1,0 +1,15 @@
+cpu_percent_before: 0.000
+stream_minutes: 7199.997
+poll_update_ms_per_window: 0.425
+t2_ms_per_window_original: 40.621
+t2_ms_per_window_refined_t2: 40.972
+t2_ms_per_window_refined_all: 39.499
+t1_ref_encoder_ms_per_step: 4.734
+t1_ref_ms_per_window: 28.405
+cascade_ms_per_window_refined: 0.002
+t1_meta_ms_per_window: 29.029
+t1_meta_encoder_ms_per_step: 4.797
+e2e_ms_per_window_refined_all: 60.060
+e2e_ms_per_window_refined_all_single_tier: 68.328
+e2e_ms_per_window_refined_t2_same_session: 57.561
+cpu_percent_after: 0.000

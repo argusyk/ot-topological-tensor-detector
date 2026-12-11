@@ -1,0 +1,3 @@
+19:23:45 iforest test1: AUROC=0.788 AUPRC=0.214 FPR=0.0032 evRec=0.14 segP=0.50 evF1=0.222 FA/h=0.35
+19:23:45 iforest test2: AUROC=0.644 AUPRC=0.132 FPR=0.0382 evRec=0.37 segP=0.12 evF1=0.186 FA/h=2.51
+19:23:45 r3_hai_iforest done

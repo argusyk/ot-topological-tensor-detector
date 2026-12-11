@@ -1,0 +1,1772 @@
+{
+  "seeds": [
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "per_seed": {
+    "3": {
+      "meta": {
+        "frozen": {
+          "auroc": 0.6769945544352927,
+          "auprc": 0.47417185855598354,
+          "f1": 0.309,
+          "fpr": 0.05033452621751984,
+          "recall_stage1": 0.9923896499238964,
+          "recall_stage2": 0.0,
+          "recall_stage3": 0.1389811738648948,
+          "recall_stage4": 0.11822660098522167,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 16.47197775069314
+        },
+        "causal": {
+          "auroc": 0.6768790896488358,
+          "auprc": 0.4727952247627767,
+          "f1": 0.31,
+          "fpr": 0.05010113583320367,
+          "recall_stage1": 0.9923896499238964,
+          "recall_stage2": 0.0,
+          "recall_stage3": 0.1406423034330011,
+          "recall_stage4": 0.11822660098522167,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 16.47197775069314
+        },
+        "check_vs_r3_json": 0.0
+      },
+      "nometa": {
+        "frozen": {
+          "auroc": 0.6790811994641618,
+          "auprc": 0.47933918374737927,
+          "f1": 0.3056444818871104,
+          "fpr": 0.046833670452777344,
+          "recall_stage1": 0.9908675799086758,
+          "recall_stage2": 0.0,
+          "recall_stage3": 0.12956810631229235,
+          "recall_stage4": 0.10837438423645321,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 16.47197775069314
+        },
+        "causal": {
+          "auroc": 0.6789434116028382,
+          "auprc": 0.4778790071142154,
+          "f1": 0.3066554338668913,
+          "fpr": 0.04660028006846118,
+          "recall_stage1": 0.9908675799086758,
+          "recall_stage2": 0.0,
+          "recall_stage3": 0.13122923588039867,
+          "recall_stage4": 0.10837438423645321,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 16.47197775069314
+        },
+        "check_vs_r3_json": 0.0
+      },
+      "heuristic": {
+        "frozen": {
+          "auroc": 0.7038699634133591,
+          "auprc": 0.5343849702219035,
+          "f1": 0.29870366989227676,
+          "fpr": 0.018126653181888906,
+          "recall_stage1": 0.9939117199391172,
+          "recall_stage2": 0.0,
+          "recall_stage3": 0.08305647840531562,
+          "recall_stage4": 0.07389162561576355,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 16.47197775069314
+        },
+        "causal": {
+          "auroc": 0.7034112857451312,
+          "auprc": 0.5326266929152275,
+          "f1": 0.2997991601241556,
+          "fpr": 0.01789326279757274,
+          "recall_stage1": 0.9939117199391172,
+          "recall_stage2": 0.0,
+          "recall_stage3": 0.08471760797342193,
+          "recall_stage4": 0.07389162561576355,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 16.47197775069314
+        },
+        "check_vs_r3_json": 0.0
+      },
+      "fixed2": {
+        "frozen": {
+          "auroc": 0.6945109000234901,
+          "auprc": 0.5586573981803118,
+          "f1": 0.3188086045228902,
+          "fpr": 0.011358332036720088,
+          "recall_stage1": 0.9786910197869102,
+          "recall_stage2": 0.0,
+          "recall_stage3": 0.11960132890365449,
+          "recall_stage4": 0.03940886699507389,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 16.451144417359803
+        },
+        "causal": {
+          "auroc": 0.6942181513526975,
+          "auprc": 0.5572434843641656,
+          "f1": 0.31991174848317705,
+          "fpr": 0.01112494165240392,
+          "recall_stage1": 0.9786910197869102,
+          "recall_stage2": 0.0,
+          "recall_stage3": 0.1212624584717608,
+          "recall_stage4": 0.03940886699507389,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 16.47197775069314
+        },
+        "check_vs_r3_json": 0.0
+      },
+      "fixed25": {
+        "frozen": {
+          "auroc": 0.6952594436977249,
+          "auprc": 0.5121521021155735,
+          "f1": 0.2996095136670217,
+          "fpr": 0.028318033297028162,
+          "recall_stage1": 0.9939117199391172,
+          "recall_stage2": 0.0,
+          "recall_stage3": 0.09523809523809523,
+          "recall_stage4": 0.09359605911330049,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 16.47197775069314
+        },
+        "causal": {
+          "auroc": 0.6948780179303157,
+          "auprc": 0.5105105423308628,
+          "f1": 0.30067447639332623,
+          "fpr": 0.028084642912711996,
+          "recall_stage1": 0.9939117199391172,
+          "recall_stage2": 0.0,
+          "recall_stage3": 0.09689922480620156,
+          "recall_stage4": 0.09359605911330049,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 16.47197775069314
+        },
+        "check_vs_r3_json": 0.0
+      },
+      "fixed100": {
+        "frozen": {
+          "auroc": 0.6674422294641948,
+          "auprc": 0.4449656485500559,
+          "f1": 0.31944012441679626,
+          "fpr": 0.07600746849229811,
+          "recall_stage1": 0.9863013698630136,
+          "recall_stage2": 0.0022727272727272726,
+          "recall_stage3": 0.18881506090808417,
+          "recall_stage4": 0.16748768472906403,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 16.47197775069314
+        },
+        "causal": {
+          "auroc": 0.6674786494729539,
+          "auprc": 0.4441262802531836,
+          "f1": 0.32037325038880254,
+          "fpr": 0.07577407810798195,
+          "recall_stage1": 0.9863013698630136,
+          "recall_stage2": 0.002840909090909091,
+          "recall_stage3": 0.19047619047619047,
+          "recall_stage4": 0.1625615763546798,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 16.47197775069314
+        },
+        "check_vs_r3_json": 0.0
+      },
+      "fixed200": {
+        "frozen": {
+          "auroc": 0.6710573899185901,
+          "auprc": 0.4360070194965322,
+          "f1": 0.3665470604471433,
+          "fpr": 0.11607281779990665,
+          "recall_stage1": 0.9786910197869102,
+          "recall_stage2": 0.0715909090909091,
+          "recall_stage3": 0.28792912513842744,
+          "recall_stage4": 0.1921182266009852,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 16.47197775069314
+        },
+        "causal": {
+          "auroc": 0.6714500299551056,
+          "auprc": 0.43600038651352174,
+          "f1": 0.367927132210875,
+          "fpr": 0.11568383382604637,
+          "recall_stage1": 0.9786910197869102,
+          "recall_stage2": 0.07329545454545454,
+          "recall_stage3": 0.28959025470653377,
+          "recall_stage4": 0.18719211822660098,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 16.47197775069314
+        },
+        "check_vs_r3_json": 0.0
+      },
+      "ac": {
+        "frozen": {
+          "auroc": 0.7009109871080903,
+          "auprc": 0.5343550454656036,
+          "f1": 0.2978412001463593,
+          "fpr": 0.01758207561848452,
+          "recall_stage1": 0.9969558599695586,
+          "recall_stage2": 0.0,
+          "recall_stage3": 0.07918050941306755,
+          "recall_stage4": 0.07881773399014778,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 16.47197775069314
+        },
+        "causal": {
+          "auroc": 0.7005643993992525,
+          "auprc": 0.532590736487754,
+          "f1": 0.29893889498719356,
+          "fpr": 0.017348685234168354,
+          "recall_stage1": 0.9969558599695586,
+          "recall_stage2": 0.0,
+          "recall_stage3": 0.08084163898117387,
+          "recall_stage4": 0.07881773399014778,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 16.47197775069314
+        },
+        "check_vs_r3_json": 0.0
+      }
+    },
+    "4": {
+      "meta": {
+        "frozen": {
+          "auroc": 0.6730029470370772,
+          "auprc": 0.5295947932502166,
+          "f1": 0.2981624184943687,
+          "fpr": 0.045894319027536594,
+          "recall_stage1": 0.9969742813918305,
+          "recall_stage2": 0.004614093959731544,
+          "recall_stage3": 0.15625,
+          "recall_stage4": 0.1581196581196581,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 19.076550466979825
+        },
+        "causal": {
+          "auroc": 0.6731099195552315,
+          "auprc": 0.5288241326624243,
+          "f1": 0.29964433906342625,
+          "fpr": 0.04548085669395518,
+          "recall_stage1": 0.9969742813918305,
+          "recall_stage2": 0.004614093959731544,
+          "recall_stage3": 0.1597222222222222,
+          "recall_stage4": 0.1581196581196581,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 19.139050466979825
+        },
+        "check_vs_r3_json": 0.0
+      },
+      "nometa": {
+        "frozen": {
+          "auroc": 0.6629501767445859,
+          "auprc": 0.5017946773942751,
+          "f1": 0.32434674408958936,
+          "fpr": 0.07219052344331431,
+          "recall_stage1": 0.9954614220877458,
+          "recall_stage2": 0.0050335570469798654,
+          "recall_stage3": 0.21805555555555556,
+          "recall_stage4": 0.2692307692307692,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 19.076550466979825
+        },
+        "causal": {
+          "auroc": 0.6630297604719518,
+          "auprc": 0.5011140085876367,
+          "f1": 0.3260058067192036,
+          "fpr": 0.07169436864301662,
+          "recall_stage1": 0.9954614220877458,
+          "recall_stage2": 0.005453020134228188,
+          "recall_stage3": 0.22152777777777777,
+          "recall_stage4": 0.2692307692307692,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 19.139050466979825
+        },
+        "check_vs_r3_json": 0.0
+      },
+      "heuristic": {
+        "frozen": {
+          "auroc": 0.6859498739533731,
+          "auprc": 0.5783045842778028,
+          "f1": 0.2810810810810811,
+          "fpr": 0.01810965021086579,
+          "recall_stage1": 0.9939485627836612,
+          "recall_stage2": 0.00587248322147651,
+          "recall_stage3": 0.12222222222222222,
+          "recall_stage4": 0.05270655270655271,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 19.076550466979825
+        },
+        "causal": {
+          "auroc": 0.6859678249303391,
+          "auprc": 0.5776701310083872,
+          "f1": 0.282670906200318,
+          "fpr": 0.01769618787728438,
+          "recall_stage1": 0.9939485627836612,
+          "recall_stage2": 0.00587248322147651,
+          "recall_stage3": 0.12569444444444444,
+          "recall_stage4": 0.05270655270655271,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 19.139050466979825
+        },
+        "check_vs_r3_json": 0.0
+      },
+      "fixed2": {
+        "frozen": {
+          "auroc": 0.6725899948555943,
+          "auprc": 0.5701508017968357,
+          "f1": 0.3022435897435897,
+          "fpr": 0.009096171338791035,
+          "recall_stage1": 0.9773071104387292,
+          "recall_stage2": 0.007969798657718121,
+          "recall_stage3": 0.18472222222222223,
+          "recall_stage4": 0.017094017094017096,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 19.097383800313157
+        },
+        "causal": {
+          "auroc": 0.6729453795612121,
+          "auprc": 0.5704540033392436,
+          "f1": 0.3041666666666667,
+          "fpr": 0.008600016538493344,
+          "recall_stage1": 0.9773071104387292,
+          "recall_stage2": 0.007969798657718121,
+          "recall_stage3": 0.18819444444444444,
+          "recall_stage4": 0.018518518518518517,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 19.139050466979825
+        },
+        "check_vs_r3_json": 0.0
+      },
+      "fixed25": {
+        "frozen": {
+          "auroc": 0.6883514627838225,
+          "auprc": 0.5641363431809318,
+          "f1": 0.29808135072908665,
+          "fpr": 0.029521210617712727,
+          "recall_stage1": 0.9984871406959153,
+          "recall_stage2": 0.007130872483221477,
+          "recall_stage3": 0.15069444444444444,
+          "recall_stage4": 0.10968660968660969,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 19.076550466979825
+        },
+        "causal": {
+          "auroc": 0.6883971054543853,
+          "auprc": 0.5633914186783096,
+          "f1": 0.2996162701458173,
+          "fpr": 0.029107748284131315,
+          "recall_stage1": 0.9984871406959153,
+          "recall_stage2": 0.007130872483221477,
+          "recall_stage3": 0.15416666666666667,
+          "recall_stage4": 0.10968660968660969,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 19.139050466979825
+        },
+        "check_vs_r3_json": 0.0
+      },
+      "fixed100": {
+        "frozen": {
+          "auroc": 0.6613218668996914,
+          "auprc": 0.4951956121551579,
+          "f1": 0.341227125941873,
+          "fpr": 0.08079053998180766,
+          "recall_stage1": 0.9909228441754917,
+          "recall_stage2": 0.005453020134228188,
+          "recall_stage3": 0.25416666666666665,
+          "recall_stage4": 0.3333333333333333,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 19.076550466979825
+        },
+        "causal": {
+          "auroc": 0.6613889519006443,
+          "auprc": 0.49455759476414163,
+          "f1": 0.34284176533907423,
+          "fpr": 0.08029438518150997,
+          "recall_stage1": 0.9909228441754917,
+          "recall_stage2": 0.00587248322147651,
+          "recall_stage3": 0.25763888888888886,
+          "recall_stage4": 0.3333333333333333,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 19.139050466979825
+        },
+        "check_vs_r3_json": 0.0
+      },
+      "fixed200": {
+        "frozen": {
+          "auroc": 0.6473176497592537,
+          "auprc": 0.46906720740034935,
+          "f1": 0.3738727760175481,
+          "fpr": 0.12279831307367899,
+          "recall_stage1": 0.9742813918305597,
+          "recall_stage2": 0.0037751677852348995,
+          "recall_stage3": 0.33611111111111114,
+          "recall_stage4": 0.5655270655270656,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 19.076550466979825
+        },
+        "causal": {
+          "auroc": 0.6476205844522444,
+          "auprc": 0.4688039467807523,
+          "f1": 0.37509139653911766,
+          "fpr": 0.12238485074009758,
+          "recall_stage1": 0.9742813918305597,
+          "recall_stage2": 0.0037751677852348995,
+          "recall_stage3": 0.33958333333333335,
+          "recall_stage4": 0.5655270655270656,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 19.139050466979825
+        },
+        "check_vs_r3_json": 0.0
+      },
+      "ac": {
+        "frozen": {
+          "auroc": 0.6925565429071154,
+          "auprc": 0.5841708930116372,
+          "f1": 0.285759694850604,
+          "fpr": 0.017034648143554123,
+          "recall_stage1": 0.9984871406959153,
+          "recall_stage2": 0.007130872483221477,
+          "recall_stage3": 0.13194444444444445,
+          "recall_stage4": 0.045584045584045586,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 19.097383800313157
+        },
+        "causal": {
+          "auroc": 0.6926261467840544,
+          "auprc": 0.5836370716782524,
+          "f1": 0.2873490146217419,
+          "fpr": 0.01662118580997271,
+          "recall_stage1": 0.9984871406959153,
+          "recall_stage2": 0.007130872483221477,
+          "recall_stage3": 0.13541666666666666,
+          "recall_stage4": 0.045584045584045586,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 19.139050466979825
+        },
+        "check_vs_r3_json": 0.0
+      }
+    },
+    "5": {
+      "meta": {
+        "frozen": {
+          "auroc": 0.7661493655391608,
+          "auprc": 0.5109230741055384,
+          "f1": 0.3767741935483871,
+          "fpr": 0.03168913105821623,
+          "recall_stage1": 0.9841269841269841,
+          "recall_stage2": 0.004336513443191674,
+          "recall_stage3": 0.16147540983606556,
+          "recall_stage4": 0.1641337386018237,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 0.058126667882243056
+        },
+        "causal": {
+          "auroc": 0.7666241611356328,
+          "auprc": 0.5082330990199075,
+          "f1": 0.37892473118279574,
+          "fpr": 0.03133065672497849,
+          "recall_stage1": 0.9841269841269841,
+          "recall_stage2": 0.005203816131830009,
+          "recall_stage3": 0.16475409836065574,
+          "recall_stage4": 0.1641337386018237,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 0.058126667882243056
+        },
+        "check_vs_r3_json": 0.0
+      },
+      "nometa": {
+        "frozen": {
+          "auroc": 0.778840669476853,
+          "auprc": 0.496150105387552,
+          "f1": 0.43496163204192395,
+          "fpr": 0.06086894178376828,
+          "recall_stage1": 0.9841269841269841,
+          "recall_stage2": 0.1396357328707719,
+          "recall_stage3": 0.22295081967213115,
+          "recall_stage4": 0.331306990881459,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 0.058126667882243056
+        },
+        "causal": {
+          "auroc": 0.7795118513422001,
+          "auprc": 0.495354520674531,
+          "f1": 0.43683323975294786,
+          "fpr": 0.06051046745053054,
+          "recall_stage1": 0.9841269841269841,
+          "recall_stage2": 0.1422376409366869,
+          "recall_stage3": 0.22540983606557377,
+          "recall_stage4": 0.3282674772036474,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 0.058126667882243056
+        },
+        "check_vs_r3_json": 0.0
+      },
+      "heuristic": {
+        "frozen": {
+          "auroc": 0.7800818922349553,
+          "auprc": 0.5588595287191969,
+          "f1": 0.38062910160669833,
+          "fpr": 0.017636937195296815,
+          "recall_stage1": 0.9777777777777777,
+          "recall_stage2": 0.0026019080659150044,
+          "recall_stage3": 0.1540983606557377,
+          "recall_stage4": 0.1033434650455927,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 0.058126667882243056
+        },
+        "causal": {
+          "auroc": 0.7803314256588784,
+          "auprc": 0.5551792115973883,
+          "f1": 0.38243946594252093,
+          "fpr": 0.017350157728706624,
+          "recall_stage1": 0.9777777777777777,
+          "recall_stage2": 0.0026019080659150044,
+          "recall_stage3": 0.15737704918032788,
+          "recall_stage4": 0.1033434650455927,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 0.058126667882243056
+        },
+        "check_vs_r3_json": 0.0
+      },
+      "fixed2": {
+        "frozen": {
+          "auroc": 0.7463226579705584,
+          "auprc": 0.5654041237335914,
+          "f1": 0.41566127930798996,
+          "fpr": 0.01061084026383711,
+          "recall_stage1": 0.9412698412698413,
+          "recall_stage2": 0.0026019080659150044,
+          "recall_stage3": 0.25,
+          "recall_stage4": 0.0364741641337386,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 0.09979333454890972
+        },
+        "causal": {
+          "auroc": 0.7468348287120986,
+          "auprc": 0.5623760033324732,
+          "f1": 0.4174823582972912,
+          "fpr": 0.010324060797246917,
+          "recall_stage1": 0.9412698412698413,
+          "recall_stage2": 0.0026019080659150044,
+          "recall_stage3": 0.25163934426229506,
+          "recall_stage4": 0.0425531914893617,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 0.058126667882243056
+        },
+        "check_vs_r3_json": 0.0
+      },
+      "fixed25": {
+        "frozen": {
+          "auroc": 0.7630755664755149,
+          "auprc": 0.5161285103621728,
+          "f1": 0.37902523933855525,
+          "fpr": 0.028176082592486378,
+          "recall_stage1": 0.9809523809523809,
+          "recall_stage2": 0.0026019080659150044,
+          "recall_stage3": 0.16475409836065574,
+          "recall_stage4": 0.14893617021276595,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 0.058126667882243056
+        },
+        "causal": {
+          "auroc": 0.7633592474844828,
+          "auprc": 0.5128051488329683,
+          "f1": 0.38076588337684947,
+          "fpr": 0.027889303125896187,
+          "recall_stage1": 0.9809523809523809,
+          "recall_stage2": 0.0026019080659150044,
+          "recall_stage3": 0.1680327868852459,
+          "recall_stage4": 0.14893617021276595,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 0.058126667882243056
+        },
+        "check_vs_r3_json": 0.0
+      },
+      "fixed100": {
+        "frozen": {
+          "auroc": 0.7833865479085239,
+          "auprc": 0.4986982543148353,
+          "f1": 0.43487899501200816,
+          "fpr": 0.06481215944938343,
+          "recall_stage1": 0.9746031746031746,
+          "recall_stage2": 0.1647875108412836,
+          "recall_stage3": 0.21639344262295082,
+          "recall_stage4": 0.331306990881459,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 0.058126667882243056
+        },
+        "causal": {
+          "auroc": 0.7841391503547217,
+          "auprc": 0.49827162869387875,
+          "f1": 0.43746536116755963,
+          "fpr": 0.06431029538285059,
+          "recall_stage1": 0.9746031746031746,
+          "recall_stage2": 0.1673894189071986,
+          "recall_stage3": 0.21885245901639344,
+          "recall_stage4": 0.3343465045592705,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 0.058126667882243056
+        },
+        "check_vs_r3_json": 0.0
+      },
+      "fixed200": {
+        "frozen": {
+          "auroc": 0.8276155457881461,
+          "auprc": 0.5364638856687179,
+          "f1": 0.5179900744416873,
+          "fpr": 0.10367077717235446,
+          "recall_stage1": 0.9714285714285714,
+          "recall_stage2": 0.4483954900260191,
+          "recall_stage3": 0.32459016393442625,
+          "recall_stage4": 0.44072948328267475,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 0.058126667882243056
+        },
+        "causal": {
+          "auroc": 0.8283817685376417,
+          "auprc": 0.5370332463110009,
+          "f1": 0.521091811414392,
+          "fpr": 0.10295382850587897,
+          "recall_stage1": 0.9714285714285714,
+          "recall_stage2": 0.4518647007805724,
+          "recall_stage3": 0.32786885245901637,
+          "recall_stage4": 0.44680851063829785,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 0.058126667882243056
+        },
+        "check_vs_r3_json": 0.0
+      },
+      "ac": {
+        "frozen": {
+          "auroc": 0.7690983548567119,
+          "auprc": 0.5432135903685061,
+          "f1": 0.38976640711902116,
+          "fpr": 0.020576426727846285,
+          "recall_stage1": 0.9809523809523809,
+          "recall_stage2": 0.0026019080659150044,
+          "recall_stage3": 0.17704918032786884,
+          "recall_stage4": 0.11854103343465046,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 0.058126667882243056
+        },
+        "causal": {
+          "auroc": 0.7693275976866227,
+          "auprc": 0.5394515867905448,
+          "f1": 0.39154616240266965,
+          "fpr": 0.020289647261256094,
+          "recall_stage1": 0.9809523809523809,
+          "recall_stage2": 0.0026019080659150044,
+          "recall_stage3": 0.18032786885245902,
+          "recall_stage4": 0.11854103343465046,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 0.058126667882243056
+        },
+        "check_vs_r3_json": 0.0
+      }
+    },
+    "6": {
+      "meta": {
+        "frozen": {
+          "auroc": 0.6892678904258829,
+          "auprc": 0.492683003704804,
+          "f1": 0.3228492136910268,
+          "fpr": 0.04677185638383513,
+          "recall_stage1": 0.8741721854304636,
+          "recall_stage2": 0.03255387436955525,
+          "recall_stage3": 0.24119601328903653,
+          "recall_stage4": 0.14964788732394366,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 0.21175929877608726
+        },
+        "causal": {
+          "auroc": 0.6894198472821995,
+          "auprc": 0.49034015046118296,
+          "f1": 0.3250077089115017,
+          "fpr": 0.046208340041861216,
+          "recall_stage1": 0.8741721854304636,
+          "recall_stage2": 0.03255387436955525,
+          "recall_stage3": 0.24584717607973422,
+          "recall_stage4": 0.14964788732394366,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 0.04509263210942056
+        },
+        "check_vs_r3_json": 0.0
+      },
+      "nometa": {
+        "frozen": {
+          "auroc": 0.6882739484171266,
+          "auprc": 0.4919096603083165,
+          "f1": 0.3339936004875819,
+          "fpr": 0.0490259217517308,
+          "recall_stage1": 0.8774834437086093,
+          "recall_stage2": 0.03576341127922971,
+          "recall_stage3": 0.2664451827242525,
+          "recall_stage4": 0.15316901408450703,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 0.21175929877608726
+        },
+        "causal": {
+          "auroc": 0.6884075445104334,
+          "auprc": 0.4895395894472486,
+          "f1": 0.33612677129361573,
+          "fpr": 0.04846240540975688,
+          "recall_stage1": 0.8774834437086093,
+          "recall_stage2": 0.03576341127922971,
+          "recall_stage3": 0.27109634551495015,
+          "recall_stage4": 0.15316901408450703,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 0.04509263210942056
+        },
+        "check_vs_r3_json": 0.0
+      },
+      "heuristic": {
+        "frozen": {
+          "auroc": 0.6908016438384494,
+          "auprc": 0.5085344495710415,
+          "f1": 0.3326046221111805,
+          "fpr": 0.03872162292706489,
+          "recall_stage1": 0.8427152317880795,
+          "recall_stage2": 0.03255387436955525,
+          "recall_stage3": 0.27906976744186046,
+          "recall_stage4": 0.11443661971830986,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 0.04509263210942056
+        },
+        "causal": {
+          "auroc": 0.6910291482746949,
+          "auprc": 0.5062676417770113,
+          "f1": 0.33479075577763895,
+          "fpr": 0.038158106585090966,
+          "recall_stage1": 0.8427152317880795,
+          "recall_stage2": 0.03255387436955525,
+          "recall_stage3": 0.2837209302325581,
+          "recall_stage4": 0.11443661971830986,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 0.04509263210942056
+        },
+        "check_vs_r3_json": 0.0
+      },
+      "fixed2": {
+        "frozen": {
+          "auroc": 0.6552051288305805,
+          "auprc": 0.5061285805865344,
+          "f1": 0.35849652558433354,
+          "fpr": 0.027290291418451136,
+          "recall_stage1": 0.7433774834437086,
+          "recall_stage2": 0.030261348005502064,
+          "recall_stage3": 0.38803986710963456,
+          "recall_stage4": 0.06338028169014084,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 0.06592596544275389
+        },
+        "causal": {
+          "auroc": 0.6557836751473285,
+          "auprc": 0.5047727931781404,
+          "f1": 0.36102337334175616,
+          "fpr": 0.026646272741909515,
+          "recall_stage1": 0.7433774834437086,
+          "recall_stage2": 0.0307198532783127,
+          "recall_stage3": 0.3926910299003322,
+          "recall_stage4": 0.06338028169014084,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 0.04509263210942056
+        },
+        "check_vs_r3_json": 0.0
+      },
+      "fixed25": {
+        "frozen": {
+          "auroc": 0.6843936049793858,
+          "auprc": 0.4811205867518317,
+          "f1": 0.32715674362089914,
+          "fpr": 0.0522460151344389,
+          "recall_stage1": 0.902317880794702,
+          "recall_stage2": 0.03209536909674461,
+          "recall_stage3": 0.24186046511627907,
+          "recall_stage4": 0.17253521126760563,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 0.21175929877608726
+        },
+        "causal": {
+          "auroc": 0.6844831551267725,
+          "auprc": 0.47856675712546326,
+          "f1": 0.32928311057108134,
+          "fpr": 0.05168249879246498,
+          "recall_stage1": 0.902317880794702,
+          "recall_stage2": 0.03209536909674461,
+          "recall_stage3": 0.24651162790697675,
+          "recall_stage4": 0.17253521126760563,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 0.04509263210942056
+        },
+        "check_vs_r3_json": 0.0
+      },
+      "fixed100": {
+        "frozen": {
+          "auroc": 0.6534416421707352,
+          "auprc": 0.4304915740530222,
+          "f1": 0.31811894882434305,
+          "fpr": 0.0983738528417324,
+          "recall_stage1": 0.9619205298013245,
+          "recall_stage2": 0.016964695093993582,
+          "recall_stage3": 0.19003322259136213,
+          "recall_stage4": 0.43309859154929575,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 0.19092596544275392
+        },
+        "causal": {
+          "auroc": 0.6536475213400785,
+          "auprc": 0.4288040393854771,
+          "f1": 0.32033195020746885,
+          "fpr": 0.0977298341651908,
+          "recall_stage1": 0.9619205298013245,
+          "recall_stage2": 0.01742320036680422,
+          "recall_stage3": 0.1946843853820598,
+          "recall_stage4": 0.43309859154929575,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 0.04509263210942056
+        },
+        "check_vs_r3_json": 0.0
+      },
+      "fixed200": {
+        "frozen": {
+          "auroc": 0.6695205832438882,
+          "auprc": 0.45438081148749165,
+          "f1": 0.40577269993986764,
+          "fpr": 0.14248913218483336,
+          "recall_stage1": 0.9817880794701986,
+          "recall_stage2": 0.14351215038972948,
+          "recall_stage3": 0.28903654485049834,
+          "recall_stage4": 0.6091549295774648,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 0.19092596544275392
+        },
+        "causal": {
+          "auroc": 0.67039785652343,
+          "auprc": 0.4545315474694099,
+          "f1": 0.40865904990980156,
+          "fpr": 0.14152310417002092,
+          "recall_stage1": 0.9817880794701986,
+          "recall_stage2": 0.14580467675378267,
+          "recall_stage3": 0.293687707641196,
+          "recall_stage4": 0.6091549295774648,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 0.04509263210942056
+        },
+        "check_vs_r3_json": 0.0
+      },
+      "ac": {
+        "frozen": {
+          "auroc": 0.6908252742067272,
+          "auprc": 0.5126759013806685,
+          "f1": 0.3525057825751735,
+          "fpr": 0.03896312993076799,
+          "recall_stage1": 0.847682119205298,
+          "recall_stage2": 0.03622191655204035,
+          "recall_stage3": 0.32358803986710966,
+          "recall_stage4": 0.11443661971830986,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 0.04509263210942056
+        },
+        "causal": {
+          "auroc": 0.6909886319700389,
+          "auprc": 0.510521637210358,
+          "f1": 0.35497301464919045,
+          "fpr": 0.03831911125422637,
+          "recall_stage1": 0.847682119205298,
+          "recall_stage2": 0.036680421824850984,
+          "recall_stage3": 0.3282392026578073,
+          "recall_stage4": 0.11443661971830986,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 0.04509263210942056
+        },
+        "check_vs_r3_json": 0.0
+      }
+    },
+    "7": {
+      "meta": {
+        "frozen": {
+          "auroc": 0.6824114926923234,
+          "auprc": 0.5092159062020293,
+          "f1": 0.32655755015839494,
+          "fpr": 0.07318932655654384,
+          "recall_stage1": 0.9841479524438573,
+          "recall_stage2": 0.03824666953158573,
+          "recall_stage3": 0.11975683890577507,
+          "recall_stage4": 0.2761394101876676,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 11.415648459243918
+        },
+        "causal": {
+          "auroc": 0.6826313051315227,
+          "auprc": 0.5078718626873142,
+          "f1": 0.32787750791974657,
+          "fpr": 0.07276577721304532,
+          "recall_stage1": 0.9841479524438573,
+          "recall_stage2": 0.03910614525139665,
+          "recall_stage3": 0.12158054711246201,
+          "recall_stage4": 0.2761394101876676,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 11.415648459243917
+        },
+        "check_vs_r3_json": 0.0
+      },
+      "nometa": {
+        "frozen": {
+          "auroc": 0.6920750165841809,
+          "auprc": 0.5288018376358511,
+          "f1": 0.3130744958156126,
+          "fpr": 0.05700974163490047,
+          "recall_stage1": 0.9656538969616909,
+          "recall_stage2": 0.03180060163300387,
+          "recall_stage3": 0.10212765957446808,
+          "recall_stage4": 0.225201072386059,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 11.415648459243918
+        },
+        "causal": {
+          "auroc": 0.6921361005223775,
+          "auprc": 0.5269891730028556,
+          "f1": 0.3141720400603649,
+          "fpr": 0.05667090216010165,
+          "recall_stage1": 0.9656538969616909,
+          "recall_stage2": 0.03223033949290933,
+          "recall_stage3": 0.10395136778115502,
+          "recall_stage4": 0.225201072386059,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 11.415648459243917
+        },
+        "check_vs_r3_json": 0.0
+      },
+      "heuristic": {
+        "frozen": {
+          "auroc": 0.7211423222494918,
+          "auprc": 0.6046942465339027,
+          "f1": 0.2774741955069824,
+          "fpr": 0.016857263871241,
+          "recall_stage1": 0.9352708058124174,
+          "recall_stage2": 0.01847872797593468,
+          "recall_stage3": 0.06565349544072949,
+          "recall_stage4": 0.07372654155495978,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 11.415648459243918
+        },
+        "causal": {
+          "auroc": 0.7210508510634182,
+          "auprc": 0.6025941101532984,
+          "f1": 0.2783849423193685,
+          "fpr": 0.01660313426514189,
+          "recall_stage1": 0.9352708058124174,
+          "recall_stage2": 0.01847872797593468,
+          "recall_stage3": 0.06747720364741641,
+          "recall_stage4": 0.07372654155495978,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 11.415648459243917
+        },
+        "check_vs_r3_json": 0.0
+      },
+      "fixed2": {
+        "frozen": {
+          "auroc": 0.704579090587341,
+          "auprc": 0.6134575510071966,
+          "f1": 0.31123221313957006,
+          "fpr": 0.008725116476069461,
+          "recall_stage1": 0.9418758256274768,
+          "recall_stage2": 0.026643747314138374,
+          "recall_stage3": 0.1337386018237082,
+          "recall_stage4": 0.04423592493297587,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 11.394815125910585
+        },
+        "causal": {
+          "auroc": 0.704737958337443,
+          "auprc": 0.6124598922684203,
+          "f1": 0.3127459884953073,
+          "fpr": 0.008301567132570945,
+          "recall_stage1": 0.9418758256274768,
+          "recall_stage2": 0.026643747314138374,
+          "recall_stage3": 0.13617021276595745,
+          "recall_stage4": 0.045576407506702415,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 11.415648459243917
+        },
+        "check_vs_r3_json": 0.0
+      },
+      "fixed25": {
+        "frozen": {
+          "auroc": 0.7155931837565925,
+          "auprc": 0.5731075439976289,
+          "f1": 0.2836106611691946,
+          "fpr": 0.02990258365099534,
+          "recall_stage1": 0.9326287978863936,
+          "recall_stage2": 0.01633003867640739,
+          "recall_stage3": 0.07355623100303951,
+          "recall_stage4": 0.13136729222520108,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 11.415648459243918
+        },
+        "causal": {
+          "auroc": 0.7155369271205027,
+          "auprc": 0.570983237344271,
+          "f1": 0.2844941834781328,
+          "fpr": 0.02964845404489623,
+          "recall_stage1": 0.9326287978863936,
+          "recall_stage2": 0.01633003867640739,
+          "recall_stage3": 0.07537993920972644,
+          "recall_stage4": 0.13136729222520108,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 11.415648459243917
+        },
+        "check_vs_r3_json": 0.0
+      },
+      "fixed100": {
+        "frozen": {
+          "auroc": 0.6932779972885106,
+          "auprc": 0.5103009230430495,
+          "f1": 0.34611477907567295,
+          "fpr": 0.08792884371029225,
+          "recall_stage1": 0.9894319682959049,
+          "recall_stage2": 0.05500644606789858,
+          "recall_stage3": 0.14346504559270518,
+          "recall_stage4": 0.3351206434316354,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 11.415648459243918
+        },
+        "causal": {
+          "auroc": 0.6936267698657215,
+          "auprc": 0.5094253908696812,
+          "f1": 0.3473844591163027,
+          "fpr": 0.08750529436679373,
+          "recall_stage1": 0.9894319682959049,
+          "recall_stage2": 0.055865921787709494,
+          "recall_stage3": 0.1452887537993921,
+          "recall_stage4": 0.3351206434316354,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 11.415648459243917
+        },
+        "check_vs_r3_json": 0.0
+      },
+      "fixed200": {
+        "frozen": {
+          "auroc": 0.6905709561191276,
+          "auprc": 0.5109245137549118,
+          "f1": 0.4127482886320278,
+          "fpr": 0.1352816603134265,
+          "recall_stage1": 0.9894319682959049,
+          "recall_stage2": 0.16373012462397937,
+          "recall_stage3": 0.2358662613981763,
+          "recall_stage4": 0.43029490616621985,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 11.415648459243918
+        },
+        "causal": {
+          "auroc": 0.6911753126819182,
+          "auprc": 0.5110304552297654,
+          "f1": 0.4143193805409045,
+          "fpr": 0.13468869123252858,
+          "recall_stage1": 0.9894319682959049,
+          "recall_stage2": 0.1654490760636012,
+          "recall_stage3": 0.23768996960486322,
+          "recall_stage4": 0.43029490616621985,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 11.415648459243917
+        },
+        "check_vs_r3_json": 0.0
+      },
+      "ac": {
+        "frozen": {
+          "auroc": 0.7214946147344887,
+          "auprc": 0.6082326976611754,
+          "f1": 0.27406049495875345,
+          "fpr": 0.014739517153748412,
+          "recall_stage1": 0.9313077939233818,
+          "recall_stage2": 0.01847872797593468,
+          "recall_stage3": 0.06261398176291794,
+          "recall_stage4": 0.06166219839142091,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 11.415648459243918
+        },
+        "causal": {
+          "auroc": 0.721539375583831,
+          "auprc": 0.6062449974690811,
+          "f1": 0.27497708524289644,
+          "fpr": 0.014485387547649302,
+          "recall_stage1": 0.9313077939233818,
+          "recall_stage2": 0.01847872797593468,
+          "recall_stage3": 0.06443768996960486,
+          "recall_stage4": 0.06166219839142091,
+          "campaign_detection_rate": 1.0,
+          "campaign_mean_delay_min": 11.415648459243917
+        },
+        "check_vs_r3_json": 0.0
+      }
+    }
+  },
+  "summary": {
+    "meta": {
+      "auroc": {
+        "frozen": 0.6975652500259474,
+        "causal": 0.6977328645506844,
+        "diff": 0.00016761452473708084,
+        "diff_min": -0.00011546478645685365,
+        "diff_max": 0.00047479559647201075
+      },
+      "auprc": {
+        "frozen": 0.5033177271637144,
+        "causal": 0.5016128939187212,
+        "diff": -0.0017048332449932202,
+        "diff_min": -0.002689975085630847,
+        "diff_max": -0.0007706605877922934
+      },
+      "f1": {
+        "frozen": 0.32666867517843545,
+        "causal": 0.328290857415494,
+        "diff": 0.001622182237058545,
+        "diff_min": 0.0010000000000000009,
+        "diff_max": 0.0021584952204748986
+      },
+      "fpr": {
+        "frozen": 0.04957583184873033,
+        "causal": 0.04917735330140878,
+        "diff": -0.0003984785473215513,
+        "diff_min": -0.0005635163419739145,
+        "diff_max": -0.00023339038431616915
+      },
+      "recall_stage1": {
+        "frozen": 0.9663622106634063,
+        "causal": 0.9663622106634063,
+        "diff": 0.0,
+        "diff_min": 0.0,
+        "diff_max": 0.0
+      },
+      "recall_stage2": {
+        "frozen": 0.01595023026081284,
+        "causal": 0.016295585942502692,
+        "diff": 0.00034535568168985055,
+        "diff_min": 0.0,
+        "diff_max": 0.0008673026886383351
+      },
+      "recall_stage3": {
+        "frozen": 0.1635318871791544,
+        "causal": 0.16650926944161507,
+        "diff": 0.0029773822624606624,
+        "diff_min": 0.0016611295681062954,
+        "diff_max": 0.004651162790697688
+      },
+      "recall_stage4": {
+        "frozen": 0.1732534590436629,
+        "causal": 0.1732534590436629,
+        "diff": 0.0,
+        "diff_min": 0.0,
+        "diff_max": 0.0
+      },
+      "campaign_detection_rate": {
+        "frozen": 1.0,
+        "causal": 1.0,
+        "diff": 0.0,
+        "diff_min": 0.0,
+        "diff_max": 0.0
+      },
+      "campaign_mean_delay_min": {
+        "frozen": 9.446812528715043,
+        "causal": 9.42597919538171,
+        "diff": -0.020833333333333693,
+        "diff_min": -0.16666666666666669,
+        "diff_max": 0.0625
+      }
+    },
+    "nometa": {
+      "auroc": {
+        "frozen": 0.7002442021373817,
+        "causal": 0.7004057336899602,
+        "diff": 0.00016153155257856434,
+        "diff_min": -0.00013778786132356835,
+        "diff_max": 0.0006711818653470925
+      },
+      "auprc": {
+        "frozen": 0.4995990928946748,
+        "causal": 0.4981752597652974,
+        "diff": -0.0014238331293773276,
+        "diff_min": -0.0023700708610678856,
+        "diff_max": -0.0006806688066384181
+      },
+      "f1": {
+        "frozen": 0.34240419086436363,
+        "causal": 0.34395865833860473,
+        "diff": 0.0015544674742410391,
+        "diff_min": 0.0010109519797809052,
+        "diff_max": 0.002133170806033813
+      },
+      "fpr": {
+        "frozen": 0.057185759813298244,
+        "causal": 0.05678768474637337,
+        "diff": -0.00039807506692486616,
+        "diff_min": -0.0005635163419739214,
+        "diff_max": -0.00023339038431616221
+      },
+      "recall_stage1": {
+        "frozen": 0.9627186653587412,
+        "causal": 0.9627186653587412,
+        "diff": 0.0,
+        "diff_min": 0.0,
+        "diff_max": 0.0
+      },
+      "recall_stage2": {
+        "frozen": 0.04244666056599707,
+        "causal": 0.043136882368610824,
+        "diff": 0.0006902218026137526,
+        "diff_min": 0.0,
+        "diff_max": 0.002601908065914982
+      },
+      "recall_stage3": {
+        "frozen": 0.18782946476773993,
+        "causal": 0.1906429126039711,
+        "diff": 0.0028134478362311505,
+        "diff_min": 0.0016611295681063232,
+        "diff_max": 0.0046511627906976605
+      },
+      "recall_stage4": {
+        "frozen": 0.21745644616384946,
+        "causal": 0.21684854342828713,
+        "diff": -0.0006079027355623157,
+        "diff_min": -0.0030395136778115783,
+        "diff_max": 0.0
+      },
+      "campaign_detection_rate": {
+        "frozen": 1.0,
+        "causal": 1.0,
+        "diff": 0.0,
+        "diff_min": 0.0,
+        "diff_max": 0.0
+      },
+      "campaign_mean_delay_min": {
+        "frozen": 9.446812528715043,
+        "causal": 9.42597919538171,
+        "diff": -0.020833333333333693,
+        "diff_min": -0.16666666666666669,
+        "diff_max": 0.0625
+      }
+    },
+    "heuristic": {
+      "auroc": {
+        "frozen": 0.7163691391379257,
+        "causal": 0.7163581071344923,
+        "diff": -1.103200343339772e-05,
+        "diff_min": -0.00045867766822782485,
+        "diff_max": 0.0002495334239230873
+      },
+      "auprc": {
+        "frozen": 0.5569555558647694,
+        "causal": 0.5548675574902625,
+        "diff": -0.0020879983745069495,
+        "diff_min": -0.0036803171218086073,
+        "diff_max": -0.0006344532694156912
+      },
+      "f1": {
+        "frozen": 0.3140985340396438,
+        "causal": 0.3156170460728004,
+        "diff": 0.0015185120331565715,
+        "diff_min": 0.0009107468123861207,
+        "diff_max": 0.002186133666458423
+      },
+      "fpr": {
+        "frozen": 0.02189042547727148,
+        "causal": 0.02154016985075932,
+        "diff": -0.00035025562651216024,
+        "diff_min": -0.0005635163419739214,
+        "diff_max": -0.00023339038431616568
+      },
+      "recall_stage1": {
+        "frozen": 0.9487248196202106,
+        "causal": 0.9487248196202106,
+        "diff": 0.0,
+        "diff_min": 0.0,
+        "diff_max": 0.0
+      },
+      "recall_stage2": {
+        "frozen": 0.01190139872657629,
+        "causal": 0.01190139872657629,
+        "diff": 0.0,
+        "diff_min": 0.0,
+        "diff_max": 0.0
+      },
+      "recall_stage3": {
+        "frozen": 0.14082006483317308,
+        "causal": 0.14379744709563375,
+        "diff": 0.0029773822624606593,
+        "diff_min": 0.0016611295681063093,
+        "diff_max": 0.0046511627906976605
+      },
+      "recall_stage4": {
+        "frozen": 0.08362096092823572,
+        "causal": 0.08362096092823572,
+        "diff": 0.0,
+        "diff_min": 0.0,
+        "diff_max": 0.0
+      },
+      "campaign_detection_rate": {
+        "frozen": 1.0,
+        "causal": 1.0,
+        "diff": 0.0,
+        "diff_min": 0.0,
+        "diff_max": 0.0
+      },
+      "campaign_mean_delay_min": {
+        "frozen": 9.41347919538171,
+        "causal": 9.42597919538171,
+        "diff": 0.012499999999999645,
+        "diff_min": -1.7763568394002505e-15,
+        "diff_max": 0.0625
+      }
+    },
+    "fixed2": {
+      "auroc": {
+        "frozen": 0.6946415544535128,
+        "causal": 0.6949039986221559,
+        "diff": 0.0002624441686430723,
+        "diff_min": -0.000292748670792653,
+        "diff_max": 0.0005785463167480298
+      },
+      "auprc": {
+        "frozen": 0.562759691060894,
+        "causal": 0.5614612352964886,
+        "diff": -0.0012984557644053706,
+        "diff_min": -0.0030281204011182172,
+        "diff_max": 0.00030320154240781605
+      },
+      "f1": {
+        "frozen": 0.3412884424596747,
+        "causal": 0.34306602705683964,
+        "diff": 0.0017775845971649828,
+        "diff_min": 0.0011031439602868232,
+        "diff_max": 0.0025268477574226234
+      },
+      "fpr": {
+        "frozen": 0.013416150306773766,
+        "causal": 0.012999371772524929,
+        "diff": -0.0004167785342488378,
+        "diff_min": -0.000644018676541621,
+        "diff_max": -0.00023339038431616742
+      },
+      "recall_stage1": {
+        "frozen": 0.9165042561133333,
+        "causal": 0.9165042561133333,
+        "diff": 0.0,
+        "diff_min": 0.0,
+        "diff_max": 0.0
+      },
+      "recall_stage2": {
+        "frozen": 0.013495360408654714,
+        "causal": 0.01358706146321684,
+        "diff": 9.170105456212733e-05,
+        "diff_min": 0.0,
+        "diff_max": 0.0004585052728106366
+      },
+      "recall_stage3": {
+        "frozen": 0.2152204040118439,
+        "causal": 0.21799149796895803,
+        "diff": 0.0027710939571140986,
+        "diff_min": 0.0016393442622950616,
+        "diff_max": 0.0046511627906976605
+      },
+      "recall_stage4": {
+        "frozen": 0.04011865096918926,
+        "causal": 0.041887453239959474,
+        "diff": 0.001768802270770213,
+        "diff_min": 0.0,
+        "diff_max": 0.006079027355623101
+      },
+      "campaign_detection_rate": {
+        "frozen": 1.0,
+        "causal": 1.0,
+        "diff": 0.0,
+        "diff_min": 0.0,
+        "diff_max": 0.0
+      },
+      "campaign_mean_delay_min": {
+        "frozen": 9.42181252871504,
+        "causal": 9.42597919538171,
+        "diff": 0.004166666666667142,
+        "diff_min": -0.041666666666666664,
+        "diff_max": 0.04166666666666785
+      }
+    },
+    "fixed25": {
+      "auroc": {
+        "frozen": 0.7093346523386082,
+        "causal": 0.7093308906232918,
+        "diff": -3.7617153163527206e-06,
+        "diff_min": -0.00038142576740918255,
+        "diff_max": 0.0002836810089679176
+      },
+      "auprc": {
+        "frozen": 0.5293290172816277,
+        "causal": 0.527251420862375,
+        "diff": -0.002077596419252725,
+        "diff_min": -0.003323361529204427,
+        "diff_max": -0.0007449245026222018
+      },
+      "f1": {
+        "frozen": 0.3174967017049515,
+        "causal": 0.31896678479304147,
+        "diff": 0.0014700830880899685,
+        "diff_min": 0.0008835223089382338,
+        "diff_max": 0.0021263669501822013
+      },
+      "fpr": {
+        "frozen": 0.0336327850585323,
+        "causal": 0.03328252943202015,
+        "diff": -0.00035025562651215883,
+        "diff_min": -0.0005635163419739145,
+        "diff_max": -0.00023339038431616568
+      },
+      "recall_stage1": {
+        "frozen": 0.9616595840537018,
+        "causal": 0.9616595840537018,
+        "diff": 0.0,
+        "diff_min": 0.0,
+        "diff_max": 0.0
+      },
+      "recall_stage2": {
+        "frozen": 0.011631637664457697,
+        "causal": 0.011631637664457697,
+        "diff": 0.0,
+        "diff_min": 0.0,
+        "diff_max": 0.0
+      },
+      "recall_stage3": {
+        "frozen": 0.14522066683250281,
+        "causal": 0.14819804909496345,
+        "diff": 0.002977382262460665,
+        "diff_min": 0.0016611295681063232,
+        "diff_max": 0.004651162790697688
+      },
+      "recall_stage4": {
+        "frozen": 0.13122426850109656,
+        "causal": 0.13122426850109656,
+        "diff": 0.0,
+        "diff_min": 0.0,
+        "diff_max": 0.0
+      },
+      "campaign_detection_rate": {
+        "frozen": 1.0,
+        "causal": 1.0,
+        "diff": 0.0,
+        "diff_min": 0.0,
+        "diff_max": 0.0
+      },
+      "campaign_mean_delay_min": {
+        "frozen": 9.446812528715043,
+        "causal": 9.42597919538171,
+        "diff": -0.020833333333333693,
+        "diff_min": -0.16666666666666669,
+        "diff_max": 0.0625
+      }
+    },
+    "fixed100": {
+      "auroc": {
+        "frozen": 0.6917740567463312,
+        "causal": 0.692056208586824,
+        "diff": 0.0002821518404927836,
+        "diff_min": 3.642000875903051e-05,
+        "diff_max": 0.000752602446197792
+      },
+      "auprc": {
+        "frozen": 0.47593040242322415,
+        "causal": 0.4750369867932725,
+        "diff": -0.0008934156299516882,
+        "diff_min": -0.0016875346675450653,
+        "diff_max": -0.00042662562095652223
+      },
+      "f1": {
+        "frozen": 0.3519559946541387,
+        "causal": 0.3536793572438416,
+        "diff": 0.0017233625897029147,
+        "diff_min": 0.0009331259720062879,
+        "diff_max": 0.002586366155551467
+      },
+      "fpr": {
+        "frozen": 0.08158257289510276,
+        "causal": 0.0811227774408654,
+        "diff": -0.00045979545423736337,
+        "diff_min": -0.0006440186765416106,
+        "diff_max": -0.00023339038431616221
+      },
+      "recall_stage1": {
+        "frozen": 0.9806359773477817,
+        "causal": 0.9806359773477817,
+        "diff": 0.0,
+        "diff_min": 0.0,
+        "diff_max": 0.0
+      },
+      "recall_stage2": {
+        "frozen": 0.04889687988202625,
+        "causal": 0.049878386674819586,
+        "diff": 0.0009815067927933395,
+        "diff_min": 0.0004194630872483224,
+        "diff_max": 0.0026019080659150096
+      },
+      "recall_stage3": {
+        "frozen": 0.1985746876763538,
+        "causal": 0.20138813551258491,
+        "diff": 0.0028134478362311422,
+        "diff_min": 0.0016611295681062954,
+        "diff_max": 0.0046511627906976605
+      },
+      "recall_stage4": {
+        "frozen": 0.32006944878495747,
+        "causal": 0.31969212984564294,
+        "diff": -0.00037731893931454153,
+        "diff_min": -0.0049261083743842304,
+        "diff_max": 0.003039513677811523
+      },
+      "campaign_detection_rate": {
+        "frozen": 1.0,
+        "causal": 1.0,
+        "diff": 0.0,
+        "diff_min": 0.0,
+        "diff_max": 0.0
+      },
+      "campaign_mean_delay_min": {
+        "frozen": 9.442645862048376,
+        "causal": 9.42597919538171,
+        "diff": -0.01666666666666703,
+        "diff_min": -0.14583333333333337,
+        "diff_max": 0.0625
+      }
+    },
+    "fixed200": {
+      "auroc": {
+        "frozen": 0.701216424965801,
+        "causal": 0.701805110430068,
+        "diff": 0.0005886854642668471,
+        "diff_min": 0.0003029346929906973,
+        "diff_max": 0.0008772732795417904
+      },
+      "auprc": {
+        "frozen": 0.4813686875616006,
+        "causal": 0.48147991646089006,
+        "diff": 0.00011122889928947278,
+        "diff_min": -0.00026326061959702773,
+        "diff_max": 0.0005693606422829678
+      },
+      "f1": {
+        "frozen": 0.4153861798956548,
+        "causal": 0.4174177541230182,
+        "diff": 0.0020315742273633087,
+        "diff_min": 0.001218620521569569,
+        "diff_max": 0.0031017369727046606
+      },
+      "fpr": {
+        "frozen": 0.12406254010883999,
+        "causal": 0.12344686169491448,
+        "diff": -0.000615678413925505,
+        "diff_min": -0.0009660280148124367,
+        "diff_max": -0.0003889839738602796
+      },
+      "recall_stage1": {
+        "frozen": 0.979124206162429,
+        "causal": 0.979124206162429,
+        "diff": 0.0,
+        "diff_min": 0.0,
+        "diff_max": 0.0
+      },
+      "recall_stage2": {
+        "frozen": 0.16620076838317438,
+        "causal": 0.16803781518572913,
+        "diff": 0.0018370468025547565,
+        "diff_min": 0.0,
+        "diff_max": 0.003469210754553309
+      },
+      "recall_stage3": {
+        "frozen": 0.2947066412865279,
+        "causal": 0.29768402354898854,
+        "diff": 0.0029773822624606485,
+        "diff_min": 0.0016611295681063232,
+        "diff_max": 0.0046511627906976605
+      },
+      "recall_stage4": {
+        "frozen": 0.447564922230882,
+        "causal": 0.4477955060271298,
+        "diff": 0.00023058379624777415,
+        "diff_min": -0.0049261083743842304,
+        "diff_max": 0.006079027355623101
+      },
+      "campaign_detection_rate": {
+        "frozen": 1.0,
+        "causal": 1.0,
+        "diff": 0.0,
+        "diff_min": 0.0,
+        "diff_max": 0.0
+      },
+      "campaign_mean_delay_min": {
+        "frozen": 9.442645862048376,
+        "causal": 9.42597919538171,
+        "diff": -0.01666666666666703,
+        "diff_min": -0.14583333333333337,
+        "diff_max": 0.0625
+      }
+    },
+    "ac": {
+      "auroc": {
+        "frozen": 0.7149771547626267,
+        "causal": 0.7150092302847599,
+        "diff": 3.2075522133201415e-05,
+        "diff_min": -0.00034658770883777557,
+        "diff_max": 0.00022924282991088063
+      },
+      "auprc": {
+        "frozen": 0.5565296255775183,
+        "causal": 0.554489205927198,
+        "diff": -0.002040419650320091,
+        "diff_min": -0.0037620035779613037,
+        "diff_max": -0.0005338213333847541
+      },
+      "f1": {
+        "frozen": 0.31998671592998235,
+        "causal": 0.32155683438073845,
+        "diff": 0.0015701184507561194,
+        "diff_min": 0.0009165902841429818,
+        "diff_max": 0.002467232074016945
+      },
+      "fpr": {
+        "frozen": 0.021779159514880263,
+        "causal": 0.021412803421454567,
+        "diff": -0.00036635609342569944,
+        "diff_min": -0.0006440186765416175,
+        "diff_max": -0.00023339038431616568
+      },
+      "recall_stage1": {
+        "frozen": 0.9510770589493068,
+        "causal": 0.9510770589493068,
+        "diff": 0.0,
+        "diff_min": 0.0,
+        "diff_max": 0.0
+      },
+      "recall_stage2": {
+        "frozen": 0.012886685015422302,
+        "causal": 0.01297838606998443,
+        "diff": 9.170105456212662e-05,
+        "diff_min": 0.0,
+        "diff_max": 0.00045850527281063314
+      },
+      "recall_stage3": {
+        "frozen": 0.15487523116308166,
+        "causal": 0.15785261342554233,
+        "diff": 0.0029773822624606593,
+        "diff_min": 0.0016611295681063232,
+        "diff_max": 0.0046511627906976605
+      },
+      "recall_stage4": {
+        "frozen": 0.08380832622371492,
+        "causal": 0.08380832622371492,
+        "diff": 0.0,
+        "diff_min": 0.0,
+        "diff_max": 0.0
+      },
+      "campaign_detection_rate": {
+        "frozen": 1.0,
+        "causal": 1.0,
+        "diff": 0.0,
+        "diff_min": 0.0,
+        "diff_max": 0.0
+      },
+      "campaign_mean_delay_min": {
+        "frozen": 9.417645862048376,
+        "causal": 9.42597919538171,
+        "diff": 0.008333333333333215,
+        "diff_min": -1.7763568394002505e-15,
+        "diff_max": 0.04166666666666785
+      }
+    }
+  },
+  "pairs": {
+    "ac_vs_meta": {
+      "auroc": {
+        "frozen": 0.017411904736679307,
+        "causal": 0.01727636573407554
+      },
+      "auprc": {
+        "frozen": 0.053211898413803915,
+        "causal": 0.052876312008476756
+      },
+      "f1": {
+        "frozen": -0.0066819592484531065,
+        "causal": -0.006734023034755565
+      },
+      "fpr": {
+        "frozen": -0.027796672333850067,
+        "causal": -0.027764549879954213
+      }
+    },
+    "ac_vs_heuristic": {
+      "auroc": {
+        "frozen": -0.0013919843752989713,
+        "causal": -0.0013488768497323944
+      },
+      "auprc": {
+        "frozen": -0.0004259302872511306,
+        "causal": -0.00037835156306453843
+      },
+      "f1": {
+        "frozen": 0.005888181890338573,
+        "causal": 0.005939788307938065
+      },
+      "fpr": {
+        "frozen": -0.00011126596239121808,
+        "causal": -0.00012736642930475175
+      }
+    },
+    "ac_vs_fixed2": {
+      "auroc": {
+        "frozen": 0.020335600309113855,
+        "causal": 0.02010523166260403
+      },
+      "auprc": {
+        "frozen": -0.00623006548337568,
+        "causal": -0.006972029369290644
+      },
+      "f1": {
+        "frozen": -0.021301726529692366,
+        "causal": -0.021509192676101185
+      },
+      "fpr": {
+        "frozen": 0.008363009208106497,
+        "causal": 0.008413431648929638
+      }
+    },
+    "fixed2_vs_meta": {
+      "auroc": {
+        "frozen": -0.002923695572434548,
+        "causal": -0.00282886592852849
+      },
+      "auprc": {
+        "frozen": 0.059441963897179595,
+        "causal": 0.0598483413777674
+      },
+      "f1": {
+        "frozen": 0.01461976728123926,
+        "causal": 0.01477516964134562
+      },
+      "fpr": {
+        "frozen": -0.03615968154195656,
+        "causal": -0.03617798152888385
+      }
+    },
+    "fixed2_vs_heuristic": {
+      "auroc": {
+        "frozen": -0.021727584684412826,
+        "causal": -0.021454108512336423
+      },
+      "auprc": {
+        "frozen": 0.005804135196124549,
+        "causal": 0.006593677806226106
+      },
+      "f1": {
+        "frozen": 0.02718990842003094,
+        "causal": 0.02744898098403925
+      },
+      "fpr": {
+        "frozen": -0.008474275170497715,
+        "causal": -0.00854079807823439
+      }
+    }
+  },
+  "note": "POST HOC. frozen = alignment of the frozen evaluation (score k vs label k); causal = score k - 1 vs label k (input complete at the end of step k). Saved final streams, frozen thresholds."
+}

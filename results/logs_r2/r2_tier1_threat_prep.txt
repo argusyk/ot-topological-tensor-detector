@@ -1,0 +1,7 @@
+18:14:15 T1-e bases: ['fixed2', 'ac']
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+18:14:27 seed 0 base fixed2: atk AUPRC 0.6868 (cached 0.6868)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+18:14:59 seed 0 base ac: atk AUPRC 0.6364 (cached 0.6364)

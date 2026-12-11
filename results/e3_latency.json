@@ -1,0 +1,33 @@
+{
+  "seed": 0,
+  "cpu_percent_before": 1.3,
+  "t1_encoder_ms_per_step": 4.79734812499828,
+  "t1_policy_ms_per_call": 0.3264053333380919,
+  "t1_ms_per_step": 4.8381487916655415,
+  "t1_ms_per_window": 29.028892749993247,
+  "t2_ms_per_window_meta": 40.268237333330035,
+  "t2_ms_per_window_fixed100": 46.68442100000296,
+  "t2_ms_per_window_fixed200": 54.10831233333738,
+  "frac_windows_tier2": 0.3923611111111111,
+  "e2e_ms_per_window_two_tier": 44.828583092584545,
+  "e2e_ms_per_window_single_tier_meta": 69.29713008332328,
+  "e2e_ms_per_window_o5_fixed100_single": 46.68442100000296,
+  "mean_w_meta_test": 24.99759292602539,
+  "note": "window = 1 min (6 Tier-1 steps); Tier 2 = graph+persistence+landscapes+CP+HGB predict, batch 1; Tier-1 policy evaluated once per block of B=8 steps (amortised)",
+  "env": {
+    "python": "3.14.6",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "processor": "Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",
+    "numpy": "2.4.6",
+    "torch": "2.14.0+cpu",
+    "scipy": "1.18.1",
+    "sklearn": "1.9.1",
+    "tensorly": "0.10.0",
+    "ripser": "0.6.15",
+    "pandas": "2.3.3",
+    "matplotlib": "3.11.2",
+    "torch_threads": 2,
+    "OMP_NUM_THREADS": "2"
+  },
+  "cpu_percent_after": 1.5
+}

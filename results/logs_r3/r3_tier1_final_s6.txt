@@ -1,0 +1,126 @@
+19:10:14 seed 6: original Tier 1 (E2 procedure)
+19:10:40   pretrain 0/1200 loss=0.1541
+19:11:01   pretrain 300/1200 loss=0.1115
+19:11:25   pretrain 600/1200 loss=0.0639
+19:11:44   pretrain 900/1200 loss=0.0847
+19:12:04   pretrain 1199/1200 loss=0.0525
+19:12:08 seed 6 variant meta
+19:12:08   [meta] pass 0 it 0/203 loss=0.0444 w=102.8
+19:12:31   [meta] pass 0 it 100/203 loss=0.0908 w=94.1
+19:12:49   [meta] pass 0 it 200/203 loss=0.0033 w=30.6
+19:12:50   [meta] pass 1 it 0/203 loss=0.0437 w=28.4
+19:13:08   [meta] pass 1 it 100/203 loss=0.0840 w=36.3
+19:13:26   [meta] pass 1 it 200/203 loss=0.0032 w=19.3
+19:13:26   [meta] pass 2 it 0/203 loss=0.0425 w=19.4
+19:13:44   [meta] pass 2 it 100/203 loss=0.0844 w=26.8
+19:14:02   [meta] pass 2 it 200/203 loss=0.0032 w=19.8
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+19:14:11   meta: AUROC=0.689 AUPRC=0.493 F1=0.323 FPR=0.047 FPRdrift=0.130 w=19.4+-0.2
+19:14:11 seed 6 variant nometa
+19:14:11   [nometa] pass 0 it 0/203 loss=0.0444 w=102.8
+19:14:16   [nometa] pass 0 it 100/203 loss=0.0908 w=96.5
+19:14:22   [nometa] pass 0 it 200/203 loss=0.0034 w=75.2
+19:14:22   [nometa] pass 1 it 0/203 loss=0.0443 w=65.3
+19:14:28   [nometa] pass 1 it 100/203 loss=0.0848 w=67.2
+19:14:34   [nometa] pass 1 it 200/203 loss=0.0033 w=20.1
+19:14:34   [nometa] pass 2 it 0/203 loss=0.0425 w=20.1
+19:14:39   [nometa] pass 2 it 100/203 loss=0.0842 w=33.6
+19:14:45   [nometa] pass 2 it 200/203 loss=0.0031 w=19.3
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+19:14:56   nometa: AUROC=0.688 AUPRC=0.492 F1=0.334 FPR=0.049 FPRdrift=0.124 w=19.2+-0.3
+19:14:56 seed 6 variant heuristic
+19:14:56   [heuristic] pass 0 it 0/203 loss=0.0450 w=200.0
+19:15:00   [heuristic] pass 0 it 100/203 loss=0.0901 w=92.5
+19:15:06   [heuristic] pass 0 it 200/203 loss=0.0035 w=111.8
+19:15:06   [heuristic] pass 1 it 0/203 loss=0.0454 w=200.0
+19:15:11   [heuristic] pass 1 it 100/203 loss=0.0872 w=84.6
+19:15:15   [heuristic] pass 1 it 200/203 loss=0.0034 w=110.2
+19:15:16   [heuristic] pass 2 it 0/203 loss=0.0461 w=200.0
+19:15:20   [heuristic] pass 2 it 100/203 loss=0.0864 w=86.5
+19:15:26   [heuristic] pass 2 it 200/203 loss=0.0033 w=110.2
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+19:15:36   heuristic: AUROC=0.691 AUPRC=0.509 F1=0.333 FPR=0.039 FPRdrift=0.118 w=21.5+-31.9
+19:15:36 seed 6 variant fixed25
+19:15:36   [fixed] pass 0 it 0/203 loss=0.0433 w=25.0
+19:15:42   [fixed] pass 0 it 100/203 loss=0.0877 w=25.0
+19:15:47   [fixed] pass 0 it 200/203 loss=0.0033 w=25.0
+19:15:47   [fixed] pass 1 it 0/203 loss=0.0433 w=25.0
+19:15:53   [fixed] pass 1 it 100/203 loss=0.0843 w=25.0
+19:15:58   [fixed] pass 1 it 200/203 loss=0.0031 w=25.0
+19:15:58   [fixed] pass 2 it 0/203 loss=0.0429 w=25.0
+19:16:03   [fixed] pass 2 it 100/203 loss=0.0847 w=25.0
+19:16:08   [fixed] pass 2 it 200/203 loss=0.0031 w=25.0
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+19:16:18   fixed25: AUROC=0.684 AUPRC=0.481 F1=0.327 FPR=0.052 FPRdrift=0.136 w=25.0+-0.0
+19:16:18 seed 6 variant fixed100
+19:16:18   [fixed] pass 0 it 0/203 loss=0.0444 w=100.0
+19:16:23   [fixed] pass 0 it 100/203 loss=0.0909 w=100.0
+19:16:28   [fixed] pass 0 it 200/203 loss=0.0039 w=100.0
+19:16:28   [fixed] pass 1 it 0/203 loss=0.0446 w=100.0
+19:16:33   [fixed] pass 1 it 100/203 loss=0.0854 w=100.0
+19:16:38   [fixed] pass 1 it 200/203 loss=0.0034 w=100.0
+19:16:39   [fixed] pass 2 it 0/203 loss=0.0439 w=100.0
+19:16:43   [fixed] pass 2 it 100/203 loss=0.0861 w=100.0
+19:16:48   [fixed] pass 2 it 200/203 loss=0.0033 w=100.0
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+19:16:58   fixed100: AUROC=0.653 AUPRC=0.430 F1=0.318 FPR=0.098 FPRdrift=0.123 w=100.0+-0.0
+19:16:58 seed 6 variant fixed200
+19:16:58   [fixed] pass 0 it 0/203 loss=0.0450 w=200.0
+19:17:03   [fixed] pass 0 it 100/203 loss=0.0916 w=200.0
+19:17:08   [fixed] pass 0 it 200/203 loss=0.0082 w=200.0
+19:17:09   [fixed] pass 1 it 0/203 loss=0.0448 w=200.0
+19:17:14   [fixed] pass 1 it 100/203 loss=0.0854 w=200.0
+19:17:21   [fixed] pass 1 it 200/203 loss=0.0053 w=200.0
+19:17:21   [fixed] pass 2 it 0/203 loss=0.0483 w=200.0
+19:17:27   [fixed] pass 2 it 100/203 loss=0.0855 w=200.0
+19:17:32   [fixed] pass 2 it 200/203 loss=0.0085 w=200.0
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+19:17:43   fixed200: AUROC=0.670 AUPRC=0.454 F1=0.406 FPR=0.142 FPRdrift=0.124 w=200.0+-0.0
+19:17:44   [fixed] pass 0 it 0/203 loss=0.0444 w=2.0
+19:17:50   [fixed] pass 0 it 100/203 loss=0.1043 w=2.0
+19:17:55   [fixed] pass 0 it 200/203 loss=0.0041 w=2.0
+19:17:55   [fixed] pass 1 it 0/203 loss=0.0399 w=2.0
+19:18:01   [fixed] pass 1 it 100/203 loss=0.1068 w=2.0
+19:18:06   [fixed] pass 1 it 200/203 loss=0.0044 w=2.0
+19:18:06   [fixed] pass 2 it 0/203 loss=0.0398 w=2.0
+19:18:12   [fixed] pass 2 it 100/203 loss=0.1059 w=2.0
+19:18:18   [fixed] pass 2 it 200/203 loss=0.0047 w=2.0
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+19:18:29 seed 6 fixed2: FINAL test AUROC=0.655 AUPRC=0.506 FPR=0.027 campaigns 1.00
+19:18:34   [s6 ac ep] episode 0/40 mean w=58.3 {'k': 0.4288861155509949, 'h': 4.750905990600586, 'w_r': 9.214960098266602, 'g': 0.9124197959899902}
+19:19:38   [s6 ac ep] episode 10/40 mean w=48.7 {'k': -0.017817024141550064, 'h': 3.4338912963867188, 'w_r': 4.863953113555908, 'g': 0.4198983609676361}
+19:20:39   [s6 ac ep] episode 20/40 mean w=29.0 {'k': -0.15875199437141418, 'h': 3.002054214477539, 'w_r': 5.896480560302734, 'g': 0.24046017229557037}
+19:21:39   [s6 ac ep] episode 30/40 mean w=19.1 {'k': -0.2595518231391907, 'h': 2.6170434951782227, 'w_r': 6.1804304122924805, 'g': 0.15239568054676056}
+19:22:35   [s6 ac ep] episode 39/40 mean w=8.3 {'k': -0.36998292803764343, 'h': 2.2569973468780518, 'w_r': 5.133188724517822, 'g': 0.10333270579576492}
+19:22:35   [s6 ac] pass 0 it 0/203 l_in=0.0444 w=108.5 (sd 0.0)
+19:22:58   [s6 ac] pass 0 it 100/203 l_in=0.0913 w=8.6 (sd 2.6)
+19:23:22   [s6 ac] pass 0 it 200/203 l_in=0.0035 w=8.7 (sd 0.8)
+19:23:23   [s6 ac] pass 1 it 0/203 l_in=0.0521 w=112.7 (sd 0.0)
+19:23:44   [s6 ac] pass 1 it 100/203 l_in=0.0854 w=10.2 (sd 2.6)
+19:24:08   [s6 ac] pass 1 it 200/203 l_in=0.0035 w=9.7 (sd 1.2)
+19:24:08   [s6 ac] pass 2 it 0/203 l_in=0.0475 w=115.9 (sd 0.0)
+19:24:35   [s6 ac] pass 2 it 100/203 l_in=0.0849 w=10.9 (sd 2.7)
+19:24:59   [s6 ac] pass 2 it 200/203 l_in=0.0035 w=12.2 (sd 1.9)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+19:25:12 seed 6 ac: FINAL test AUROC=0.691 AUPRC=0.513 FPR=0.039 campaigns 1.00
+19:25:12   [fixed] pass 0 it 0/203 loss=0.0423 w=10.0
+19:25:19   [fixed] pass 0 it 100/203 loss=0.0886 w=10.0
+19:25:26   [fixed] pass 0 it 200/203 loss=0.0036 w=10.0
+19:25:26   [fixed] pass 1 it 0/203 loss=0.0415 w=10.0
+19:25:32   [fixed] pass 1 it 100/203 loss=0.0852 w=10.0
+19:25:39   [fixed] pass 1 it 200/203 loss=0.0035 w=10.0
+19:25:39   [fixed] pass 2 it 0/203 loss=0.0415 w=10.0
+19:25:45   [fixed] pass 2 it 100/203 loss=0.0853 w=10.0
+19:25:52   [fixed] pass 2 it 200/203 loss=0.0034 w=10.0
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+19:26:00 seed 6 fixed10: FINAL test AUROC=0.691 AUPRC=0.511 FPR=0.040 campaigns 1.00
+19:26:00 r3_tier1_final seed 6 done

@@ -1,0 +1,14 @@
+test_arff_parse (test_loaders.TestGasPipeline.test_arff_parse) ... ok
+test_missing_attribute_raises (test_loaders.TestGasPipeline.test_missing_attribute_raises) ... ok
+test_records_and_tokens (test_loaders.TestGasPipeline.test_records_and_tokens) ... ok
+test_label_columns_inside_csv (test_loaders.TestHAI.test_label_columns_inside_csv) ... ok
+test_misaligned_label_file (test_loaders.TestHAI.test_misaligned_label_file) ... ok
+test_no_labels (test_loaders.TestHAI.test_no_labels) ... ok
+test_separate_label_file (test_loaders.TestHAI.test_separate_label_file) ... ok
+test_tag_selection_and_standardisation (test_loaders.TestHAI.test_tag_selection_and_standardisation) ... ok
+test_header (test_loaders.TestRealHAIIfPresent.test_header) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.089s
+
+OK

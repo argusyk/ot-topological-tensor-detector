@@ -1,0 +1,33 @@
+19:07:45   [cpl_fix2] calibration: R*=12 R_cc=1 thr=(0.2531645596027374, 0.0033136844635009775) (33s)
+19:07:57   [cpl_fix2] features done in 44s
+19:08:57   [cpl_fix2] extended features (all ranks + polling) in 60s
+19:12:23   seed 2 all_fix2  mean w(test)=2.0  LOCO single-tier F1=0.941
+Traceback (most recent call last):
+  File "experiments\r3_t2_coupling.py", line 350, in <module>
+    main()
+    ~~~~^^
+  File "experiments\r3_t2_coupling.py", line 337, in main
+    dev_seed(a.seed)
+    ~~~~~~~~^^^^^^^^
+  File "experiments\r3_t2_coupling.py", line 109, in dev_seed
+    F = P.extend_variant(seed, GVAR[cpl], ds, tokpack, t1=t1d)
+  File "src\pipeline.py", line 311, in extend_variant
+    F = build_variant(seed, gvar, ds, tokpack, t1=t1)
+  File "src\pipeline.py", line 98, in build_variant
+    sel, fits = T2.select_rank(Xcal, prof, seed=seed, n_iter=100)
+                ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "src\tier2.py", line 212, in select_rank
+    cc.append(corcondia(X, fac, w))
+              ~~~~~~~~~^^^^^^^^^^^
+  File "src\tier2.py", line 181, in corcondia
+    G = multi_mode_dot(X, [np.linalg.pinv(A), np.linalg.pinv(B), np.linalg.pinv(C)], modes=[0, 1, 2])
+                           ~~~~~~~~~~~~~~^^^
+  File "<local path>\.venv\Lib\site-packages\numpy\linalg\_linalg.py", line 2257, in pinv
+    u, s, vt = svd(a, full_matrices=False, hermitian=hermitian)
+               ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<local path>\.venv\Lib\site-packages\numpy\linalg\_linalg.py", line 1841, in svd
+    u, s, vh = gufunc(a, signature=signature)
+               ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<local path>\.venv\Lib\site-packages\numpy\linalg\_linalg.py", line 153, in _raise_linalgerror_svd_nonconvergence
+    raise LinAlgError("SVD did not converge")
+numpy.linalg.LinAlgError: SVD did not converge

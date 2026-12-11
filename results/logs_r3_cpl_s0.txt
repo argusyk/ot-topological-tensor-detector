@@ -1,0 +1,10 @@
+18:49:16   [cpl_fix2] calibration: R*=12 R_cc=4 thr=(0.2531645596027374, 0.004274809360504151) (39s)
+18:49:30   [cpl_fix2] features done in 52s
+18:50:46   [cpl_fix2] extended features (all ranks + polling) in 76s
+18:54:34   seed 0 all_fix2  mean w(test)=2.0  LOCO single-tier F1=0.917
+18:55:03   [cpl_o4r] calibration: R*=12 R_cc=2 thr=(0.2531645596027374, 0.0034387409687042236) (29s)
+18:55:19   [cpl_o4r] features done in 45s
+18:57:02   [cpl_o4r] extended features (all ranks + polling) in 103s
+19:01:38   seed 0 all_o4r   mean w(test)=10.3  LOCO single-tier F1=0.924
+19:05:57   seed 0 all_mix   mean w(test)=25.0  LOCO single-tier F1=0.845
+19:05:57   seed 0 all_mix vs frozen poll2_R4 posteriors: max |diff| atk=0.00e+00 test=0.00e+00

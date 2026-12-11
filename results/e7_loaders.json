@@ -1,0 +1,14 @@
+{
+  "tests_run": 9,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "ok": true,
+  "fixtures": [
+    "gas_pipeline_mini.arff",
+    "hai_mini_2103style.csv",
+    "hai_mini_label.csv",
+    "hai_mini_test.csv",
+    "hai_mini_train.csv"
+  ]
+}

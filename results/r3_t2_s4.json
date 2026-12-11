@@ -1,0 +1,1515 @@
+{
+  "seed": 4,
+  "variants": {
+    "original": {
+      "precision": 0.94,
+      "recall": 0.27262180974477956,
+      "f1": 0.422661870503597,
+      "fpr": 0.007433102081268583,
+      "tp": 235,
+      "fp": 15,
+      "fn": 627,
+      "tn": 2003,
+      "fpr_inside_spans": 0.02091254752851711,
+      "fpr_outside_spans": 0.002680965147453083,
+      "n_normal_inside_spans": 526,
+      "n_normal_outside_spans": 1492,
+      "frac_inspan_normal_with_malicious_support": 0.42015209125475284,
+      "frac_normal_with_malicious_support": 0.11496531219028741,
+      "fpr_clean_support": 0.002799552071668533,
+      "fpr_malicious_support": 0.04310344827586207,
+      "fpr_maintenance": 0.02127659574468085,
+      "fpr_outside_maintenance": 0.007102993404363267,
+      "n_normal_maintenance": 47,
+      "recall_stage1": 0.6756756756756757,
+      "n_stage1": 111,
+      "recall_stage2": 0.0025252525252525255,
+      "n_stage2": 396,
+      "recall_stage3": 0.5355648535564853,
+      "n_stage3": 239,
+      "recall_stage4": 0.2672413793103448,
+      "n_stage4": 116,
+      "stage_macro_f1": 0.43022104146698653,
+      "frac_tier2": 0.2677083333333333,
+      "campaign_detection_rate": 0.875,
+      "campaign_early_rate": 0.8333333333333334,
+      "campaign_mean_delay_min": 23.829744637678683,
+      "n_campaigns_without_A": 3,
+      "recall_campaigns_without_A": 0.1276595744680851,
+      "detection_campaigns_without_A": 0.6666666666666666,
+      "counts": [
+        235.0,
+        15.0,
+        627.0,
+        2003.0
+      ],
+      "campaign_rows": [
+        {
+          "cid": 100,
+          "detected": true,
+          "delay_min": 2.169972113193944,
+          "has_C": true,
+          "early": true,
+          "stealth": 0.07824313882524951,
+          "spoof": false
+        },
+        {
+          "cid": 101,
+          "detected": true,
+          "delay_min": 115.2373297655305,
+          "has_C": true,
+          "early": false,
+          "stealth": 0.2433757582060564,
+          "spoof": true
+        },
+        {
+          "cid": 102,
+          "detected": true,
+          "delay_min": 1.503295131069414,
+          "has_C": true,
+          "early": true,
+          "stealth": 0.05495566094798317,
+          "spoof": false
+        },
+        {
+          "cid": 103,
+          "detected": true,
+          "delay_min": 42.625541919849155,
+          "has_C": true,
+          "early": true,
+          "stealth": 0.2177146345584251,
+          "spoof": false
+        },
+        {
+          "cid": 104,
+          "detected": true,
+          "delay_min": 0.8845424371742411,
+          "has_C": true,
+          "early": true,
+          "stealth": 0.1428399293193302,
+          "spoof": false
+        },
+        {
+          "cid": 105,
+          "detected": false,
+          "delay_min": null,
+          "has_C": false,
+          "early": null,
+          "stealth": 1.0809233256424249,
+          "spoof": false
+        },
+        {
+          "cid": 106,
+          "detected": true,
+          "delay_min": 0.9626583752358177,
+          "has_C": true,
+          "early": true,
+          "stealth": 0.15044141999732114,
+          "spoof": true
+        },
+        {
+          "cid": 107,
+          "detected": true,
+          "delay_min": 3.4248727216977084,
+          "has_C": false,
+          "early": null,
+          "stealth": 0.28127110105146585,
+          "spoof": false
+        }
+      ],
+      "gate_sweep": [
+        {
+          "q": 0,
+          "f1": 0.47931034482758617,
+          "fpr": 0.009910802775024777,
+          "fpr_outside_spans": 0.006032171581769437,
+          "frac_tier2": 1.0
+        },
+        {
+          "q": 50,
+          "f1": 0.47931034482758617,
+          "fpr": 0.009910802775024777,
+          "fpr_outside_spans": 0.006032171581769437,
+          "frac_tier2": 0.8840277777777777
+        },
+        {
+          "q": 70,
+          "f1": 0.4700780572419775,
+          "fpr": 0.009910802775024777,
+          "fpr_outside_spans": 0.006032171581769437,
+          "frac_tier2": 0.7309027777777778
+        },
+        {
+          "q": 80,
+          "f1": 0.4520668425681619,
+          "fpr": 0.008919722497522299,
+          "fpr_outside_spans": 0.004691689008042895,
+          "frac_tier2": 0.5847222222222223
+        },
+        {
+          "q": 90,
+          "f1": 0.422661870503597,
+          "fpr": 0.007433102081268583,
+          "fpr_outside_spans": 0.002680965147453083,
+          "frac_tier2": 0.2677083333333333
+        },
+        {
+          "q": 95,
+          "f1": 0.3320610687022901,
+          "fpr": 0.005946481665014866,
+          "fpr_outside_spans": 0.0013404825737265416,
+          "frac_tier2": 0.16875
+        },
+        {
+          "q": 99,
+          "f1": 0.24266936299292213,
+          "fpr": 0.003468780971258672,
+          "fpr_outside_spans": 0.0,
+          "frac_tier2": 0.09131944444444444
+        }
+      ]
+    },
+    "original_single": {
+      "precision": 0.9328859060402684,
+      "recall": 0.3225058004640371,
+      "f1": 0.47931034482758617,
+      "fpr": 0.009910802775024777,
+      "tp": 278,
+      "fp": 20,
+      "fn": 584,
+      "tn": 1998,
+      "fpr_inside_spans": 0.02091254752851711,
+      "fpr_outside_spans": 0.006032171581769437,
+      "n_normal_inside_spans": 526,
+      "n_normal_outside_spans": 1492,
+      "frac_inspan_normal_with_malicious_support": 0.42015209125475284,
+      "frac_normal_with_malicious_support": 0.11496531219028741,
+      "fpr_clean_support": 0.005599104143337066,
+      "fpr_malicious_support": 0.04310344827586207,
+      "fpr_maintenance": 0.02127659574468085,
+      "fpr_outside_maintenance": 0.009639776763064434,
+      "n_normal_maintenance": 47,
+      "recall_stage1": 0.6756756756756757,
+      "n_stage1": 111,
+      "recall_stage2": 0.047979797979797977,
+      "n_stage2": 396,
+      "recall_stage3": 0.5481171548117155,
+      "n_stage3": 239,
+      "recall_stage4": 0.45689655172413796,
+      "n_stage4": 116,
+      "stage_macro_f1": 0.45392165535527207,
+      "frac_tier2": 1.0,
+      "campaign_detection_rate": 1.0,
+      "campaign_early_rate": 1.0,
+      "campaign_mean_delay_min": 6.805717133646491,
+      "n_campaigns_without_A": 3,
+      "recall_campaigns_without_A": 0.24468085106382978,
+      "detection_campaigns_without_A": 1.0,
+      "counts": [
+        278.0,
+        20.0,
+        584.0,
+        1998.0
+      ],
+      "campaign_rows": [
+        {
+          "cid": 100,
+          "detected": true,
+          "delay_min": 2.169972113193944,
+          "has_C": true,
+          "early": true,
+          "stealth": 0.07824313882524951,
+          "spoof": false
+        },
+        {
+          "cid": 101,
+          "detected": true,
+          "delay_min": 17.237329765530497,
+          "has_C": true,
+          "early": true,
+          "stealth": 0.2433757582060564,
+          "spoof": true
+        },
+        {
+          "cid": 102,
+          "detected": true,
+          "delay_min": 1.503295131069414,
+          "has_C": true,
+          "early": true,
+          "stealth": 0.05495566094798317,
+          "spoof": false
+        },
+        {
+          "cid": 103,
+          "detected": true,
+          "delay_min": 24.62554191984915,
+          "has_C": true,
+          "early": true,
+          "stealth": 0.2177146345584251,
+          "spoof": false
+        },
+        {
+          "cid": 104,
+          "detected": true,
+          "delay_min": 0.8845424371742411,
+          "has_C": true,
+          "early": true,
+          "stealth": 0.1428399293193302,
+          "spoof": false
+        },
+        {
+          "cid": 105,
+          "detected": true,
+          "delay_min": 3.6375246054211554,
+          "has_C": false,
+          "early": null,
+          "stealth": 1.0809233256424249,
+          "spoof": false
+        },
+        {
+          "cid": 106,
+          "detected": true,
+          "delay_min": 0.9626583752358177,
+          "has_C": true,
+          "early": true,
+          "stealth": 0.15044141999732114,
+          "spoof": true
+        },
+        {
+          "cid": 107,
+          "detected": true,
+          "delay_min": 3.4248727216977084,
+          "has_C": false,
+          "early": null,
+          "stealth": 0.28127110105146585,
+          "spoof": false
+        }
+      ]
+    },
+    "refined_t2": {
+      "precision": 0.9233954451345756,
+      "recall": 0.5174013921113689,
+      "f1": 0.6631970260223049,
+      "fpr": 0.018334985133795837,
+      "tp": 446,
+      "fp": 37,
+      "fn": 416,
+      "tn": 1981,
+      "fpr_inside_spans": 0.07034220532319392,
+      "fpr_outside_spans": 0.0,
+      "n_normal_inside_spans": 526,
+      "n_normal_outside_spans": 1492,
+      "frac_inspan_normal_with_malicious_support": 0.42015209125475284,
+      "frac_normal_with_malicious_support": 0.11496531219028741,
+      "fpr_clean_support": 0.0005599104143337066,
+      "fpr_malicious_support": 0.15517241379310345,
+      "fpr_maintenance": 0.02127659574468085,
+      "fpr_outside_maintenance": 0.0182648401826484,
+      "n_normal_maintenance": 47,
+      "recall_stage1": 0.9099099099099099,
+      "n_stage1": 111,
+      "recall_stage2": 0.33080808080808083,
+      "n_stage2": 396,
+      "recall_stage3": 0.7238493723849372,
+      "n_stage3": 239,
+      "recall_stage4": 0.35344827586206895,
+      "n_stage4": 116,
+      "stage_macro_f1": 0.5281937951801222,
+      "frac_tier2": 0.6173611111111111,
+      "campaign_detection_rate": 1.0,
+      "campaign_early_rate": 1.0,
+      "campaign_mean_delay_min": 6.430717133646492,
+      "n_campaigns_without_A": 3,
+      "recall_campaigns_without_A": 0.599290780141844,
+      "detection_campaigns_without_A": 1.0,
+      "counts": [
+        446.0,
+        37.0,
+        416.0,
+        1981.0
+      ],
+      "campaign_rows": [
+        {
+          "cid": 100,
+          "detected": true,
+          "delay_min": 1.169972113193944,
+          "has_C": true,
+          "early": true,
+          "stealth": 0.07824313882524951,
+          "spoof": false
+        },
+        {
+          "cid": 101,
+          "detected": true,
+          "delay_min": 14.237329765530497,
+          "has_C": true,
+          "early": true,
+          "stealth": 0.2433757582060564,
+          "spoof": true
+        },
+        {
+          "cid": 102,
+          "detected": true,
+          "delay_min": 0.503295131069414,
+          "has_C": true,
+          "early": true,
+          "stealth": 0.05495566094798317,
+          "spoof": false
+        },
+        {
+          "cid": 103,
+          "detected": true,
+          "delay_min": 0.6255419198491533,
+          "has_C": true,
+          "early": true,
+          "stealth": 0.2177146345584251,
+          "spoof": false
+        },
+        {
+          "cid": 104,
+          "detected": true,
+          "delay_min": 0.8845424371742411,
+          "has_C": true,
+          "early": true,
+          "stealth": 0.1428399293193302,
+          "spoof": false
+        },
+        {
+          "cid": 105,
+          "detected": true,
+          "delay_min": 32.637524605421156,
+          "has_C": false,
+          "early": null,
+          "stealth": 1.0809233256424249,
+          "spoof": false
+        },
+        {
+          "cid": 106,
+          "detected": true,
+          "delay_min": 0.9626583752358177,
+          "has_C": true,
+          "early": true,
+          "stealth": 0.15044141999732114,
+          "spoof": true
+        },
+        {
+          "cid": 107,
+          "detected": true,
+          "delay_min": 0.4248727216977083,
+          "has_C": false,
+          "early": null,
+          "stealth": 0.28127110105146585,
+          "spoof": false
+        }
+      ],
+      "gate_sweep": [
+        {
+          "q": 0,
+          "f1": 0.6730769230769231,
+          "fpr": 0.01734390485629336,
+          "fpr_outside_spans": 0.002680965147453083,
+          "frac_tier2": 1.0
+        },
+        {
+          "q": 50,
+          "f1": 0.6631814787154593,
+          "fpr": 0.01635282457879088,
+          "fpr_outside_spans": 0.002680965147453083,
+          "frac_tier2": 0.8840277777777777
+        },
+        {
+          "q": 70,
+          "f1": 0.6139389193422083,
+          "fpr": 0.011397423191278493,
+          "fpr_outside_spans": 0.0006702412868632708,
+          "frac_tier2": 0.7309027777777778
+        },
+        {
+          "q": 80,
+          "f1": 0.5780998389694041,
+          "fpr": 0.010406342913776016,
+          "fpr_outside_spans": 0.0,
+          "frac_tier2": 0.5847222222222223
+        },
+        {
+          "q": 90,
+          "f1": 0.5004269854824935,
+          "fpr": 0.007928642220019821,
+          "fpr_outside_spans": 0.0,
+          "frac_tier2": 0.2677083333333333
+        },
+        {
+          "q": 95,
+          "f1": 0.4105839416058395,
+          "fpr": 0.0044598612487611496,
+          "fpr_outside_spans": 0.0,
+          "frac_tier2": 0.16875
+        },
+        {
+          "q": 99,
+          "f1": 0.3342939481268012,
+          "fpr": 0.002477700693756194,
+          "fpr_outside_spans": 0.0,
+          "frac_tier2": 0.09131944444444444
+        }
+      ]
+    },
+    "refined_t2_single": {
+      "precision": 0.9285714285714286,
+      "recall": 0.5278422273781903,
+      "f1": 0.6730769230769231,
+      "fpr": 0.01734390485629336,
+      "tp": 455,
+      "fp": 35,
+      "fn": 407,
+      "tn": 1983,
+      "fpr_inside_spans": 0.058935361216730035,
+      "fpr_outside_spans": 0.002680965147453083,
+      "n_normal_inside_spans": 526,
+      "n_normal_outside_spans": 1492,
+      "frac_inspan_normal_with_malicious_support": 0.42015209125475284,
+      "frac_normal_with_malicious_support": 0.11496531219028741,
+      "fpr_clean_support": 0.002799552071668533,
+      "fpr_malicious_support": 0.12931034482758622,
+      "fpr_maintenance": 0.02127659574468085,
+      "fpr_outside_maintenance": 0.017250126839167934,
+      "n_normal_maintenance": 47,
+      "recall_stage1": 0.9009009009009009,
+      "n_stage1": 111,
+      "recall_stage2": 0.37373737373737376,
+      "n_stage2": 396,
+      "recall_stage3": 0.7112970711297071,
+      "n_stage3": 239,
+      "recall_stage4": 0.31896551724137934,
+      "n_stage4": 116,
+      "stage_macro_f1": 0.5256830300882773,
+      "frac_tier2": 1.0,
+      "campaign_detection_rate": 1.0,
+      "campaign_early_rate": 1.0,
+      "campaign_mean_delay_min": 1.9307171336464914,
+      "n_campaigns_without_A": 3,
+      "recall_campaigns_without_A": 0.6524822695035462,
+      "detection_campaigns_without_A": 1.0,
+      "counts": [
+        455.0,
+        35.0,
+        407.0,
+        1983.0
+      ],
+      "campaign_rows": [
+        {
+          "cid": 100,
+          "detected": true,
+          "delay_min": 1.169972113193944,
+          "has_C": true,
+          "early": true,
+          "stealth": 0.07824313882524951,
+          "spoof": false
+        },
+        {
+          "cid": 101,
+          "detected": true,
+          "delay_min": 6.237329765530498,
+          "has_C": true,
+          "early": true,
+          "stealth": 0.2433757582060564,
+          "spoof": true
+        },
+        {
+          "cid": 102,
+          "detected": true,
+          "delay_min": 0.503295131069414,
+          "has_C": true,
+          "early": true,
+          "stealth": 0.05495566094798317,
+          "spoof": false
+        },
+        {
+          "cid": 103,
+          "detected": true,
+          "delay_min": 0.6255419198491533,
+          "has_C": true,
+          "early": true,
+          "stealth": 0.2177146345584251,
+          "spoof": false
+        },
+        {
+          "cid": 104,
+          "detected": true,
+          "delay_min": 0.8845424371742411,
+          "has_C": true,
+          "early": true,
+          "stealth": 0.1428399293193302,
+          "spoof": false
+        },
+        {
+          "cid": 105,
+          "detected": true,
+          "delay_min": 4.637524605421155,
+          "has_C": false,
+          "early": null,
+          "stealth": 1.0809233256424249,
+          "spoof": false
+        },
+        {
+          "cid": 106,
+          "detected": true,
+          "delay_min": 0.9626583752358177,
+          "has_C": true,
+          "early": true,
+          "stealth": 0.15044141999732114,
+          "spoof": true
+        },
+        {
+          "cid": 107,
+          "detected": true,
+          "delay_min": 0.4248727216977083,
+          "has_C": false,
+          "early": null,
+          "stealth": 0.28127110105146585,
+          "spoof": false
+        }
+      ]
+    },
+    "abl_cascade_only": {
+      "precision": 0.9193548387096774,
+      "recall": 0.3306264501160093,
+      "f1": 0.48634812286689416,
+      "fpr": 0.012388503468780971,
+      "tp": 285,
+      "fp": 25,
+      "fn": 577,
+      "tn": 1993,
+      "fpr_inside_spans": 0.030418250950570342,
+      "fpr_outside_spans": 0.006032171581769437,
+      "n_normal_inside_spans": 526,
+      "n_normal_outside_spans": 1492,
+      "frac_inspan_normal_with_malicious_support": 0.42015209125475284,
+      "frac_normal_with_malicious_support": 0.11496531219028741,
+      "fpr_clean_support": 0.005599104143337066,
+      "fpr_malicious_support": 0.06465517241379311,
+      "fpr_maintenance": 0.02127659574468085,
+      "fpr_outside_maintenance": 0.0121765601217656,
+      "n_normal_maintenance": 47,
+      "recall_stage1": 0.7297297297297297,
+      "n_stage1": 111,
+      "recall_stage2": 0.010101010101010102,
+      "n_stage2": 396,
+      "recall_stage3": 0.6150627615062761,
+      "n_stage3": 239,
+      "recall_stage4": 0.45689655172413796,
+      "n_stage4": 116,
+      "stage_macro_f1": 0.4533586133869534,
+      "frac_tier2": 0.5381944444444444,
+      "campaign_detection_rate": 0.875,
+      "campaign_early_rate": 0.8333333333333334,
+      "campaign_mean_delay_min": 23.829744637678683,
+      "n_campaigns_without_A": 3,
+      "recall_campaigns_without_A": 0.2198581560283688,
+      "detection_campaigns_without_A": 0.6666666666666666,
+      "counts": [
+        285.0,
+        25.0,
+        577.0,
+        1993.0
+      ],
+      "campaign_rows": [
+        {
+          "cid": 100,
+          "detected": true,
+          "delay_min": 2.169972113193944,
+          "has_C": true,
+          "early": true,
+          "stealth": 0.07824313882524951,
+          "spoof": false
+        },
+        {
+          "cid": 101,
+          "detected": true,
+          "delay_min": 115.2373297655305,
+          "has_C": true,
+          "early": false,
+          "stealth": 0.2433757582060564,
+          "spoof": true
+        },
+        {
+          "cid": 102,
+          "detected": true,
+          "delay_min": 1.503295131069414,
+          "has_C": true,
+          "early": true,
+          "stealth": 0.05495566094798317,
+          "spoof": false
+        },
+        {
+          "cid": 103,
+          "detected": true,
+          "delay_min": 42.625541919849155,
+          "has_C": true,
+          "early": true,
+          "stealth": 0.2177146345584251,
+          "spoof": false
+        },
+        {
+          "cid": 104,
+          "detected": true,
+          "delay_min": 0.8845424371742411,
+          "has_C": true,
+          "early": true,
+          "stealth": 0.1428399293193302,
+          "spoof": false
+        },
+        {
+          "cid": 105,
+          "detected": false,
+          "delay_min": null,
+          "has_C": false,
+          "early": null,
+          "stealth": 1.0809233256424249,
+          "spoof": false
+        },
+        {
+          "cid": 106,
+          "detected": true,
+          "delay_min": 0.9626583752358177,
+          "has_C": true,
+          "early": true,
+          "stealth": 0.15044141999732114,
+          "spoof": true
+        },
+        {
+          "cid": 107,
+          "detected": true,
+          "delay_min": 3.4248727216977084,
+          "has_C": false,
+          "early": null,
+          "stealth": 0.28127110105146585,
+          "spoof": false
+        }
+      ]
+    },
+    "abl_features_only": {
+      "precision": 0.948220064724919,
+      "recall": 0.339907192575406,
+      "f1": 0.5004269854824935,
+      "fpr": 0.007928642220019821,
+      "tp": 293,
+      "fp": 16,
+      "fn": 569,
+      "tn": 2002,
+      "fpr_inside_spans": 0.030418250950570342,
+      "fpr_outside_spans": 0.0,
+      "n_normal_inside_spans": 526,
+      "n_normal_outside_spans": 1492,
+      "frac_inspan_normal_with_malicious_support": 0.42015209125475284,
+      "frac_normal_with_malicious_support": 0.11496531219028741,
+      "fpr_clean_support": 0.0005599104143337066,
+      "fpr_malicious_support": 0.06465517241379311,
+      "fpr_maintenance": 0.02127659574468085,
+      "fpr_outside_maintenance": 0.0076103500761035,
+      "n_normal_maintenance": 47,
+      "recall_stage1": 0.9009009009009009,
+      "n_stage1": 111,
+      "recall_stage2": 0.017676767676767676,
+      "n_stage2": 396,
+      "recall_stage3": 0.694560669456067,
+      "n_stage3": 239,
+      "recall_stage4": 0.1724137931034483,
+      "n_stage4": 116,
+      "stage_macro_f1": 0.4309997712581656,
+      "frac_tier2": 0.2677083333333333,
+      "campaign_detection_rate": 1.0,
+      "campaign_early_rate": 1.0,
+      "campaign_mean_delay_min": 6.430717133646492,
+      "n_campaigns_without_A": 3,
+      "recall_campaigns_without_A": 0.19148936170212766,
+      "detection_campaigns_without_A": 1.0,
+      "counts": [
+        293.0,
+        16.0,
+        569.0,
+        2002.0
+      ],
+      "campaign_rows": [
+        {
+          "cid": 100,
+          "detected": true,
+          "delay_min": 1.169972113193944,
+          "has_C": true,
+          "early": true,
+          "stealth": 0.07824313882524951,
+          "spoof": false
+        },
+        {
+          "cid": 101,
+          "detected": true,
+          "delay_min": 14.237329765530497,
+          "has_C": true,
+          "early": true,
+          "stealth": 0.2433757582060564,
+          "spoof": true
+        },
+        {
+          "cid": 102,
+          "detected": true,
+          "delay_min": 0.503295131069414,
+          "has_C": true,
+          "early": true,
+          "stealth": 0.05495566094798317,
+          "spoof": false
+        },
+        {
+          "cid": 103,
+          "detected": true,
+          "delay_min": 0.6255419198491533,
+          "has_C": true,
+          "early": true,
+          "stealth": 0.2177146345584251,
+          "spoof": false
+        },
+        {
+          "cid": 104,
+          "detected": true,
+          "delay_min": 0.8845424371742411,
+          "has_C": true,
+          "early": true,
+          "stealth": 0.1428399293193302,
+          "spoof": false
+        },
+        {
+          "cid": 105,
+          "detected": true,
+          "delay_min": 32.637524605421156,
+          "has_C": false,
+          "early": null,
+          "stealth": 1.0809233256424249,
+          "spoof": false
+        },
+        {
+          "cid": 106,
+          "detected": true,
+          "delay_min": 0.9626583752358177,
+          "has_C": true,
+          "early": true,
+          "stealth": 0.15044141999732114,
+          "spoof": true
+        },
+        {
+          "cid": 107,
+          "detected": true,
+          "delay_min": 0.4248727216977083,
+          "has_C": false,
+          "early": null,
+          "stealth": 0.28127110105146585,
+          "spoof": false
+        }
+      ]
+    },
+    "abl_original_rank": {
+      "precision": 0.925,
+      "recall": 0.3433874709976798,
+      "f1": 0.5008460236886633,
+      "fpr": 0.011892963330029732,
+      "tp": 296,
+      "fp": 24,
+      "fn": 566,
+      "tn": 1994,
+      "fpr_inside_spans": 0.03612167300380228,
+      "fpr_outside_spans": 0.003351206434316354,
+      "n_normal_inside_spans": 526,
+      "n_normal_outside_spans": 1492,
+      "frac_inspan_normal_with_malicious_support": 0.42015209125475284,
+      "frac_normal_with_malicious_support": 0.11496531219028741,
+      "fpr_clean_support": 0.002799552071668533,
+      "fpr_malicious_support": 0.08189655172413793,
+      "fpr_maintenance": 0.0,
+      "fpr_outside_maintenance": 0.0121765601217656,
+      "n_normal_maintenance": 47,
+      "recall_stage1": 0.7657657657657657,
+      "n_stage1": 111,
+      "recall_stage2": 0.017676767676767676,
+      "n_stage2": 396,
+      "recall_stage3": 0.6317991631799164,
+      "n_stage3": 239,
+      "recall_stage4": 0.45689655172413796,
+      "n_stage4": 116,
+      "stage_macro_f1": 0.46864947589540107,
+      "frac_tier2": 0.5458333333333333,
+      "campaign_detection_rate": 0.875,
+      "campaign_early_rate": 0.8333333333333334,
+      "campaign_mean_delay_min": 23.115458923392968,
+      "n_campaigns_without_A": 3,
+      "recall_campaigns_without_A": 0.2553191489361702,
+      "detection_campaigns_without_A": 0.6666666666666666,
+      "counts": [
+        296.0,
+        24.0,
+        566.0,
+        1994.0
+      ],
+      "campaign_rows": [
+        {
+          "cid": 100,
+          "detected": true,
+          "delay_min": 2.169972113193944,
+          "has_C": true,
+          "early": true,
+          "stealth": 0.07824313882524951,
+          "spoof": false
+        },
+        {
+          "cid": 101,
+          "detected": true,
+          "delay_min": 112.2373297655305,
+          "has_C": true,
+          "early": false,
+          "stealth": 0.2433757582060564,
+          "spoof": true
+        },
+        {
+          "cid": 102,
+          "detected": true,
+          "delay_min": 1.503295131069414,
+          "has_C": true,
+          "early": true,
+          "stealth": 0.05495566094798317,
+          "spoof": false
+        },
+        {
+          "cid": 103,
+          "detected": true,
+          "delay_min": 42.625541919849155,
+          "has_C": true,
+          "early": true,
+          "stealth": 0.2177146345584251,
+          "spoof": false
+        },
+        {
+          "cid": 104,
+          "detected": true,
+          "delay_min": 0.8845424371742411,
+          "has_C": true,
+          "early": true,
+          "stealth": 0.1428399293193302,
+          "spoof": false
+        },
+        {
+          "cid": 105,
+          "detected": false,
+          "delay_min": null,
+          "has_C": false,
+          "early": null,
+          "stealth": 1.0809233256424249,
+          "spoof": false
+        },
+        {
+          "cid": 106,
+          "detected": true,
+          "delay_min": 0.9626583752358177,
+          "has_C": true,
+          "early": true,
+          "stealth": 0.15044141999732114,
+          "spoof": true
+        },
+        {
+          "cid": 107,
+          "detected": true,
+          "delay_min": 1.4248727216977082,
+          "has_C": false,
+          "early": null,
+          "stealth": 0.28127110105146585,
+          "spoof": false
+        }
+      ]
+    },
+    "refined_all": {
+      "precision": 0.9513513513513514,
+      "recall": 0.6125290023201856,
+      "f1": 0.7452364149611855,
+      "fpr": 0.013379583746283449,
+      "tp": 528,
+      "fp": 27,
+      "fn": 334,
+      "tn": 1991,
+      "fpr_inside_spans": 0.030418250950570342,
+      "fpr_outside_spans": 0.007372654155495978,
+      "n_normal_inside_spans": 526,
+      "n_normal_outside_spans": 1492,
+      "frac_inspan_normal_with_malicious_support": 0.005703422053231939,
+      "frac_normal_with_malicious_support": 0.0014866204162537165,
+      "fpr_clean_support": 0.01240694789081886,
+      "fpr_malicious_support": 0.6666666666666666,
+      "fpr_maintenance": 0.0,
+      "fpr_outside_maintenance": 0.0136986301369863,
+      "n_normal_maintenance": 47,
+      "recall_stage1": 0.9369369369369369,
+      "n_stage1": 111,
+      "recall_stage2": 0.494949494949495,
+      "n_stage2": 396,
+      "recall_stage3": 0.7280334728033473,
+      "n_stage3": 239,
+      "recall_stage4": 0.46551724137931033,
+      "n_stage4": 116,
+      "stage_macro_f1": 0.70848610391817,
+      "frac_tier2": 0.7993055555555556,
+      "campaign_detection_rate": 1.0,
+      "campaign_early_rate": 1.0,
+      "campaign_mean_delay_min": 1.0557171336464914,
+      "n_campaigns_without_A": 3,
+      "recall_campaigns_without_A": 0.7198581560283688,
+      "detection_campaigns_without_A": 1.0,
+      "counts": [
+        528.0,
+        27.0,
+        334.0,
+        1991.0
+      ],
+      "campaign_rows": [
+        {
+          "cid": 100,
+          "detected": true,
+          "delay_min": 0.1699721131939441,
+          "has_C": true,
+          "early": true,
+          "stealth": 0.07824313882524951,
+          "spoof": false
+        },
+        {
+          "cid": 101,
+          "detected": true,
+          "delay_min": 4.237329765530498,
+          "has_C": true,
+          "early": true,
+          "stealth": 0.2433757582060564,
+          "spoof": true
+        },
+        {
+          "cid": 102,
+          "detected": true,
+          "delay_min": 0.503295131069414,
+          "has_C": true,
+          "early": true,
+          "stealth": 0.05495566094798317,
+          "spoof": false
+        },
+        {
+          "cid": 103,
+          "detected": true,
+          "delay_min": 0.6255419198491533,
+          "has_C": true,
+          "early": true,
+          "stealth": 0.2177146345584251,
+          "spoof": false
+        },
+        {
+          "cid": 104,
+          "detected": true,
+          "delay_min": 0.8845424371742411,
+          "has_C": true,
+          "early": true,
+          "stealth": 0.1428399293193302,
+          "spoof": false
+        },
+        {
+          "cid": 105,
+          "detected": true,
+          "delay_min": 0.6375246054211554,
+          "has_C": false,
+          "early": null,
+          "stealth": 1.0809233256424249,
+          "spoof": false
+        },
+        {
+          "cid": 106,
+          "detected": true,
+          "delay_min": 0.9626583752358177,
+          "has_C": true,
+          "early": true,
+          "stealth": 0.15044141999732114,
+          "spoof": true
+        },
+        {
+          "cid": 107,
+          "detected": true,
+          "delay_min": 0.4248727216977083,
+          "has_C": false,
+          "early": null,
+          "stealth": 0.28127110105146585,
+          "spoof": false
+        }
+      ],
+      "gate_sweep": [
+        {
+          "q": 0,
+          "f1": 0.7328571428571428,
+          "fpr": 0.012388503468780971,
+          "fpr_outside_spans": 0.007372654155495978,
+          "frac_tier2": 1.0
+        },
+        {
+          "q": 50,
+          "f1": 0.7098181818181818,
+          "fpr": 0.012388503468780971,
+          "fpr_outside_spans": 0.007372654155495978,
+          "frac_tier2": 0.8725694444444444
+        },
+        {
+          "q": 70,
+          "f1": 0.6636500754147814,
+          "fpr": 0.011892963330029732,
+          "fpr_outside_spans": 0.006702412868632708,
+          "frac_tier2": 0.7920138888888889
+        },
+        {
+          "q": 80,
+          "f1": 0.6289697908597986,
+          "fpr": 0.011397423191278493,
+          "fpr_outside_spans": 0.006702412868632708,
+          "frac_tier2": 0.64375
+        },
+        {
+          "q": 90,
+          "f1": 0.5383333333333333,
+          "fpr": 0.007433102081268583,
+          "fpr_outside_spans": 0.003351206434316354,
+          "frac_tier2": 0.3472222222222222
+        },
+        {
+          "q": 95,
+          "f1": 0.48305821025195483,
+          "fpr": 0.005450941526263627,
+          "fpr_outside_spans": 0.002680965147453083,
+          "frac_tier2": 0.175
+        },
+        {
+          "q": 99,
+          "f1": 0.3106796116504854,
+          "fpr": 0.003964321110009911,
+          "fpr_outside_spans": 0.0013404825737265416,
+          "frac_tier2": 0.07465277777777778
+        }
+      ]
+    },
+    "refined_all_single": {
+      "precision": 0.9535315985130112,
+      "recall": 0.5951276102088167,
+      "f1": 0.7328571428571428,
+      "fpr": 0.012388503468780971,
+      "tp": 513,
+      "fp": 25,
+      "fn": 349,
+      "tn": 1993,
+      "fpr_inside_spans": 0.026615969581749048,
+      "fpr_outside_spans": 0.007372654155495978,
+      "n_normal_inside_spans": 526,
+      "n_normal_outside_spans": 1492,
+      "frac_inspan_normal_with_malicious_support": 0.005703422053231939,
+      "frac_normal_with_malicious_support": 0.0014866204162537165,
+      "fpr_clean_support": 0.01141439205955335,
+      "fpr_malicious_support": 0.6666666666666666,
+      "fpr_maintenance": 0.0,
+      "fpr_outside_maintenance": 0.012683916793505834,
+      "n_normal_maintenance": 47,
+      "recall_stage1": 0.9099099099099099,
+      "n_stage1": 111,
+      "recall_stage2": 0.47474747474747475,
+      "n_stage2": 396,
+      "recall_stage3": 0.7112970711297071,
+      "n_stage3": 239,
+      "recall_stage4": 0.46551724137931033,
+      "n_stage4": 116,
+      "stage_macro_f1": 0.7049645221090086,
+      "frac_tier2": 1.0,
+      "campaign_detection_rate": 1.0,
+      "campaign_early_rate": 1.0,
+      "campaign_mean_delay_min": 0.6807171336464914,
+      "n_campaigns_without_A": 3,
+      "recall_campaigns_without_A": 0.6914893617021277,
+      "detection_campaigns_without_A": 1.0,
+      "counts": [
+        513.0,
+        25.0,
+        349.0,
+        1993.0
+      ],
+      "campaign_rows": [
+        {
+          "cid": 100,
+          "detected": true,
+          "delay_min": 0.1699721131939441,
+          "has_C": true,
+          "early": true,
+          "stealth": 0.07824313882524951,
+          "spoof": false
+        },
+        {
+          "cid": 101,
+          "detected": true,
+          "delay_min": 1.2373297655304971,
+          "has_C": true,
+          "early": true,
+          "stealth": 0.2433757582060564,
+          "spoof": true
+        },
+        {
+          "cid": 102,
+          "detected": true,
+          "delay_min": 0.503295131069414,
+          "has_C": true,
+          "early": true,
+          "stealth": 0.05495566094798317,
+          "spoof": false
+        },
+        {
+          "cid": 103,
+          "detected": true,
+          "delay_min": 0.6255419198491533,
+          "has_C": true,
+          "early": true,
+          "stealth": 0.2177146345584251,
+          "spoof": false
+        },
+        {
+          "cid": 104,
+          "detected": true,
+          "delay_min": 0.8845424371742411,
+          "has_C": true,
+          "early": true,
+          "stealth": 0.1428399293193302,
+          "spoof": false
+        },
+        {
+          "cid": 105,
+          "detected": true,
+          "delay_min": 0.6375246054211554,
+          "has_C": false,
+          "early": null,
+          "stealth": 1.0809233256424249,
+          "spoof": false
+        },
+        {
+          "cid": 106,
+          "detected": true,
+          "delay_min": 0.9626583752358177,
+          "has_C": true,
+          "early": true,
+          "stealth": 0.15044141999732114,
+          "spoof": true
+        },
+        {
+          "cid": 107,
+          "detected": true,
+          "delay_min": 0.4248727216977083,
+          "has_C": false,
+          "early": null,
+          "stealth": 0.28127110105146585,
+          "spoof": false
+        }
+      ]
+    }
+  },
+  "campaigns": [
+    {
+      "cid": 100,
+      "split": "test",
+      "stealth": 0.07824313882524951,
+      "spoof": false,
+      "stages": [
+        [
+          1,
+          259969.80167320836,
+          261720.76869849802
+        ],
+        [
+          2,
+          263542.1640456018,
+          268241.4514036086
+        ],
+        [
+          3,
+          270391.2828315778,
+          272052.6584224365
+        ]
+      ],
+      "c_kind": "chlor_ramp",
+      "c_target": 2,
+      "d_kind": "flood",
+      "d_target": 3,
+      "chlor_slope": 0.08621922301599902,
+      "flood_rate": 7.778852731373343,
+      "scan_lo": 31,
+      "scan_hi": 247,
+      "write_period": 62.40559568947124,
+      "a1_dur": 0.0,
+      "chlor_target": 4.606154594509985,
+      "valve_target": 97.97767800394126,
+      "lvl_sp": [
+        0.7950168518500086,
+        4.941740623595745
+      ]
+    },
+    {
+      "cid": 101,
+      "split": "test",
+      "stealth": 0.2433757582060564,
+      "spoof": true,
+      "stages": [
+        [
+          2,
+          286905.76021406817,
+          291399.483874306
+        ],
+        [
+          3,
+          293362.98626369,
+          294162.5210547514
+        ],
+        [
+          4,
+          295247.79936640547,
+          296935.4139314948
+        ]
+      ],
+      "c_kind": "level_sp_fc16",
+      "c_target": 1,
+      "d_kind": "flood",
+      "d_target": 1,
+      "chlor_slope": 0.0980016001304867,
+      "flood_rate": 4.225722367217024,
+      "scan_lo": 31,
+      "scan_hi": 247,
+      "write_period": 66.13027174299658,
+      "a1_dur": 0.0,
+      "chlor_target": 4.437214183361554,
+      "valve_target": 97.0888106171096,
+      "lvl_sp": [
+        0.7498261994017693,
+        4.93225765830556
+      ]
+    },
+    {
+      "cid": 102,
+      "split": "test",
+      "stealth": 0.05495566094798317,
+      "spoof": false,
+      "stages": [
+        [
+          1,
+          306089.80229213584,
+          307887.2314303238
+        ],
+        [
+          3,
+          308234.2293701624,
+          310300.0041724479
+        ],
+        [
+          4,
+          312916.3421190557,
+          314615.86983961676
+        ]
+      ],
+      "c_kind": "valve_ramp",
+      "c_target": 3,
+      "d_kind": "listen_only",
+      "d_target": 2,
+      "chlor_slope": 0.06988499315711276,
+      "flood_rate": 2.2245944830172535,
+      "scan_lo": 31,
+      "scan_hi": 247,
+      "write_period": 101.41451170256468,
+      "a1_dur": 0.0,
+      "chlor_target": 5.23832298686523,
+      "valve_target": 89.48206117254149,
+      "lvl_sp": [
+        0.6490278488944674,
+        4.883483393949182
+      ]
+    },
+    {
+      "cid": 103,
+      "split": "test",
+      "stealth": 0.2177146345584251,
+      "spoof": false,
+      "stages": [
+        [
+          2,
+          334102.46748480905,
+          338271.6897892061
+        ],
+        [
+          3,
+          339108.9223796348,
+          342183.6505283465
+        ]
+      ],
+      "c_kind": "chlor_ramp",
+      "c_target": 2,
+      "d_kind": "flood",
+      "d_target": 1,
+      "chlor_slope": 0.19264635675662034,
+      "flood_rate": 2.6346323771172173,
+      "scan_lo": 31,
+      "scan_hi": 247,
+      "write_period": 110.2841632810393,
+      "a1_dur": 0.0,
+      "chlor_target": 3.8770895138106813,
+      "valve_target": 97.85535518122853,
+      "lvl_sp": [
+        0.4895771982249948,
+        4.9109190919523735
+      ]
+    },
+    {
+      "cid": 104,
+      "split": "test",
+      "stealth": 0.1428399293193302,
+      "spoof": false,
+      "stages": [
+        [
+          1,
+          354966.92745376955,
+          355974.0002825795
+        ],
+        [
+          3,
+          358658.6794133245,
+          362088.5449935034
+        ],
+        [
+          4,
+          364098.8271407272,
+          365556.0144073042
+        ]
+      ],
+      "c_kind": "level_sp_fc16",
+      "c_target": 1,
+      "d_kind": "flood",
+      "d_target": 3,
+      "chlor_slope": 0.08759152715084839,
+      "flood_rate": 3.535958085270421,
+      "scan_lo": 31,
+      "scan_hi": 247,
+      "write_period": 63.950259418695154,
+      "a1_dur": 0.0,
+      "chlor_target": 4.876494971174897,
+      "valve_target": 90.33344212257445,
+      "lvl_sp": [
+        0.6821061056478502,
+        4.891565622303621
+      ]
+    },
+    {
+      "cid": 105,
+      "split": "test",
+      "stealth": 1.0809233256424249,
+      "spoof": false,
+      "stages": [
+        [
+          2,
+          375381.74852367473,
+          377296.97090303816
+        ],
+        [
+          4,
+          379985.8573407653,
+          380662.001164
+        ]
+      ],
+      "c_kind": "pump_force",
+      "c_target": 1,
+      "d_kind": "listen_only",
+      "d_target": 2,
+      "chlor_slope": 0.055472890054713196,
+      "flood_rate": 4.285472171961871,
+      "scan_lo": 31,
+      "scan_hi": 247,
+      "write_period": 78.84959446827344,
+      "a1_dur": 0.0,
+      "chlor_target": 5.05427158303633,
+      "valve_target": 96.7411251523166,
+      "lvl_sp": [
+        0.4013042346410556,
+        4.8627231330734455
+      ]
+    },
+    {
+      "cid": 106,
+      "split": "test",
+      "stealth": 0.15044141999732114,
+      "spoof": true,
+      "stages": [
+        [
+          1,
+          393722.24049748585,
+          394131.6437402666
+        ],
+        [
+          2,
+          396725.70765910414,
+          401684.6543233519
+        ],
+        [
+          3,
+          403745.5567891906,
+          407040.91861593013
+        ]
+      ],
+      "c_kind": "pump_force",
+      "c_target": 1,
+      "d_kind": "flood",
+      "d_target": 1,
+      "chlor_slope": 0.16358707126081717,
+      "flood_rate": 6.552144649881647,
+      "scan_lo": 31,
+      "scan_hi": 247,
+      "write_period": 91.36750609984601,
+      "a1_dur": 0.0,
+      "chlor_target": 5.518081794725633,
+      "valve_target": 96.11416147173489,
+      "lvl_sp": [
+        0.4996610522120909,
+        4.856704109102438
+      ]
+    },
+    {
+      "cid": 107,
+      "split": "test",
+      "stealth": 0.28127110105146585,
+      "spoof": false,
+      "stages": [
+        [
+          1,
+          412594.50763669814,
+          414177.9785619689
+        ],
+        [
+          2,
+          416772.0966028111,
+          420326.8229560076
+        ],
+        [
+          4,
+          421681.98177877086,
+          423120.34955367085
+        ]
+      ],
+      "c_kind": "chlor_ramp",
+      "c_target": 2,
+      "d_kind": "listen_only",
+      "d_target": 3,
+      "chlor_slope": 0.18356659824250976,
+      "flood_rate": 5.134315265007836,
+      "scan_lo": 31,
+      "scan_hi": 247,
+      "write_period": 60.46926580562449,
+      "a1_dur": 0.0,
+      "chlor_target": 5.955043032635437,
+      "valve_target": 93.65616321122351,
+      "lvl_sp": [
+        0.5749317698408376,
+        4.8595255481036626
+      ]
+    }
+  ]
+}

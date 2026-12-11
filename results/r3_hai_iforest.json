@@ -1,0 +1,59 @@
+{
+  "note": "REAL data (HAI 23.05). Isolation Forest baseline with the E8 settings (no tuning). test1 = development data; test2 = FINAL held-out data. Threshold = 99th percentile of validation (last 10 % of train1).",
+  "seed": 0,
+  "test2_rows": 230400,
+  "results": {
+    "iforest": {
+      "test1": {
+        "auroc": 0.7877067905564633,
+        "auprc": 0.2141808404517781,
+        "precision": 0.3702290076335878,
+        "recall": 0.032539416303253944,
+        "f1": 0.059821153253160654,
+        "fpr": 0.0032340892608635997,
+        "tp": 97,
+        "fp": 165,
+        "fn": 2884,
+        "tn": 50854,
+        "best_f1_oracle": 0.2984472049689441,
+        "event_recall": 0.14285714285714285,
+        "events_detected": 2,
+        "n_events": 14,
+        "event_mean_delay_s": 86.0,
+        "alarm_segments": 10,
+        "true_alarm_segments": 5,
+        "segment_precision": 0.5,
+        "event_f1": 0.22222222222222224,
+        "false_segments_per_hour": 0.3528097375487564,
+        "event_recall_chance_mean": 0.041428571428571426,
+        "event_recall_chance_p95": 0.14285714285714285,
+        "thr": 0.5532168241983374
+      },
+      "test2": {
+        "auroc": 0.6438470461215512,
+        "auprc": 0.13235254151037956,
+        "precision": 0.1868890166762507,
+        "recall": 0.2320599785790789,
+        "f1": 0.2070393374741201,
+        "fpr": 0.03821673265854944,
+        "tp": 1950,
+        "fp": 8484,
+        "fn": 6453,
+        "tn": 213513,
+        "best_f1_oracle": 0.21908991439788889,
+        "event_recall": 0.3684210526315789,
+        "events_detected": 14,
+        "n_events": 38,
+        "event_mean_delay_s": 38.07142857142857,
+        "alarm_segments": 177,
+        "true_alarm_segments": 22,
+        "segment_precision": 0.12429378531073447,
+        "event_f1": 0.18587809293904647,
+        "false_segments_per_hour": 2.5135474803713564,
+        "event_recall_chance_mean": 0.1889473684210526,
+        "event_recall_chance_p95": 0.2894736842105263,
+        "thr": 0.5532168241983374
+      }
+    }
+  }
+}

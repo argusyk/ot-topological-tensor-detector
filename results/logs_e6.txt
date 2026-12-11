@@ -1,0 +1,46 @@
+14:30:15   A2 seed 0 budget 0.00: two-tier recall 0.508 LR recall 0.460 |da|med 0.0000 |dL|med 0.0000
+14:30:15   A2 seed 0 budget 0.01: two-tier recall 0.532 LR recall 0.479 |da|med 0.0571 |dL|med 0.0024
+14:30:15   A2 seed 0 budget 0.05: two-tier recall 0.556 LR recall 0.558 |da|med 0.2042 |dL|med 0.0092
+14:30:15   A2 seed 0 budget 0.10: two-tier recall 0.572 LR recall 0.542 |da|med 0.3652 |dL|med 0.0140
+14:30:15   A2 seed 0 budget 0.20: two-tier recall 0.586 LR recall 0.473 |da|med 0.6143 |dL|med 0.0228
+14:30:49   A1 seed 0 without_a1 none   recallC=0.101 C10=0.170 FPR=0.032 wInj=None wC=24.6
+14:31:04   A1 seed 0 without_a1 rate   recallC=0.101 C10=0.170 FPR=0.032 wInj=None wC=24.6
+14:31:17   A1 seed 0 without_a1 floor  recallC=0.092 C10=0.167 FPR=0.035 wInj=None wC=30.0
+14:31:31   A1 seed 0 without_a1 dual   recallC=0.187 C10=0.403 FPR=0.124 wInj=None wC=24.6
+14:31:44   A1 seed 0 without_a1 all    recallC=0.187 C10=0.403 FPR=0.125 wInj=None wC=30.0
+14:32:15   A1 seed 0 with_a1    none   recallC=0.263 C10=0.303 FPR=0.033 wInj=24.57135772705078 wC=24.4
+14:32:30   A1 seed 0 with_a1    rate   recallC=0.263 C10=0.303 FPR=0.033 wInj=24.57135772705078 wC=24.4
+14:32:43   A1 seed 0 with_a1    floor  recallC=0.205 C10=0.270 FPR=0.036 wInj=30.0 wC=30.0
+14:32:53   A1 seed 0 with_a1    dual   recallC=0.190 C10=0.407 FPR=0.130 wInj=24.57135772705078 wC=24.4
+14:33:06   A1 seed 0 with_a1    all    recallC=0.193 C10=0.407 FPR=0.130 wInj=30.0 wC=30.0
+14:38:00   A2 seed 1 budget 0.00: two-tier recall 0.416 LR recall 0.460 |da|med 0.0000 |dL|med 0.0000
+14:38:00   A2 seed 1 budget 0.01: two-tier recall 0.446 LR recall 0.476 |da|med 0.0745 |dL|med 0.0015
+14:38:00   A2 seed 1 budget 0.05: two-tier recall 0.460 LR recall 0.518 |da|med 0.2711 |dL|med 0.0066
+14:38:00   A2 seed 1 budget 0.10: two-tier recall 0.450 LR recall 0.527 |da|med 0.4642 |dL|med 0.0110
+14:38:00   A2 seed 1 budget 0.20: two-tier recall 0.392 LR recall 0.531 |da|med 0.7617 |dL|med 0.0165
+14:38:32   A1 seed 1 without_a1 none   recallC=0.133 C10=0.190 FPR=0.050 wInj=None wC=31.7
+14:38:50   A1 seed 1 without_a1 rate   recallC=0.132 C10=0.190 FPR=0.045 wInj=None wC=33.1
+14:39:08   A1 seed 1 without_a1 floor  recallC=0.133 C10=0.190 FPR=0.051 wInj=None wC=31.8
+14:39:25   A1 seed 1 without_a1 dual   recallC=0.353 C10=0.531 FPR=0.146 wInj=None wC=31.7
+14:39:40   A1 seed 1 without_a1 all    recallC=0.353 C10=0.531 FPR=0.146 wInj=None wC=33.2
+14:40:12   A1 seed 1 with_a1    none   recallC=0.278 C10=0.312 FPR=0.048 wInj=32.57963562011719 wC=29.7
+14:40:25   A1 seed 1 with_a1    rate   recallC=0.247 C10=0.277 FPR=0.042 wInj=33.77389907836914 wC=29.8
+14:40:43   A1 seed 1 with_a1    floor  recallC=0.279 C10=0.317 FPR=0.049 wInj=33.29472732543945 wC=30.4
+14:41:02   A1 seed 1 with_a1    dual   recallC=0.421 C10=0.581 FPR=0.123 wInj=32.57963562011719 wC=29.7
+14:41:19   A1 seed 1 with_a1    all    recallC=0.423 C10=0.583 FPR=0.123 wInj=34.44382858276367 wC=30.5
+14:46:07   A2 seed 2 budget 0.00: two-tier recall 0.380 LR recall 0.316 |da|med 0.0000 |dL|med 0.0000
+14:46:07   A2 seed 2 budget 0.01: two-tier recall 0.389 LR recall 0.308 |da|med 0.0462 |dL|med 0.0014
+14:46:07   A2 seed 2 budget 0.05: two-tier recall 0.344 LR recall 0.220 |da|med 0.2032 |dL|med 0.0069
+14:46:07   A2 seed 2 budget 0.10: two-tier recall 0.318 LR recall 0.184 |da|med 0.3681 |dL|med 0.0104
+14:46:07   A2 seed 2 budget 0.20: two-tier recall 0.322 LR recall 0.159 |da|med 0.6171 |dL|med 0.0205
+14:46:31   A1 seed 2 without_a1 none   recallC=0.152 C10=0.197 FPR=0.070 wInj=None wC=77.1
+14:46:43   A1 seed 2 without_a1 rate   recallC=0.152 C10=0.197 FPR=0.070 wInj=None wC=77.1
+14:46:54   A1 seed 2 without_a1 floor  recallC=0.152 C10=0.197 FPR=0.070 wInj=None wC=77.1
+14:47:03   A1 seed 2 without_a1 dual   recallC=0.161 C10=0.207 FPR=0.121 wInj=None wC=77.1
+14:47:13   A1 seed 2 without_a1 all    recallC=0.161 C10=0.207 FPR=0.121 wInj=None wC=77.1
+14:47:36   A1 seed 2 with_a1    none   recallC=0.193 C10=0.217 FPR=0.072 wInj=77.15432739257812 wC=75.7
+14:47:45   A1 seed 2 with_a1    rate   recallC=0.191 C10=0.217 FPR=0.072 wInj=77.09526062011719 wC=75.7
+14:47:55   A1 seed 2 with_a1    floor  recallC=0.193 C10=0.217 FPR=0.072 wInj=77.15432739257812 wC=75.7
+14:48:06   A1 seed 2 with_a1    dual   recallC=0.202 C10=0.227 FPR=0.123 wInj=77.15432739257812 wC=75.7
+14:48:16   A1 seed 2 with_a1    all    recallC=0.201 C10=0.227 FPR=0.123 wInj=77.09526062011719 wC=75.7
+14:48:19 E6 done

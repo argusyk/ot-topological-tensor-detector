@@ -1,0 +1,45 @@
+19:12:14 HAI: train (280800, 66), test1 (54000, 66) (0.055 attack), test2 (230400, 66) (0.036 attack)
+19:14:42 PCA family done
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+19:16:06 e8_meta seed 0: test1 AUPRC 0.310 evF1 0.437 | test2 AUPRC 0.308 evF1 0.158
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+19:17:36 e8_meta seed 1: test1 AUPRC 0.306 evF1 0.426 | test2 AUPRC 0.309 evF1 0.149
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+19:19:07 e8_meta seed 2: test1 AUPRC 0.308 evF1 0.430 | test2 AUPRC 0.301 evF1 0.147
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+19:20:43 h4 seed 0: test1 AUPRC 0.298 evF1 0.278 | test2 AUPRC 0.300 evF1 0.131
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+19:22:05 h4 seed 1: test1 AUPRC 0.274 evF1 0.312 | test2 AUPRC 0.289 evF1 0.138
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+19:23:26 h4 seed 2: test1 AUPRC 0.292 evF1 0.278 | test2 AUPRC 0.297 evF1 0.136
+19:23:26 pca_plain                    test1: AUROC=0.867 AUPRC=0.628 FPR=0.1091 evRec=0.93 segP=0.13 evF1=0.231 FA/h=6.49
+19:23:26 pca_plain                    test2: AUROC=0.681 AUPRC=0.262 FPR=0.1624 evRec=0.53 segP=0.17 evF1=0.257 FA/h=1.35
+19:23:26 h2_pca_softwin_W1800         test1: AUROC=0.852 AUPRC=0.477 FPR=0.0048 evRec=0.79 segP=0.27 evF1=0.405 FA/h=2.26
+19:23:26 h2_pca_softwin_W1800         test2: AUROC=0.602 AUPRC=0.117 FPR=0.0028 evRec=0.34 segP=0.13 evF1=0.192 FA/h=1.48
+19:23:26 h3_pca_softwin_refined_o4    test1: AUROC=0.674 AUPRC=0.189 FPR=0.0064 evRec=1.00 segP=0.11 evF1=0.201 FA/h=12.35
+19:23:26 h3_pca_softwin_refined_o4    test2: AUROC=0.548 AUPRC=0.068 FPR=0.0165 evRec=0.71 segP=0.07 evF1=0.121 FA/h=12.63
+19:23:26 e8_gru_meta                  test1: AUROC=0.769 AUPRC=0.308 FPR=0.0072 evRec=1.00 segP=0.27 evF1=0.431 FA/h=3.67
+19:23:26 e8_gru_meta                  test2: AUROC=0.724 AUPRC=0.306 FPR=0.0109 evRec=0.54 segP=0.09 evF1=0.151 FA/h=4.21
+19:23:26 h1_gru_meta_top3             test1: AUROC=0.769 AUPRC=0.302 FPR=0.0073 evRec=1.00 segP=0.21 evF1=0.341 FA/h=5.27
+19:23:26 h1_gru_meta_top3             test2: AUROC=0.718 AUPRC=0.301 FPR=0.0113 evRec=0.61 segP=0.08 evF1=0.142 FA/h=5.97
+19:23:26 h4_gru_refined_o4            test1: AUROC=0.753 AUPRC=0.288 FPR=0.0071 evRec=1.00 segP=0.17 evF1=0.290 FA/h=7.20
+19:23:26 h4_gru_refined_o4            test2: AUROC=0.718 AUPRC=0.295 FPR=0.0099 evRec=0.69 segP=0.07 evF1=0.135 FA/h=7.36
+19:23:26 r3_hai_final done

@@ -1,0 +1,17 @@
+22:39:28 R4 seed 3: t4 = 102.50 h; outputs -> results\r4; frozen hashes OK
+22:43:13   [meta] calibration: R*=12 R_cc=1 thr=(0.2531645596027374, 4.51803207397461e-06) (224s)
+22:43:44   [meta] features done in 254s
+22:46:23   [meta] extended features (all ranks + polling) in 159s
+22:47:00   seed 3 original               F1=0.442 FPR=0.3346 FPRout=0.3225 recB=0.126 T2=0.50
+22:47:00   seed 3 original_single        F1=0.481 FPR=0.3822 FPRout=0.3683 recB=0.396 T2=1.00
+22:47:37   seed 3 refined_t2             F1=0.550 FPR=0.0849 FPRout=0.0742 recB=0.382 T2=0.77
+22:47:37   seed 3 refined_t2_single      F1=0.589 FPR=0.0597 FPRout=0.0470 recB=0.433 T2=1.00
+22:47:37   seed 3 abl_cascade_only       F1=0.475 FPR=0.3845 FPRout=0.3654 recB=0.365 T2=0.78
+22:47:37   seed 3 abl_features_only      F1=0.451 FPR=0.0420 FPRout=0.0389 recB=0.024 T2=0.50
+22:48:11   seed 3 abl_original_rank      F1=0.472 FPR=0.3682 FPRout=0.3538 recB=0.389 T2=0.79
+22:50:01   [t1ref] calibration: R*=12 R_cc=2 thr=(0.2531645596027374, 0.006632784008979797) (110s)
+22:50:10   [t1ref] features done in 118s
+22:51:17   [t1ref] extended features (all ranks + polling) in 67s
+22:51:46   seed 3 refined_all            F1=0.647 FPR=0.0112 FPRout=0.0029 recB=0.341 T2=0.79
+22:51:46   seed 3 refined_all_single     F1=0.647 FPR=0.0084 FPRout=0.0035 recB=0.362 T2=1.00
+22:51:46 guard: 0 refits {}

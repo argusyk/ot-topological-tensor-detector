@@ -1,0 +1,31 @@
+14:00:52   [meta] calibration: R*=12 R_cc=2 thr=(0.2531645596027374, 0.0014919936656951904) (18s)
+14:01:10   [meta] features done in 36s
+14:01:32   [fixed100] calibration: R*=12 R_cc=2 thr=(0.2531645596027374, 6.094574928283691e-06) (22s)
+14:02:21   [fixed100] features done in 72s
+14:02:49   [heuristic] calibration: R*=12 R_cc=2 thr=(0.2531645596027374, 9.931623935699463e-06) (27s)
+14:03:20   [heuristic] features done in 59s
+14:03:28   [meta_notemp] calibration: R*=12 R_cc=2 thr=(0.2531645596027374, 0.0014908671379089357) (7s)
+14:03:44   [meta_notemp] features done in 24s
+14:03:54   [meta_nosrc] calibration: R*=12 R_cc=2 thr=(0.2531645596027374, 0.001467786729335785) (10s)
+14:04:11   [meta_nosrc] features done in 26s
+14:05:48   seed 0 tier1_only_meta        P=0.735 R=0.214 F1=0.331 FPR=0.027 drift=0.062 camp=1.00 early=1.00 mF1=nan
+14:05:48   seed 0 two_tier_meta          P=0.982 R=0.508 F1=0.670 FPR=0.003 drift=0.007 camp=1.00 early=1.00 mF1=0.660
+14:05:48   seed 0 two_tier_meta_unsup    P=0.785 R=0.184 F1=0.299 FPR=0.018 drift=0.007 camp=0.88 early=0.80 mF1=nan
+14:05:48   seed 0 single_tier_meta       P=0.967 R=0.619 F1=0.755 FPR=0.008 drift=0.007 camp=1.00 early=1.00 mF1=0.739
+14:05:48   seed 0 o5_fixed_single        P=0.788 R=0.326 F1=0.462 FPR=0.031 drift=0.014 camp=1.00 early=1.00 mF1=0.503
+14:05:48   seed 0 iforest                P=0.596 R=0.041 F1=0.077 FPR=0.010 drift=0.083 camp=0.25 early=0.20 mF1=nan
+14:05:48   seed 0 lstm_ae                P=0.827 R=0.615 F1=0.706 FPR=0.046 drift=0.117 camp=1.00 early=1.00 mF1=nan
+14:05:54   rank chunk train 0: R*=12 R_cc=1 R*(lam=1)=1 R*(lam=10)=1
+14:06:01   rank chunk train 1: R*=11 R_cc=1 R*(lam=1)=11 R*(lam=10)=1
+14:06:08   rank chunk train 2: R*=12 R_cc=1 R*(lam=1)=12 R*(lam=10)=1
+14:06:13   rank chunk train 3: R*=3 R_cc=1 R*(lam=1)=1 R*(lam=10)=1
+14:06:18   rank chunk train 4: R*=11 R_cc=1 R*(lam=1)=1 R*(lam=10)=1
+14:06:25   rank chunk test 0: R*=3 R_cc=3 R*(lam=1)=1 R*(lam=10)=1
+14:06:32   rank chunk test 1: R*=12 R_cc=3 R*(lam=1)=12 R*(lam=10)=1
+14:06:40   rank chunk test 2: R*=11 R_cc=2 R*(lam=1)=11 R*(lam=10)=1
+14:06:47   rank chunk test 3: R*=12 R_cc=2 R*(lam=1)=1 R*(lam=10)=1
+14:06:54   rank chunk test 4: R*=1 R_cc=2 R*(lam=1)=1 R*(lam=10)=1
+14:07:03   rank chunk test 5: R*=12 R_cc=1 R*(lam=1)=12 R*(lam=10)=1
+14:07:12   rank chunk test 6: R*=12 R_cc=1 R*(lam=1)=12 R*(lam=10)=1
+14:07:19   rank chunk test 7: R*=12 R_cc=2 R*(lam=1)=1 R*(lam=10)=1
+14:07:22 E3 done

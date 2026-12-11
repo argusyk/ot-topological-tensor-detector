@@ -1,0 +1,110 @@
+{
+  "mapped": [
+    {
+      "file": "r3_t2_s5.json",
+      "variant": "original",
+      "key": "recall_campaigns_without_A"
+    },
+    {
+      "file": "r3_t2_s5.json",
+      "variant": "original",
+      "key": "detection_campaigns_without_A"
+    },
+    {
+      "file": "r3_t2_s5.json",
+      "variant": "original_single",
+      "key": "recall_campaigns_without_A"
+    },
+    {
+      "file": "r3_t2_s5.json",
+      "variant": "original_single",
+      "key": "detection_campaigns_without_A"
+    },
+    {
+      "file": "r3_t2_s5.json",
+      "variant": "refined_t2",
+      "key": "recall_campaigns_without_A"
+    },
+    {
+      "file": "r3_t2_s5.json",
+      "variant": "refined_t2",
+      "key": "detection_campaigns_without_A"
+    },
+    {
+      "file": "r3_t2_s5.json",
+      "variant": "refined_t2_single",
+      "key": "recall_campaigns_without_A"
+    },
+    {
+      "file": "r3_t2_s5.json",
+      "variant": "refined_t2_single",
+      "key": "detection_campaigns_without_A"
+    },
+    {
+      "file": "r3_t2_s5.json",
+      "variant": "abl_cascade_only",
+      "key": "recall_campaigns_without_A"
+    },
+    {
+      "file": "r3_t2_s5.json",
+      "variant": "abl_cascade_only",
+      "key": "detection_campaigns_without_A"
+    },
+    {
+      "file": "r3_t2_s5.json",
+      "variant": "abl_features_only",
+      "key": "recall_campaigns_without_A"
+    },
+    {
+      "file": "r3_t2_s5.json",
+      "variant": "abl_features_only",
+      "key": "detection_campaigns_without_A"
+    },
+    {
+      "file": "r3_t2_s5.json",
+      "variant": "abl_original_rank",
+      "key": "recall_campaigns_without_A"
+    },
+    {
+      "file": "r3_t2_s5.json",
+      "variant": "abl_original_rank",
+      "key": "detection_campaigns_without_A"
+    },
+    {
+      "file": "r3_t2_s5.json",
+      "variant": "refined_all",
+      "key": "recall_campaigns_without_A"
+    },
+    {
+      "file": "r3_t2_s5.json",
+      "variant": "refined_all",
+      "key": "detection_campaigns_without_A"
+    },
+    {
+      "file": "r3_t2_s5.json",
+      "variant": "refined_all_single",
+      "key": "recall_campaigns_without_A"
+    },
+    {
+      "file": "r3_t2_s5.json",
+      "variant": "refined_all_single",
+      "key": "detection_campaigns_without_A"
+    }
+  ],
+  "nan_run_error": null,
+  "delete_run_error": "KeyError('recall_campaigns_without_A')",
+  "sentinel_run_error": null,
+  "diff_nan_vs_sentinel_n": 50,
+  "diff_nan_vs_sentinel_outside_metric": [],
+  "n_seeds_with_metric": {
+    "original": 4,
+    "original_single": 4,
+    "refined_t2": 4,
+    "refined_t2_single": 4,
+    "abl_cascade_only": 4,
+    "abl_features_only": 4,
+    "abl_original_rank": 4,
+    "refined_all": 4,
+    "refined_all_single": 4
+  }
+}

@@ -1,0 +1,3 @@
+# Keep every file byte-for-byte as committed (no line-ending conversion): the protocol hashes in
+# results/FROZEN_CONFIG.json, the round logs and ROUNDS_PLAN.md are sha256 of the exact bytes.
+* -text

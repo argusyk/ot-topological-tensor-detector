@@ -1,0 +1,4 @@
+15:59:28 HAI loaded: train (280800, 66), test1 (54000, 66)
+15:59:29   pca_plain: AUROC=0.867 AUPRC=0.628 F1=0.399 FPR=0.1091 evRec=0.93 (chance 0.50) segP=0.13 evF1=0.23 FA/h=6.49
+15:59:29   h2_pca_softwin_W1800: AUROC=0.852 AUPRC=0.477 F1=0.362 FPR=0.0048 evRec=0.79 (chance 0.18) segP=0.27 evF1=0.40 FA/h=2.26
+15:59:29 r1_hai_variants done

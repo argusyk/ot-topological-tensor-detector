@@ -1,0 +1,11 @@
+# Versions used for the reported results (Python 3.14.6, Windows 10, CPU only)
+# torch: CPU build (pip install torch==2.14.0 --index-url https://download.pytorch.org/whl/cpu)
+numpy==2.4.6
+scipy==1.18.1
+pandas==2.3.3
+scikit-learn==1.9.1
+torch==2.14.0
+tensorly==0.10.0
+ripser==0.6.15
+matplotlib==3.11.2
+psutil==7.2.2

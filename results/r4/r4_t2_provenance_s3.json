@@ -1,0 +1,21 @@
+{
+  "seed": 3,
+  "dataset": "data\\testbed_s3_r4.npz",
+  "dataset_sha256": "5d05d17e1ff03ae890452c93ec6c037bd11a938178659e70a538f2b180e47595",
+  "t1_streams": {
+    "original": {
+      "path": "results\\cache\\t1_s3_r4.npz",
+      "sha256": "08ebad6ee58306d3828784ad80dd56e38798cf156af0088e3b5f1e8099c78131"
+    },
+    "refined": {
+      "path": "results\\cache\\t1r_s3_r4.npz",
+      "sha256": "adbb638078776ab9ff7b8d5f3b7ca9b6f06b16f794c4014d5e386e0d0d1be467"
+    }
+  },
+  "frozen_code_hash_ok": true,
+  "guard_code_hash_ok": {
+    "experiments/t2_cp_guard.py": true,
+    "experiments/r3_t2_final_guarded.py": true
+  },
+  "t4_s": 369000.0
+}

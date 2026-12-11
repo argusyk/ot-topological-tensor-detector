@@ -1,0 +1,3 @@
+19:26:55   seed 2 all_o4r: TECHNICAL FAILURE in the frozen CP calibration (LinAlgError('SVD did not converge')); candidate skipped
+19:29:55   seed 2 all_mix   mean w(test)=79.7  LOCO single-tier F1=0.831
+19:29:55   seed 2 all_mix vs frozen poll2_R4 posteriors: max |diff| atk=0.00e+00 test=0.00e+00

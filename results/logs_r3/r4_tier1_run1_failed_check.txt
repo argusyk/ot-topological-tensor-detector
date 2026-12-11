@@ -1,0 +1,4 @@
+21:17:53 seed 3: R4 data checks passed (t4 = 102.5 h = step 36900; first changed feature step 36900)
+src\tier1.py:362: RuntimeWarning: Mean of empty slice
+  return np.log(np.nanmean(err / self.scale, 1) + 1e-6)
+seed 3 meta: R4 scores differ from the standard run before t4: {'thr_diff': 0.0, 'med_diff': 0.0, 'mad_diff': 0.0, 'scale_diff': 0.0, 'z_maxdiff_before_t4': 1.963685303926468, 'w_maxdiff_before_t4': 0.0}

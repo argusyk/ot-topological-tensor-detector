@@ -1,0 +1,10 @@
+17:51:05   seed 0 k=16: clean acc=0.823 recall=0.496 FPR=0.059 cert.recall@r=5/20/50: 0.441/0.425/0.307  (33 ms/window)
+17:51:49   seed 0 k=64: clean acc=0.827 recall=0.425 FPR=0.028 cert.recall@r=5/20/50: 0.378/0.323/0.039  (58 ms/window)
+17:52:42   seed 0 k=256: clean acc=0.821 recall=0.402 FPR=0.028 cert.recall@r=5/20/50: 0.346/0.000/0.000  (81 ms/window)
+17:54:20   seed 1 k=16: clean acc=0.758 recall=0.357 FPR=0.094 cert.recall@r=5/20/50: 0.333/0.310/0.271  (39 ms/window)
+17:54:54   seed 1 k=64: clean acc=0.783 recall=0.442 FPR=0.091 cert.recall@r=5/20/50: 0.380/0.302/0.101  (43 ms/window)
+17:55:49   seed 1 k=256: clean acc=0.817 recall=0.473 FPR=0.057 cert.recall@r=5/20/50: 0.364/0.000/0.000  (81 ms/window)
+17:57:25   seed 2 k=16: clean acc=0.756 recall=0.321 FPR=0.120 cert.recall@r=5/20/50: 0.283/0.283/0.283  (42 ms/window)
+17:57:54   seed 2 k=64: clean acc=0.758 recall=0.491 FPR=0.166 cert.recall@r=5/20/50: 0.453/0.425/0.340  (41 ms/window)
+17:58:35   seed 2 k=256: clean acc=0.698 recall=0.387 FPR=0.214 cert.recall@r=5/20/50: 0.311/0.217/0.000  (61 ms/window)
+17:58:36 T2-cert done

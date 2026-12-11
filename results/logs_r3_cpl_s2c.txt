@@ -1,0 +1,6 @@
+19:30:53   [cpl_o4r] calibration: R*=12 R_cc=1 thr=(0.2531645596027374, 0.0023397207260131836) (29s)
+19:31:04   [cpl_o4r] features done in 40s
+19:32:11   [cpl_o4r] extended features (all ranks + polling) in 67s
+19:32:11   seed 2 all_o4r: CP guard refitted 10 fits, ranks [8, 9, 10, 11, 12] (random init)
+19:34:52   seed 2 all_o4r   mean w(test)=10.4  LOCO single-tier F1=0.904
+19:34:52   seed 2 all_mix vs frozen poll2_R4 posteriors: max |diff| atk=0.00e+00 test=0.00e+00
